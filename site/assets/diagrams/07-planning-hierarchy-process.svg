@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 468" role="img" aria-label="Planning Hierarchy &amp; 7-Step Process">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="464" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Planning Hierarchy &amp; 7-Step Process</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">Hierarchy of Plans, Management Levels &amp; 7-Step Planning Process</text>
+<polygon points="150,90 85,185 215,185" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="150" y="165" text-anchor="middle" class="t-h" style="fill:#1d4ed8">Top Mgmt</text>
+<polygon points="85,190 215,190 250,285 50,285" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="150" y="242" text-anchor="middle" class="t-h" style="fill:#92400e">Middle Mgmt</text>
+<polygon points="50,290 250,290 285,385 15,385" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="150" y="342" text-anchor="middle" class="t-h" style="fill:#15803d">Lower Mgmt</text>
+<rect x="295" y="120" width="225" height="58" rx="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="407" y="145" text-anchor="middle" class="t-h" style="fill:#1d4ed8">Strategic Planning</text>
+<text x="407" y="164" text-anchor="middle" class="t-b">Long-term Vision &amp; Mission</text>
+<rect x="295" y="215" width="225" height="58" rx="9" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="407" y="240" text-anchor="middle" class="t-h" style="fill:#b45309">Tactical Planning</text>
+<text x="407" y="259" text-anchor="middle" class="t-b">1–2 Yr Goals &amp; Dept Plans</text>
+<rect x="295" y="310" width="225" height="58" rx="9" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="407" y="335" text-anchor="middle" class="t-h" style="fill:#15803d">Operational Planning</text>
+<text x="407" y="354" text-anchor="middle" class="t-b">SMART Objectives &amp; Daily Ops</text>
+<line x1="190" y1="149" x2="293" y2="149" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="235" y1="244" x2="293" y2="244" stroke="#b45309" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="270" y1="339" x2="293" y2="339" stroke="#15803d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="20" y="402" width="500" height="44" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="270" y="429" text-anchor="middle" class="t-h" style="fill:#1e40af">SMART Objectives: Specific · Measurable · Attainable · Rewarding · Timed</text>
+<rect x="545" y="82" width="345" height="364" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="717" y="108" text-anchor="middle" class="t-h" style="fill:#1e40af">7-Step Planning Process</text>
+<rect x="568" y="122" width="298" height="32" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="717" y="143" text-anchor="middle" class="t-b">1. Defining Mission &amp; Goals</text>
+<line x1="717" y1="154" x2="717" y2="167" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="568" y="168" width="298" height="32" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="717" y="189" text-anchor="middle" class="t-b">2. Analysis of Environmental Forces</text>
+<line x1="717" y1="200" x2="717" y2="213" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="568" y="214" width="298" height="32" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="717" y="235" text-anchor="middle" class="t-b">3. Identifying Opportunities &amp; Threats</text>
+<line x1="717" y1="246" x2="717" y2="259" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="568" y="260" width="298" height="32" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="717" y="281" text-anchor="middle" class="t-b">4. Analyze Organizational Resources</text>
+<line x1="717" y1="292" x2="717" y2="305" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="568" y="306" width="298" height="32" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="717" y="327" text-anchor="middle" class="t-b">5. Formulation of Plans &amp; Alternatives</text>
+<line x1="717" y1="338" x2="717" y2="351" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="568" y="352" width="298" height="32" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="717" y="373" text-anchor="middle" class="t-b">6. Implementation of Plans</text>
+<line x1="717" y1="384" x2="717" y2="397" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="568" y="398" width="298" height="32" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="717" y="419" text-anchor="middle" class="t-b">7. Evaluation and Control</text>
+</svg>

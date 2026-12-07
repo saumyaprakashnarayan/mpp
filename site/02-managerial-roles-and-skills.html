@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phase 2: Managerial Roles, Skills, Levels &amp; Functional Areas | Management Principles &amp; Practices Mastery</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="read-progress"></div>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" id="mobile-menu-btn" class="ctrl-btn mobile-menu-btn" aria-label="Toggle chapter menu">☰ Chapters</button>
+    <a class="brand" href="../index.html">
+      <span class="brand-badge">M</span>
+      <span>MPP Mastery</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-pill" href="../index.html">Dashboard</a>
+      <a class="nav-pill active" href="./01-management-fundamentals.html">Chapters</a>
+      <a class="nav-pill" href="./practice.html">Practice Bank</a>
+      <a class="nav-pill" href="./diagrams.html">Diagrams</a>
+      <a class="nav-pill" href="./scientists.html">Scientists</a>
+    </nav>
+  </div>
+  <div class="topbar-controls">
+    <button type="button" id="search-open-btn" class="ctrl-btn" title="Quick Search (Ctrl+K or /)">
+      <span>Search</span>
+      <span class="kbd-hint">Ctrl+K</span>
+    </button>
+    <button type="button" id="font-dec" class="ctrl-btn" title="Decrease font size" aria-label="Decrease font size">A-</button>
+    <button type="button" id="font-inc" class="ctrl-btn" title="Increase font size" aria-label="Increase font size">A+</button>
+    <button type="button" id="focus-toggle" class="ctrl-btn" title="Focus reading mode (F)" aria-pressed="false">Focus <span class="kbd-hint">F</span></button>
+    <div class="theme-picker-wrap">
+      <button type="button" id="theme-toggle" class="ctrl-btn" aria-haspopup="true">
+        <span>Theme:</span>
+        <span class="theme-btn-label">Cool Slate</span>
+      </button>
+      <div id="theme-picker-menu" role="menu" aria-label="Color modes"></div>
+    </div>
+  </div>
+</header>
+<div id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Quick search">
+  <div class="search-modal">
+    <div class="search-modal-header">
+      <span>🔎</span>
+      <input type="search" id="search-modal-input" placeholder="Search topics, theories, theorists, diagrams, or MCQs..." autocomplete="off">
+      <span class="kbd-hint">Esc</span>
+    </div>
+    <div id="search-modal-results"></div>
+  </div>
+</div>
+  <div class="study-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Chapter navigation">
+  <div class="sidebar-title">Study Phases (1–12)</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./01-management-fundamentals.html"><span>01. Mgmt Fundamentals</span><span class="phase-dot" data-phase-dot="1" title="Completion status"></span></a></li><li><a class="sidebar-link active" href="./02-managerial-roles-and-skills.html"><span>02. Roles, Skills &amp; Levels</span><span class="phase-dot" data-phase-dot="2" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./03-evolution-of-management-thought.html"><span>03. Evolution of Thought</span><span class="phase-dot" data-phase-dot="3" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./04-management-planning.html"><span>04. Management Planning</span><span class="phase-dot" data-phase-dot="4" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./05-decision-making.html"><span>05. Decision Making</span><span class="phase-dot" data-phase-dot="5" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./06-organizing-and-structure.html"><span>06. Organizing &amp; Structure</span><span class="phase-dot" data-phase-dot="6" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./07-departmentation-and-delegation.html"><span>07. Departmentation &amp; Delegation</span><span class="phase-dot" data-phase-dot="7" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./08-directing.html"><span>08. Directing Function</span><span class="phase-dot" data-phase-dot="8" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./09-motivation.html"><span>09. Motivation Theories</span><span class="phase-dot" data-phase-dot="9" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./10-leadership.html"><span>10. Leadership Dynamics</span><span class="phase-dot" data-phase-dot="10" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./11-communication-and-coordination.html"><span>11. Communication &amp; Coord.</span><span class="phase-dot" data-phase-dot="11" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./12-controlling.html"><span>12. Controlling &amp; Techniques</span><span class="phase-dot" data-phase-dot="12" title="Completion status"></span></a></li>
+  </ul>
+  <hr style="margin:0.85rem 0;">
+  <div class="sidebar-title">Tools</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./practice.html?phase=2"><span>Practice Phase 2</span></a></li>
+    <li><a class="sidebar-link" href="./diagrams.html"><span>All 16 Diagrams</span></a></li>
+    <li><a class="sidebar-link" href="./scientists.html"><span>All 63 Scientists</span></a></li>
+    <li><a class="sidebar-link" href="../index.html"><span>Master Dashboard</span></a></li>
+  </ul>
+</aside>
+    <main class="doc-main">
+      <div class="doc-header-bar">
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="../index.html">← Dashboard</a>
+          <span class="module-tag">Module I · CO-1</span>
+          <span class="priority-badge">Core Exam Focus</span>
+        </div>
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="./practice.html?phase=2">Practice Phase 2 MCQs</a>
+          <button type="button" class="phase-toggle-btn" data-toggle-phase="2">Mark Complete</button>
+        </div>
+      </div>
+      <article class="doc-content">
+        <h1>Phase 2: Managerial Roles, Skills, Levels &amp; Functional Areas</h1>
+        <p class="t-sub" style="color:var(--text-muted); margin-top:-0.25rem;">
+          <strong>Source Material:</strong> Management-02.pdf, MPP-Unit 1 part1.pdf
+        </p>
+        
+<blockquote class="callout-tip">
+  <span class="callout-label">Unit Focus (Management-02 &amp; MPP Unit 1)</span>
+  Examines who manages at each vertical tier, how function time and skill requirements shift with hierarchy (Katz), the 10 roles managers switch between daily (Mintzberg), five practical management styles, how Management contrasts with Administration, and the five functional branches of enterprise.
+</blockquote>
+
+<h2 id="4-levels-of-management-and-managerial-skills" class="topic-banner">4. Levels of Management &amp; Managerial Skills<a class="heading-anchor" href="#4-levels-of-management-and-managerial-skills">#</a></h2>
+
+<figure class="visual-figure">
+  <img src="./assets/diagrams/02-levels-skills-matrix.svg" alt="Levels of Management Pyramid and Katz Managerial Skills Matrix" loading="lazy">
+  <figcaption>Figure 2.1: Three managerial levels and the shifting mix of Conceptual, Human, and Technical skills across the hierarchy.</figcaption>
+</figure>
+
+<h3 id="p2-three-levels">Three Levels of Management &amp; Functional Time Mix</h3>
+<p>While every manager—from CEO to shift foreman—works to establish an environment for effective group effort across the same core management functions, the <em>scope of authority</em>, <em>nature of problems</em>, and <em>share of time devoted to each function</em> change sharply by vertical tier:</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Level</th>
+        <th>Typical Designations</th>
+        <th>Core Responsibilities &amp; Decisions</th>
+        <th>Time Allocation by Function</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. Top Management</strong></td>
+        <td>CEO, CFO, Managing Director, Board of Directors</td>
+        <td>Sets long-term corporate vision, strategies, expansion plans, mergers, and broad policies; stewards legal/ethical standards and overall enterprise health.</td>
+        <td>Highest share on <strong>Planning</strong> &amp; <strong>Organizing</strong>; smaller share on direct daily leading.</td>
+      </tr>
+      <tr>
+        <td><strong>2. Middle Management</strong></td>
+        <td>Department Heads, Project Managers, Branch Managers</td>
+        <td>Acts as the communication &amp; execution bridge linking executives to front-line teams; translates corporate strategy into departmental targets, monitors KPIs, identifies challenges, and relays upward feedback.</td>
+        <td>Balanced mix across <strong>Planning</strong>, <strong>Organizing</strong>, <strong>Leading</strong>, and <strong>Controlling</strong>.</td>
+      </tr>
+      <tr>
+        <td><strong>3. Operational / Lower Management</strong></td>
+        <td>Supervisors, Foremen, Shift Leads, Front-line Managers</td>
+        <td>Directly supervises shop-floor, sales, or customer-service workers; assigns daily schedules, coaches tool/workflow execution, resolves immediate hurdles, and tracks daily quality.</td>
+        <td>Highest share on <strong>Leading / Supervising</strong>; time spent on <strong>Controlling</strong> varies only slightly across all three tiers.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h3 id="p2-three-skills">Robert Katz's Three Managerial Skills</h3>
+<p>Building on hierarchical differences, organizational theorists distinguish three essential skill categories whose relative importance shifts as a manager ascends from front-line supervision to executive leadership:</p>
+<ul class="def-list">
+  <li><strong>(i) Technical Skill (Dominant at Lower Level):</strong> Deep knowledge of and hands-on proficiency in specialized methods, tools, equipment, and procedures—such as a machine-shop foreman coaching machinists on lathes or an accounting supervisor applying ledger rules. Technical skill is paramount at the <em>supervisory level</em> and declines in relative weight toward top management in large corporations (where executives rely on functional specialists), though it often stays important for leaders in smaller firms.</li>
+  <li><strong>(ii) Human / Interpersonal Skill (Essential Across All Levels):</strong> The ability to work cooperatively with people, foster teamwork, communicate clearly, motivate staff, and create a psychologically safe environment where employees freely voice ideas. Because management cannot exist without human beings, human skill remains equally indispensable at top, middle, and lower levels alike.</li>
+  <li><strong>(iii) Conceptual Skill (Dominant at Top Level):</strong> The abstract cognitive and diagnostic capacity to see the entire enterprise as an interconnected "big picture," detect significant structural patterns, foresee external industry shifts, and balance competing departmental priorities. Crucial for <em>top executives</em>, moderately important for middle managers, and least critical for first-line supervisors.</li>
+</ul>
+
+<section class="topic-mcq-section" id="mcqs-topic-4" data-mcq-topic="4" data-mcq-title="4. Levels of Management &amp; Managerial Skills"></section>
+<hr>
+
+<h2 id="5-mintzbergs-ten-managerial-roles-and-management-styles" class="topic-banner">5. Mintzberg's Ten Managerial Roles &amp; Management Styles<a class="heading-anchor" href="#5-mintzbergs-ten-managerial-roles-and-management-styles">#</a></h2>
+
+<p>In <em>Mintzberg on Management: Inside our Strange World of Organizations</em> (1990), Professor <strong>Henry Mintzberg</strong> challenged the textbook myth that managers spend neat isolated blocks of time planning or controlling. Instead, managers constantly switch across <strong>10 distinct behavioral roles</strong> grouped around how they <em>provide</em>, <em>process</em>, and <em>use</em> information—linked together in a continuous feedback loop.</p>
+
+<figure class="visual-figure">
+  <img src="./assets/diagrams/03-mintzberg-ten-roles.svg" alt="Mintzberg Ten Managerial Roles Flowchart" loading="lazy">
+  <figcaption>Figure 2.2: Mintzberg's 10 managerial roles organized around providing, processing, and using information.</figcaption>
+</figure>
+
+<h3 id="p2-mintzberg-roles">Breakdown of Mintzberg's 10 Roles</h3>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Category (Info Function)</th>
+        <th>Role</th>
+        <th>Managerial Behavior &amp; Concrete Example</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td rowspan="3"><strong>Interpersonal Roles</strong><br><em>(Provide Information)</em></td><td>1. Figurehead</td><td>Performs ceremonial, legal, and social duties as the symbolic head of the unit (signing legal contracts, welcoming visitors, presenting awards).</td></tr>
+      <tr><td>2. Leader</td><td>Directly guides, motivates, trains, and evaluates subordinates while establishing team accountability and morale.</td></tr>
+      <tr><td>3. Liaison</td><td>Cultivates horizontal and external contact networks (suppliers, partner departments, trade associations) to gather support and intelligence.</td></tr>
+      <tr><td rowspan="3"><strong>Informational Roles</strong><br><em>(Process Information)</em></td><td>4. Monitor</td><td>Continuously scans internal reports, market shifts, and team workload/well-being to spot emerging opportunities and threats early.</td></tr>
+      <tr><td>5. Disseminator</td><td>Filters and transmits useful external or cross-team information <em>internally</em> to subordinates and colleagues who need it to act.</td></tr>
+      <tr><td>6. Spokesperson</td><td>Speaks officially for the enterprise <em>externally</em>, communicating goals, performance, and policies to boards, media, regulators, and clients.</td></tr>
+      <tr><td rowspan="4"><strong>Decisional Roles</strong><br><em>(Use Information)</em></td><td>7. Entrepreneur</td><td>Initiates and sponsors deliberate organizational change—spotting new product or process improvements and launching innovation projects.</td></tr>
+      <tr><td>8. Disturbance Handler</td><td>Steps in immediately during unexpected crises, machine breakdowns, supply shocks, or employee disputes to restore stability.</td></tr>
+      <tr><td>9. Resource Allocator</td><td>Determines where scarce enterprise money, equipment, time, and staff headcount should be deployed across competing proposals.</td></tr>
+      <tr><td>10. Negotiator</td><td>Represents the unit or firm in high-stakes contract talks, labor union agreements, vendor pricing, or inter-departmental budget bargains.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3 id="p2-management-styles">Five Core Management Styles (<em>Management-02</em> Slide 10)</h3>
+<p>Beyond daily roles, managers adopt recognizable behavioral styles depending on task urgency, team maturity, and organizational culture:</p>
+<ul class="def-list">
+  <li><strong>1. Visionary Style:</strong> Establishes a clear, compelling long-term direction and unites employees around a shared future destination. Particularly powerful during turnarounds, startups, or strategic pivots where people need meaning rather than micro-instructions.</li>
+  <li><strong>2. Authoritative Style:</strong> Emphasizes decisive direction and independent top-down decision-making. Effective in emergencies, tight regulatory audits, or rapid crisis response when ambiguity must be eliminated fast, though over-use can stifle subordinate initiative.</li>
+  <li><strong>3. Coaching Style:</strong> Centers on building long-term employee capability through mentoring, developmental assignments, and constructive feedback. Works best with motivated staff ready to grow, raising bench strength and retention.</li>
+  <li><strong>4. Democratic Style:</strong> Actively invites employee feedback, collaborative debate, and participation in decision-making. Boosts commitment, ownership, and creativity in complex knowledge work, though reaching consensus can slow urgent choices.</li>
+  <li><strong>5. Transformational Style:</strong> Inspires and energizes employees to stretch beyond routine expectations, rethink old assumptions, and reach their full potential—driving cultural renewal and innovation.</li>
+</ul>
+
+<section class="topic-mcq-section" id="mcqs-topic-5" data-mcq-topic="5" data-mcq-title="5. Mintzberg's Ten Managerial Roles &amp; Management Styles"></section>
+<hr>
+
+<h2 id="6-management-vs-administration-process-and-functional-areas" class="topic-banner">6. Management vs. Administration, Process &amp; Functional Areas<a class="heading-anchor" href="#6-management-vs-administration-process-and-functional-areas">#</a></h2>
+
+<h3 id="p2-mgmt-vs-admin">Management vs. Administration (10-Point Comparison)</h3>
+<p>Although the two terms are sometimes used interchangeably in everyday speech, classical unit notes distinguish <strong>Administration</strong> (high-level policy framing) from <strong>Management</strong> (executive policy execution) across ten concrete criteria:</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Basis of Comparison</th>
+        <th>Management</th>
+        <th>Administration</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>1. Meaning</strong></td><td>Systematic way of managing people and operational resources within an organization.</td><td>Act of administering the whole enterprise by a top governing body.</td></tr>
+      <tr><td><strong>2. Organizational Level</strong></td><td>Middle and lower executive/functional tiers.</td><td>Top-level apex activity.</td></tr>
+      <tr><td><strong>3. Primary Concern</strong></td><td>Policy <em>implementation</em> through plans and coordinated execution.</td><td>Policy <em>formulation</em> and setting broad enterprise objectives.</td></tr>
+      <tr><td><strong>4. Nature of Functions</strong></td><td>Executive and governing functions (getting planned work done).</td><td>Legislative and determinative functions (deciding rules and direction).</td></tr>
+      <tr><td><strong>5. Decision Scope</strong></td><td>Makes operational/tactical decisions inside the boundaries set by administration.</td><td>Takes all major enterprise-wide policy, expansion, and capital decisions.</td></tr>
+      <tr><td><strong>6. Representation</strong></td><td>Group of paid employees (managers) hired for remuneration.</td><td>Represents the owners/trustees who hold capital stakes and receive returns.</td></tr>
+      <tr><td><strong>7. Primary Applicability</strong></td><td>Profit-seeking commercial and industrial business enterprises.</td><td>Government offices, military, clubs, hospitals, religious &amp; non-profit bodies.</td></tr>
+      <tr><td><strong>8. Plans vs. Policies Focus</strong></td><td>Focuses on operational plans, schedules, and day-to-day actions ("how" and "who").</td><td>Focuses on framing overarching policies and core objectives ("what" and "when").</td></tr>
+      <tr><td><strong>9. Behavioral Role</strong></td><td>Plays an executive operational role translating intent into action.</td><td>Plays a decisive, determinative role steering ultimate purpose.</td></tr>
+      <tr><td><strong>10. Key Person</strong></td><td>The <em>Manager</em> oversees execution within departments/teams.</td><td>The <em>Administrator</em> governs overall institutional direction.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3 id="p2-process-scope">Management Process, Scope &amp; Five Functional Areas</h3>
+<p>The <strong>Scope of Management</strong> spans two dimensions: first, the universal <strong>managerial process functions</strong> (<em>Management-02</em> highlights <strong>Planning, Organising, Leading, and Controlling</strong> as the 4 core functions, and expands scope to include <strong>Staffing, Directing, Coordinating, Decision-Making, and Innovation &amp; Change Management</strong>); and second, five specialized <strong>Functional Branches</strong> operating inside organizations:</p>
+<ol class="step-list">
+  <li><strong>Production / Operations Management:</strong> Converts raw inputs into finished utilities through plant location and layout, production policy, material handling, production planning &amp; control (PPC), repair and maintenance, R&amp;D, simplification/standardization, quality control, and value analysis. Without effective planning and regulation, production fails customer expectations and threatens firm survival.</li>
+  <li><strong>Marketing / Sales Management:</strong> Plans, organizes, directs, and controls activities that identify consumer needs, transform them into products/services, and distribute them profitably. Key pillars include market analysis, branding, pricing, distribution channels, sales promotion, sales-mix, after-sales service, and market research.</li>
+  <li><strong>Financial Management (incl. Accounting &amp; Procurement):</strong> Manages procurement and optimal utilization of enterprise funds—estimating capital requirements, selecting funding sources, designing capital structure, analyzing financial statements, setting dividend policy, negotiating outside finance, and ensuring fair investor returns.</li>
+  <li><strong>Personnel / Human Resource Management:</strong> Manages the human workforce effectively via two tracks: <em>managerial functions</em> (HR planning, organizing job-person links, directing, controlling) and <em>operative functions</em> (procuring qualified staff, training &amp; development, equitable pay, integrating employee-company interests, and providing welfare/safe conditions).</li>
+  <li><strong>Office &amp; R&amp;D / IT Management:</strong> Acts as the nerve center supplying accurate records, compliance documentation, communication, and IT infrastructure to all departments. As Harry H. Wylie explains, office management controls men, methods, machines, and materials to deliver highest-quality administrative results at minimal cost and time.</li>
+</ol>
+
+<section class="topic-mcq-section" id="mcqs-topic-6" data-mcq-topic="6" data-mcq-title="6. Management vs. Administration, Process &amp; Functional Areas"></section>
+<hr>
+
+<h2 id="qa-phase-2" class="qa-banner-h2">Exam &amp; Concept Check Q&amp;A<a class="heading-anchor" href="#qa-phase-2">#</a></h2>
+<details class="qa-card">
+  <summary id="qa-2-1">Why do human skills remain vital across every management level while technical skills decline at the top?</summary>
+  <div class="qa-card-body">First-line supervisors work directly with tools and machinery alongside workers, making technical proficiency paramount. As managers climb to executive roles, specialists execute technical work while top executives rely on conceptual vision to steer strategy—yet <strong>human skills</strong> remain indispensable at all three tiers because every manager works through people.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-2-2">How does Mintzberg distinguish a Disseminator from a Spokesperson?</summary>
+  <div class="qa-card-body">Both are <strong>Informational roles</strong>, but a <strong>Disseminator</strong> shares relevant information <em>internally</em> among team members and colleagues, whereas a <strong>Spokesperson</strong> transmits organizational information and positions <em>externally</em> to media, shareholders, regulators, or the public.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-2-3">What is the classic distinction between Management and Administration?</summary>
+  <div class="qa-card-body"><strong>Administration</strong> is a top-level, determinative function focused on formulating policies, setting broad objectives, and representing owners (common in non-profits and government). <strong>Management</strong> is an executive function operating at middle/lower levels to implement those policies by organizing and directing employees.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-2-4">Does time spent on Controlling vary dramatically between CEOs and first-line supervisors?</summary>
+  <div class="qa-card-body">No! According to <em>MPP-Unit 1 part1.pdf</em>, top managers spend notably more time on Planning and Organizing, while first-line supervisors spend far more time on Leading—but the time spent on <strong>Controlling</strong> varies only slightly across hierarchical levels.</div>
+</details>
+
+      </article>
+      <nav class="pager-nav" aria-label="Chapter pagination">
+        <a class="btn-secondary" href="./01-management-fundamentals.html">← Phase 1: Mgmt Fundamentals</a>
+        <a class="btn-primary" href="./03-evolution-of-management-thought.html">Phase 3: Evolution of Thought →</a>
+      </nav>
+    </main>
+    <aside class="toc-rail" aria-label="Table of contents">
+      <div class="toc-title">On This Page</div>
+      <ul class="toc-list">
+        <li class="toc-h2"><a href="#4-levels-of-management-and-managerial-skills">4. Levels of Management &amp; Managerial Skills</a></li><li class="toc-h3"><a href="#p2-three-levels">Three Levels of Management &amp; Functional Time Mix</a></li><li class="toc-h3"><a href="#p2-three-skills">Robert Katz&#x27;s Three Managerial Skills</a></li><li class="toc-h3"><a href="#mcqs-topic-4">📝 Practice Topic 4: 20 MCQs</a></li><li class="toc-h2"><a href="#5-mintzbergs-ten-managerial-roles-and-management-styles">5. Mintzberg&#x27;s Ten Managerial Roles &amp; Management Styles</a></li><li class="toc-h3"><a href="#p2-mintzberg-roles">Breakdown of Mintzberg&#x27;s 10 Roles</a></li><li class="toc-h3"><a href="#p2-management-styles">Five Core Management Styles (Management-02 Slide 10)</a></li><li class="toc-h3"><a href="#mcqs-topic-5">📝 Practice Topic 5: 20 MCQs</a></li><li class="toc-h2"><a href="#6-management-vs-administration-process-and-functional-areas">6. Management vs. Administration, Process &amp; Functional Areas</a></li><li class="toc-h3"><a href="#p2-mgmt-vs-admin">Management vs. Administration (10-Point Comparison)</a></li><li class="toc-h3"><a href="#p2-process-scope">Management Process, Scope &amp; Five Functional Areas</a></li><li class="toc-h3"><a href="#mcqs-topic-6">📝 Practice Topic 6: 20 MCQs</a></li><li class="toc-h2"><a href="#qa-phase-2">Exam &amp; Concept Check Q&amp;A</a></li>
+      </ul>
+    </aside>
+  </div>
+  <script src="./search-index.js"></script>
+  <script src="./practice-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

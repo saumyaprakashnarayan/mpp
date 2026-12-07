@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-label="Contingency Leadership Models">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="466" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Contingency Leadership Models</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">Situational / Contingency Models: Fiedler LPC · Hersey-Blanchard SLT · Path-Goal</text>
+<rect x="25" y="80" width="430" height="370" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="240" y="108" text-anchor="middle" class="t-h" style="fill:#6d28d9">Fiedler&#x27;s Contingency Model (8 Octants)</text>
+<rect x="45" y="124" width="390" height="118" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+<polyline points="60,150 155,150 200,218 280,218 325,150 420,150" fill="none" stroke="#b91c1c" stroke-width="3" stroke-dasharray="6,3"/>
+<path d="M 60 220 L 155 220 Q 240 120 325 220 L 420 220" fill="none" stroke="#6d28d9" stroke-width="3"/>
+<text x="105" y="144" text-anchor="middle" class="t-h" style="fill:#b91c1c">Low LPC (Task)</text>
+<text x="240" y="144" text-anchor="middle" class="t-h" style="fill:#6d28d9">High LPC (Rel.)</text>
+<text x="375" y="144" text-anchor="middle" class="t-h" style="fill:#b91c1c">Low LPC (Task)</text>
+<rect x="45" y="256" width="120" height="95" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="105" y="278" text-anchor="middle" class="t-h" style="fill:#15803d">Favorable (1–2)</text>
+<text x="105" y="300" text-anchor="middle" class="t-b">Good LMR,</text>
+<text x="105" y="316" text-anchor="middle" class="t-b">High Struct.</text>
+<text x="105" y="336" text-anchor="middle" class="t-h" style="fill:#15803d">→ Task-Oriented</text>
+<rect x="180" y="256" width="120" height="95" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="240" y="278" text-anchor="middle" class="t-h" style="fill:#6d28d9">Moderate (3–6)</text>
+<text x="240" y="300" text-anchor="middle" class="t-b">Mixed LMR /</text>
+<text x="240" y="316" text-anchor="middle" class="t-b">Task / Power</text>
+<text x="240" y="336" text-anchor="middle" class="t-h" style="fill:#6d28d9">→ Rel.-Oriented</text>
+<rect x="315" y="256" width="120" height="95" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="375" y="278" text-anchor="middle" class="t-h" style="fill:#b91c1c">Unfavorable (7–8)</text>
+<text x="375" y="300" text-anchor="middle" class="t-b">Poor LMR,</text>
+<text x="375" y="316" text-anchor="middle" class="t-b">Low Struct.</text>
+<text x="375" y="336" text-anchor="middle" class="t-h" style="fill:#b91c1c">→ Task-Oriented</text>
+<text x="240" y="378" text-anchor="middle" class="t-b">3 Situational Variables: Leader-Member Relations,</text>
+<text x="240" y="396" text-anchor="middle" class="t-b">Task Structure, and Leader Position Power.</text>
+<rect x="475" y="80" width="420" height="200" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="685" y="108" text-anchor="middle" class="t-h" style="fill:#1d4ed8">Hersey-Blanchard Situational Leadership (M1 → M4)</text>
+<rect x="490" y="122" width="188" height="64" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="584" y="142" text-anchor="middle" class="t-h" style="fill:#1e40af">S1: Telling</text>
+<text x="584" y="159" text-anchor="middle" class="t-b">High Task, Low Rel.</text>
+<text x="584" y="175" text-anchor="middle" class="t-sub">M1: Low Ability, Low Will</text>
+<rect x="688" y="122" width="188" height="64" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="782" y="142" text-anchor="middle" class="t-h" style="fill:#1e40af">S2: Selling</text>
+<text x="782" y="159" text-anchor="middle" class="t-b">High Task, High Rel.</text>
+<text x="782" y="175" text-anchor="middle" class="t-sub">M2: Low Ability, High Will</text>
+<rect x="490" y="196" width="188" height="64" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="584" y="216" text-anchor="middle" class="t-h" style="fill:#15803d">S3: Participating</text>
+<text x="584" y="233" text-anchor="middle" class="t-b">Low Task, High Rel.</text>
+<text x="584" y="249" text-anchor="middle" class="t-sub">M3: High Ability, Low Will</text>
+<rect x="688" y="196" width="188" height="64" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="782" y="216" text-anchor="middle" class="t-h" style="fill:#15803d">S4: Delegating</text>
+<text x="782" y="233" text-anchor="middle" class="t-b">Low Task, Low Rel.</text>
+<text x="782" y="249" text-anchor="middle" class="t-sub">M4: High Ability, High Will</text>
+<rect x="475" y="294" width="420" height="156" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="685" y="320" text-anchor="middle" class="t-h" style="fill:#b45309">House &amp; Evans Path-Goal Theory (4 Styles × Contingencies)</text>
+<rect x="492" y="336" width="130" height="98" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="557" y="355" text-anchor="middle" class="t-h" style="fill:#b45309">Leader Styles</text>
+<text x="557" y="374" text-anchor="middle" class="t-b">1. Directive</text>
+<text x="557" y="390" text-anchor="middle" class="t-b">2. Supportive</text>
+<text x="557" y="406" text-anchor="middle" class="t-b">3. Participative</text>
+<text x="557" y="422" text-anchor="middle" class="t-b">4. Achiev.-Oriented</text>
+<rect x="642" y="336" width="132" height="44" rx="7" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="708" y="355" text-anchor="middle" class="t-h">Env. Contingencies</text>
+<text x="708" y="371" text-anchor="middle" class="t-sub">Task, Authority, Group</text>
+<rect x="642" y="390" width="132" height="44" rx="7" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="708" y="409" text-anchor="middle" class="t-h">Personal Traits</text>
+<text x="708" y="425" text-anchor="middle" class="t-sub">Locus, Exp., Ability</text>
+<rect x="792" y="354" width="88" height="62" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="836" y="378" text-anchor="middle" class="t-h" style="fill:#15803d">Outcomes</text>
+<text x="836" y="395" text-anchor="middle" class="t-b">Performance</text>
+<text x="836" y="409" text-anchor="middle" class="t-b">&amp; Satisfaction</text>
+<line x1="622" y1="385" x2="790" y2="385" stroke="#b45309" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

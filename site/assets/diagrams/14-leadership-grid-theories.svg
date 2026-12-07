@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-label="Behavioral Leadership Frameworks">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="466" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Behavioral Leadership Frameworks</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">Behavioral Leadership Frameworks: Managerial Grid, Ohio State &amp; Likert&#x27;s 4 Systems</text>
+<rect x="25" y="82" width="435" height="368" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="242" y="108" text-anchor="middle" class="t-h" style="fill:#1d4ed8">Blake &amp; Mouton Managerial Grid (81 Cells, 5 Key Styles)</text>
+<line x1="78" y1="395" x2="78" y2="126" stroke="#0f172a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="48" y="265" transform="rotate(-90 48 265)" text-anchor="middle" class="t-h">Concern for People (1 → 9)</text>
+<line x1="78" y1="395" x2="430" y2="395" stroke="#0f172a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="254" y="420" text-anchor="middle" class="t-h">Concern for Production (1 → 9)</text>
+<rect x="88" y="134" width="152" height="74" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="164" y="164" text-anchor="middle" class="t-h" style="fill:#1d4ed8">(1,9) Country Club</text>
+<text x="164" y="184" text-anchor="middle" class="t-b">High People, Low Task</text>
+<rect x="272" y="134" width="152" height="74" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="348" y="164" text-anchor="middle" class="t-h" style="fill:#15803d">(9,9) Team Mgmt</text>
+<text x="348" y="184" text-anchor="middle" class="t-b">Peak Style: Trust + Task</text>
+<rect x="180" y="224" width="152" height="74" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="256" y="254" text-anchor="middle" class="t-h" style="fill:#b45309">(5,5) Middle of Road</text>
+<text x="256" y="274" text-anchor="middle" class="t-b">Balances work &amp; morale</text>
+<rect x="88" y="304" width="152" height="74" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
+<text x="164" y="334" text-anchor="middle" class="t-h" style="fill:#475569">(1,1) Impoverished</text>
+<text x="164" y="354" text-anchor="middle" class="t-b">Min effort, survival only</text>
+<rect x="272" y="304" width="152" height="74" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="348" y="334" text-anchor="middle" class="t-h" style="fill:#b91c1c">(9,1) Task / Autocrat</text>
+<text x="348" y="354" text-anchor="middle" class="t-b">Max output, low people</text>
+<rect x="480" y="82" width="415" height="185" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="687" y="108" text-anchor="middle" class="t-h" style="fill:#0f766e">Rensis Likert&#x27;s Four Systems of Leadership</text>
+<rect x="498" y="122" width="380" height="29" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="508" y="141" text-anchor="start" class="t-b">System 1: Exploitative Authoritative — Strict fear, top-down</text>
+<rect x="498" y="157" width="380" height="29" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="508" y="176" text-anchor="start" class="t-b">System 2: Benevolent Authoritative — Minor rewards, controlled</text>
+<rect x="498" y="192" width="380" height="29" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="508" y="211" text-anchor="start" class="t-b">System 3: Consultative — Substantial trust, 2-way</text>
+<rect x="498" y="227" width="380" height="29" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="508" y="246" text-anchor="start" class="t-b">System 4: Participative (Best) — Full trust, group goals</text>
+<rect x="480" y="282" width="415" height="168" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="687" y="308" text-anchor="middle" class="t-h" style="fill:#6d28d9">Ohio State (LBDQ) &amp; Michigan Studies</text>
+<rect x="500" y="322" width="182" height="52" rx="7" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="591" y="344" text-anchor="middle" class="t-h" style="fill:#1d4ed8">High Consideration</text>
+<text x="591" y="362" text-anchor="middle" class="t-b">Low Initiating Structure</text>
+<rect x="694" y="322" width="182" height="52" rx="7" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="785" y="344" text-anchor="middle" class="t-h" style="fill:#15803d">High Structure &amp;</text>
+<text x="785" y="362" text-anchor="middle" class="t-b">High Consideration (Best)</text>
+<rect x="500" y="382" width="182" height="52" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8"/>
+<text x="591" y="404" text-anchor="middle" class="t-h">Low Structure &amp;</text>
+<text x="591" y="422" text-anchor="middle" class="t-b">Low Consideration</text>
+<rect x="694" y="382" width="182" height="52" rx="7" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="785" y="404" text-anchor="middle" class="t-h" style="fill:#b45309">High Initiating Structure</text>
+<text x="785" y="422" text-anchor="middle" class="t-b">Low Consideration</text>
+</svg>

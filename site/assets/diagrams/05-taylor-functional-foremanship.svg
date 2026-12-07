@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 455" role="img" aria-label="Taylor&#x27;s Functional Foremanship">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="451" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Taylor&#x27;s Functional Foremanship</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">Separation of Planning &amp; Doing via Eight Functional Specialists (Violates Unity of Command)</text>
+<rect x="350" y="78" width="220" height="42" rx="9" fill="#1e293b" stroke="#0f172a" stroke-width="1.8"/>
+<text x="460" y="104" text-anchor="middle" class="t-w">Factory / Workshop Manager</text>
+<line x1="460" y1="120" x2="460" y2="142" stroke="#334155" stroke-width="2"/>
+<line x1="240" y1="142" x2="680" y2="142" stroke="#334155" stroke-width="2"/>
+<line x1="240" y1="142" x2="240" y2="162" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="680" y1="142" x2="680" y2="162" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="125" y="164" width="230" height="40" rx="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="240" y="189" text-anchor="middle" class="t-h" style="fill:#1d4ed8">Planning Incharge</text>
+<rect x="565" y="164" width="230" height="40" rx="9" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="680" y="189" text-anchor="middle" class="t-h" style="fill:#15803d">Production (Doing) Incharge</text>
+<line x1="240" y1="204" x2="240" y2="224" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="224" x2="400" y2="224" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="224" x2="80" y2="244" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="32" y="246" width="96" height="52" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="80" y="268" text-anchor="middle" class="t-h" style="fill:#1e40af">Instruction</text>
+<text x="80" y="286" text-anchor="middle" class="t-b">Card Clerk</text>
+<line x1="80" y1="298" x2="430" y2="385" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="186" y1="224" x2="186" y2="244" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="138" y="246" width="96" height="52" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="186" y="268" text-anchor="middle" class="t-h" style="fill:#1e40af">Route</text>
+<text x="186" y="286" text-anchor="middle" class="t-b">Clerk</text>
+<line x1="186" y1="298" x2="440" y2="385" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="292" y1="224" x2="292" y2="244" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="244" y="246" width="96" height="52" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="292" y="268" text-anchor="middle" class="t-h" style="fill:#1e40af">Time &amp; Cost</text>
+<text x="292" y="286" text-anchor="middle" class="t-b">Clerk</text>
+<line x1="292" y1="298" x2="450" y2="385" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="398" y1="224" x2="398" y2="244" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="350" y="246" width="96" height="52" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="398" y="268" text-anchor="middle" class="t-h" style="fill:#1e40af">Disciplinarian</text>
+<line x1="398" y1="298" x2="460" y2="385" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="680" y1="204" x2="680" y2="224" stroke="#334155" stroke-width="2"/>
+<line x1="520" y1="224" x2="840" y2="224" stroke="#334155" stroke-width="2"/>
+<line x1="520" y1="224" x2="520" y2="244" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="472" y="246" width="96" height="52" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+<text x="520" y="268" text-anchor="middle" class="t-h" style="fill:#15803d">Speed</text>
+<text x="520" y="286" text-anchor="middle" class="t-b">Boss</text>
+<line x1="520" y1="298" x2="470" y2="385" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="626" y1="224" x2="626" y2="244" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="578" y="246" width="96" height="52" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+<text x="626" y="268" text-anchor="middle" class="t-h" style="fill:#15803d">Gang</text>
+<text x="626" y="286" text-anchor="middle" class="t-b">Boss</text>
+<line x1="626" y1="298" x2="480" y2="385" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="732" y1="224" x2="732" y2="244" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="684" y="246" width="96" height="52" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+<text x="732" y="268" text-anchor="middle" class="t-h" style="fill:#15803d">Repairs /</text>
+<text x="732" y="286" text-anchor="middle" class="t-b">Maint. Boss</text>
+<line x1="732" y1="298" x2="490" y2="385" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="838" y1="224" x2="838" y2="244" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="790" y="246" width="96" height="52" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+<text x="838" y="268" text-anchor="middle" class="t-h" style="fill:#15803d">Inspector</text>
+<line x1="838" y1="298" x2="500" y2="385" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="360" y="388" width="200" height="44" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="460" y="415" text-anchor="middle" class="t-h" style="fill:#92400e">Shop-Floor Workman</text>
+</svg>

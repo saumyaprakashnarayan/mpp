@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientists, Theorists &amp; Scholars Summary | Management Principles &amp; Practices Mastery</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="read-progress"></div>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" id="mobile-menu-btn" class="ctrl-btn mobile-menu-btn" aria-label="Toggle chapter menu">☰ Chapters</button>
+    <a class="brand" href="../index.html">
+      <span class="brand-badge">M</span>
+      <span>MPP Mastery</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-pill" href="../index.html">Dashboard</a>
+      <a class="nav-pill" href="./01-management-fundamentals.html">Chapters</a>
+      <a class="nav-pill" href="./practice.html">Practice Bank</a>
+      <a class="nav-pill" href="./diagrams.html">Diagrams</a>
+      <a class="nav-pill active" href="./scientists.html">Scientists</a>
+    </nav>
+  </div>
+  <div class="topbar-controls">
+    <button type="button" id="search-open-btn" class="ctrl-btn" title="Quick Search (Ctrl+K or /)">
+      <span>Search</span>
+      <span class="kbd-hint">Ctrl+K</span>
+    </button>
+    <button type="button" id="font-dec" class="ctrl-btn" title="Decrease font size" aria-label="Decrease font size">A-</button>
+    <button type="button" id="font-inc" class="ctrl-btn" title="Increase font size" aria-label="Increase font size">A+</button>
+    <button type="button" id="focus-toggle" class="ctrl-btn" title="Focus reading mode (F)" aria-pressed="false">Focus <span class="kbd-hint">F</span></button>
+    <div class="theme-picker-wrap">
+      <button type="button" id="theme-toggle" class="ctrl-btn" aria-haspopup="true">
+        <span>Theme:</span>
+        <span class="theme-btn-label">Cool Slate</span>
+      </button>
+      <div id="theme-picker-menu" role="menu" aria-label="Color modes"></div>
+    </div>
+  </div>
+</header>
+<div id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Quick search">
+  <div class="search-modal">
+    <div class="search-modal-header">
+      <span>🔎</span>
+      <input type="search" id="search-modal-input" placeholder="Search topics, theories, theorists, diagrams, or MCQs..." autocomplete="off">
+      <span class="kbd-hint">Esc</span>
+    </div>
+    <div id="search-modal-results"></div>
+  </div>
+</div>
+  <main class="practice-main">
+    <section class="practice-header-card">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem;">
+        <div>
+          <span class="hero-kicker">Complete Course Thinkers Cheat-Sheet</span>
+          <h1 style="margin:0.25rem 0 0.35rem; font-size:1.7rem;">Scientists, Theorists &amp; Scholars Summary</h1>
+          <p style="margin:0; color:var(--text-muted);">
+            Concise exam-ready summaries of all <strong>63</strong> management scientists, psychologists, sociologists, economists, and scholars cited across Chapters 1–12 and the 700-MCQ bank—with direct links back to their study sections.
+          </p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+          <a class="btn-secondary" href="../index.html">← Dashboard</a>
+          <a class="btn-secondary" href="./03-evolution-of-management-thought.html">Phase 3 Timeline</a>
+          <a class="btn-secondary" href="./practice.html">Practice MCQs</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="filter-bar" aria-label="Filter scientists and theorists">
+      <div class="filter-group">
+        <label for="sci-filter-school">School / Era / Domain</label>
+        <select id="sci-filter-school">
+          <option value="all">All Schools (6 Groups)</option>
+          <option value="classical">1. Pre-Scientific &amp; Classical Era</option>
+          <option value="foundations">2. Management Definitions, Roles &amp; Skills</option>
+          <option value="behavioral">3. Neo-Classical &amp; Behavioral Pioneers</option>
+          <option value="modern">4. Modern, Systems, Contingency &amp; Decision</option>
+          <option value="motivation">5. Motivation Scientists &amp; Theorists</option>
+          <option value="leadership">6. Leadership Scientists &amp; Theorists</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="sci-filter-phase">Chapter / Phase</label>
+        <select id="sci-filter-phase">
+          <option value="all">All Phases</option>
+          <option value="1">Phase 1: Management Fundamentals</option>
+          <option value="2">Phase 2: Roles, Skills &amp; Levels</option>
+          <option value="3">Phase 3: Evolution of Thought</option>
+          <option value="5">Phase 5: Decision Making</option>
+          <option value="6">Phase 6: Organizing &amp; Structure</option>
+          <option value="9">Phase 9: Motivation Theories</option>
+          <option value="10">Phase 10: Leadership Dynamics</option>
+          <option value="11">Phase 11: Communication &amp; Coord.</option>
+          <option value="12">Phase 12: Controlling</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="sci-filter-search">Search Name, Theory or Keyword</label>
+        <input type="search" id="sci-filter-search" placeholder="e.g., Taylor, Maslow, LPC, Prospect...">
+      </div>
+    </section>
+
+    <div class="practice-toolbar">
+      <div id="sci-stats-strip" class="practice-stats-strip">
+        <span class="stat-chip" id="sci-count-chip">Showing: 63 / 63 Scientists &amp; Theorists</span>
+      </div>
+      <button type="button" id="sci-reset-btn" class="ctrl-btn">↺ Clear Filters</button>
+    </div>
+
+    <nav class="sci-jump-strip" aria-label="Jump to school">
+      <a class="topic-pill" href="#grp-classical">Pre-Scientific &amp; Classical (7)</a>
+      <a class="topic-pill" href="#grp-foundations">Foundations, Roles &amp; Skills (16)</a>
+      <a class="topic-pill" href="#grp-behavioral">Neo-Classical &amp; Behavioral (4)</a>
+      <a class="topic-pill" href="#grp-modern">Modern, Systems &amp; Decision (13)</a>
+      <a class="topic-pill" href="#grp-motivation">Motivation Theories (12)</a>
+      <a class="topic-pill" href="#grp-leadership">Leadership Theories (11)</a>
+    </nav>
+
+    <div id="sci-empty-msg" class="worked-card" style="display:none;">
+      <p style="margin:0;">No scientists or theorists match the active filters. Try clearing one of the filters.</p>
+    </div>
+
+    <!-- Group 1: Pre-Scientific & Classical Era -->
+    <section class="sci-group-section" id="grp-classical" data-school="classical">
+      <h2 class="sci-group-heading">
+        <span>1. Pre-Scientific Roots &amp; Classical Management Theorists</span>
+        <span class="module-tag">7 Entries</span>
+      </h2>
+      <div class="sci-grid">
+        <article class="sci-card" id="sci-chanakya-shivaji" data-school="classical" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Chanakya &amp; Shivaji</h3>
+            <div class="sci-badges"><span class="phase-badge">Pre-Scientific</span></div>
+          </div>
+          <div class="sci-contribution">Early Indian Economic &amp; Administrative Statecraft</div>
+          <p class="sci-summary">Chanakya's economic and administrative treatises and Shivaji's 17th-century administrative system exemplify structured governance, division of duties, and statecraft long before formal industrial management theory.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-pre-scientific">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-adam-smith" data-school="classical" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Adam Smith (1776)</h3>
+            <div class="sci-badges"><span class="phase-badge">Economist</span></div>
+          </div>
+          <div class="sci-contribution">Division of Labour (<em>The Wealth of Nations</em>)</div>
+          <p class="sci-summary">Demonstrated that breaking complex production into specialized repetitive tasks boosts worker dexterity, eliminates time lost switching jobs, and accelerates output—catalyzing modern management thought.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-pre-scientific">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-fw-taylor" data-school="classical" data-phases="1,3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Frederick Winslow Taylor (1856–1915)</h3>
+            <div class="sci-badges"><span class="phase-badge">Classical</span></div>
+          </div>
+          <div class="sci-contribution">Father of Scientific Management (Taylorism)</div>
+          <p class="sci-summary">Replaced trial-and-error "rule of thumb" at Midvale and Bethlehem Steel with Time/Motion/Fatigue studies, Separation of Planning &amp; Doing, 8-boss Functional Foremanship, Standardization, Differential Piece-Rate pay, and Mental Revolution.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-taylor-scientific">Phase 3 Notes →</a>
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-gilbreth" data-school="classical" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Frank &amp; Lillian Gilbreth</h3>
+            <div class="sci-badges"><span class="phase-badge">Classical</span></div>
+          </div>
+          <div class="sci-contribution">Motion Studies (Scientific Management)</div>
+          <p class="sci-summary">Scientific Management pioneers alongside F.W. Taylor who systematically analyzed body motions on the shop floor to eliminate wasteful physical movements and improve worker efficiency.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-taylor-scientific">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-henry-gantt" data-school="classical" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Henry Gantt</h3>
+            <div class="sci-badges"><span class="phase-badge">Classical</span></div>
+          </div>
+          <div class="sci-contribution">Gantt Charts &amp; Production Scheduling</div>
+          <p class="sci-summary">Scientific Management pioneer alongside Taylor who created Gantt charts—visual timeline bars tracking sequential tasks, progress, and operational deadlines.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-taylor-scientific">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-henri-fayol" data-school="classical" data-phases="1,3,6">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Henri Fayol (1841–1925)</h3>
+            <div class="sci-badges"><span class="phase-badge">Classical</span></div>
+          </div>
+          <div class="sci-contribution">Administrative Management &amp; 14 Principles (1916)</div>
+          <p class="sci-summary">French mining engineer and "real father of modern management theory" (<em>General and Industrial Management</em>); formulated 5 functions, 6 Industrial Activities, 6 Managerial Qualities, and 14 Principles including Unity of Command and the Scalar Chain Gangplank.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-fayol-admin">Phase 3 Notes →</a>
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 →</a>
+            <a class="sci-phase-link" href="./06-organizing-and-structure.html#17-principles-of-organisation">Phase 6 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-max-weber" data-school="classical" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Max Weber (1864–1920)</h3>
+            <div class="sci-badges"><span class="phase-badge">Sociologist</span></div>
+          </div>
+          <div class="sci-contribution">Bureaucratic Theory &amp; Three Bases of Authority</div>
+          <p class="sci-summary">German sociologist who classified authority as Legal/Rational, Traditional, or Charismatic, and modeled ideal Bureaucracy around clear hierarchy, division of labor, merit selection, career paths, formal SOPs, and impersonality.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-weber-bureaucracy">Phase 3 Notes →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Group 2: Foundational Management Scholars, Roles & Skills -->
+    <section class="sci-group-section" id="grp-foundations" data-school="foundations">
+      <h2 class="sci-group-heading">
+        <span>2. Foundational Management Scholars, Roles &amp; Skills</span>
+        <span class="module-tag">16 Entries</span>
+      </h2>
+      <div class="sci-grid">
+        <article class="sci-card" id="sci-follett" data-school="foundations" data-phases="1,11">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Mary Parker Follett</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">"Art of Getting Things Done" &amp; Coordination Principles</div>
+          <p class="sci-summary">Defined management as "the art of getting things done through others," and originally articulated four classic Coordination principles: Direct Contact, Early Stage, Reciprocal Relationship, and Continuity.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+            <a class="sci-phase-link" href="./11-communication-and-coordination.html#p11-coord-nature-importance">Phase 11 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-koontz-odonnell" data-school="foundations" data-phases="1,3,12">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Harold Koontz (and Koontz &amp; O'Donnell)</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Organized Group Cooperation, Theory Jungle &amp; Controlling</div>
+          <p class="sci-summary">Koontz defined management as getting things done "through and with people in formally organized groups" and termed competing approaches the "Management Theory Jungle"; with O'Donnell, defined Controlling as measuring and correcting subordinate performance.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+            <a class="sci-phase-link" href="./12-controlling.html#33-controlling-concept-characteristics-importance-and-essentials">Phase 12 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-mooney-railey" data-school="foundations" data-phases="1">
+          <div class="sci-card-top">
+            <h3 class="sci-name">J.D. Mooney &amp; A.C. Railey</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Art of Directing and Inspiring People</div>
+          <p class="sci-summary">Framed management as "the art of directing and inspiring people," combining clear guidance with motivational inspiration across executives, middle managers, and front-line supervisors.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-george-terry" data-school="foundations" data-phases="1,5,10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">George R. Terry</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Process View (Actuating), Decision-Making &amp; Leadership</div>
+          <p class="sci-summary">Defined management as planning, organizing, actuating, and controlling; decision-making as selecting from two or more alternatives by criteria; and leadership as influencing people to strive willingly for mutual objectives.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 →</a>
+            <a class="sci-phase-link" href="./05-decision-making.html#13-decision-making-concept-characteristics-and-types">Phase 5 →</a>
+            <a class="sci-phase-link" href="./10-leadership.html#27-leadership-concept-styles-and-vs-management">Phase 10 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-james-lundy" data-school="foundations" data-phases="1">
+          <div class="sci-card-top">
+            <h3 class="sci-name">James L. Lundy</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Management as a Cyclic Process</div>
+          <p class="sci-summary">Process-school scholar viewing management as an ongoing, interrelated workflow linking planning, organizing, actuating/commanding, coordinating, and controlling functions.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-louis-allen" data-school="foundations" data-phases="1,6">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Louis A. Allen</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Functional Definition, Organizing &amp; Committees</div>
+          <p class="sci-summary">Coined "Management is what a manager does," defined Organization as grouping work and delegating authority to enable effective teamwork, and defined a Committee as an organized deliberative body.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 →</a>
+            <a class="sci-phase-link" href="./06-organizing-and-structure.html#16-organizing-concept-process-and-importance">Phase 6 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-donald-clough" data-school="foundations" data-phases="1">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Donald J. Clough</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Decision-Making &amp; Leadership Definition</div>
+          <p class="sci-summary">Defined management as the "art and science of decision-making and leadership," linking analytical judgment directly to managerial performance.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-rose-moore" data-school="foundations" data-phases="1">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Rose Moore</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Decision-Centric Management</div>
+          <p class="sci-summary">Equated managerial work directly with choice-making through the concise definition: "Management means decision-making."</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-stanley-vance" data-school="foundations" data-phases="1">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Stanley Vance</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Decision-Making &amp; Control Over Actions</div>
+          <p class="sci-summary">Defined management as the process of decision-making and control over the actions of human beings for the express purpose of attaining predetermined goals.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-john-mee" data-school="foundations" data-phases="1">
+          <div class="sci-card-top">
+            <h3 class="sci-name">John F. Mee</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Productivity &amp; Maximum Prosperity</div>
+          <p class="sci-summary">Defined management as securing "maximum prosperity with a minimum of effort," delivering fair returns for employers, good wages for workers, and best value to the public.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-keith-gubellini" data-school="foundations" data-phases="1">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Keith &amp; Gubellini</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Integration of Human &amp; Material Resources</div>
+          <p class="sci-summary">Viewed management primarily as unifying and coordinating men, machines, money, and materials into a single productive operating enterprise.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-barry-richman" data-school="foundations" data-phases="1">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Barry M. Richman</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Integration of Efforts Perspective</div>
+          <p class="sci-summary">Focused on integrating and coordinating human and physical resources so dormant inputs convert smoothly into productive economic output.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-seven-perspectives">Phase 1 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-lawrence-appley" data-school="foundations" data-phases="1">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Lawrence Appley</h3>
+            <div class="sci-badges"><span class="phase-badge">Foundations</span></div>
+          </div>
+          <div class="sci-contribution">Management as Human Development</div>
+          <p class="sci-summary">Stated "Management is the development of people, not the direction of things. A good manager is a leader, not a boss," highlighting management's social, people-oriented nature.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./01-management-fundamentals.html#p1-characteristics">Phase 1 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-robert-katz" data-school="foundations" data-phases="2">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Robert Katz</h3>
+            <div class="sci-badges"><span class="phase-badge">Org. Theorist</span></div>
+          </div>
+          <div class="sci-contribution">Three Managerial Skills Matrix</div>
+          <p class="sci-summary">Categorized essential competencies into Technical skill (dominant at supervisory level), Human skill (vital equally at all levels), and Conceptual skill (dominant for top executives).</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./02-managerial-roles-and-skills.html#p2-three-skills">Phase 2 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-henry-mintzberg" data-school="foundations" data-phases="2">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Henry Mintzberg</h3>
+            <div class="sci-badges"><span class="phase-badge">Management</span></div>
+          </div>
+          <div class="sci-contribution">Ten Managerial Roles (1990)</div>
+          <p class="sci-summary">In <em>Mintzberg on Management</em> (1990), mapped real executive work into 10 fluid roles across three clusters: Interpersonal (Figurehead, Leader, Liaison), Informational (Monitor, Disseminator, Spokesperson), and Decisional (Entrepreneur, Disturbance Handler, Resource Allocator, Negotiator).</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./02-managerial-roles-and-skills.html#5-mintzbergs-ten-managerial-roles-and-management-styles">Phase 2 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-harry-wylie" data-school="foundations" data-phases="2">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Harry H. Wylie</h3>
+            <div class="sci-badges"><span class="phase-badge">Admin / Office</span></div>
+          </div>
+          <div class="sci-contribution">Office Management Definition</div>
+          <p class="sci-summary">Defined Office Management as manipulating and controlling men, methods, machines, and materials to achieve the best administrative results at minimal cost and time.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./02-managerial-roles-and-skills.html#p2-process-scope">Phase 2 Notes →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Group 3: Neo-Classical & Behavioral Pioneers -->
+    <section class="sci-group-section" id="grp-behavioral" data-school="behavioral">
+      <h2 class="sci-group-heading">
+        <span>3. Neo-Classical &amp; Behavioral Pioneers (1930s–1950s)</span>
+        <span class="module-tag">4 Entries</span>
+      </h2>
+      <div class="sci-grid">
+        <article class="sci-card" id="sci-mayo-roethlisberger" data-school="behavioral" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Elton Mayo &amp; Fritz Roethlisberger</h3>
+            <div class="sci-badges"><span class="phase-badge">Behavioral</span></div>
+          </div>
+          <div class="sci-contribution">Hawthorne Studies (1924–1932) &amp; Human Relations</div>
+          <p class="sci-summary">Directed Western Electric's Hawthorne Studies (Illumination, Relay Assembly, Mass Interview, Bank Wiring), uncovering the <em>Hawthorne Effect</em> and informal group norms—shifting management from "Rational Man" to "Social Man."</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-hawthorne">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-dale-carnegie" data-school="behavioral" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Dale Carnegie</h3>
+            <div class="sci-badges"><span class="phase-badge">Human Relations</span></div>
+          </div>
+          <div class="sci-contribution">Practical Human Relations Skills</div>
+          <p class="sci-summary">In <em>How to Win Friends and Influence People</em>, translated behavioral insight into practical rules: show genuine appreciation, build warm impressions, preserve dignity, and praise strengths constructively.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-carnegie-maslow-mcgregor-barnard">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-douglas-mcgregor" data-school="behavioral" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Douglas McGregor</h3>
+            <div class="sci-badges"><span class="phase-badge">Behavioral</span></div>
+          </div>
+          <div class="sci-contribution">Theory X vs. Theory Y (1950s)</div>
+          <p class="sci-summary">Contrasted Theory X (assumes employees inherently dislike work and require coercion) against Theory Y (holds employees exercise self-direction, creativity, and responsibility under supportive conditions—justifying delegation and MBO).</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-carnegie-maslow-mcgregor-barnard">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-chester-barnard" data-school="behavioral" data-phases="3,10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Chester Barnard</h3>
+            <div class="sci-badges"><span class="phase-badge">Social Systems</span></div>
+          </div>
+          <div class="sci-contribution">Social System Approach &amp; Leadership Persuasion</div>
+          <p class="sci-summary">Founding father of the Social System Approach, defining organizations as cooperative, goal-directed open social systems exchanging inputs/outputs with external environments; also framed leadership as persuading subordinates to follow a course of action.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-carnegie-maslow-mcgregor-barnard">Phase 3 Notes →</a>
+            <a class="sci-phase-link" href="./10-leadership.html#27-leadership-concept-styles-and-vs-management">Phase 10 →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Group 4: Modern, Systems, Contingency & Decision Theorists -->
+    <section class="sci-group-section" id="grp-modern" data-school="modern">
+      <h2 class="sci-group-heading">
+        <span>4. Modern Management, Systems, Contingency &amp; Decision Scientists</span>
+        <span class="module-tag">13 Entries</span>
+      </h2>
+      <div class="sci-grid">
+        <article class="sci-card" id="sci-herbert-simon" data-school="modern" data-phases="3,5">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Herbert A. Simon</h3>
+            <div class="sci-badges"><span class="phase-badge">Decision Science</span></div>
+          </div>
+          <div class="sci-contribution">Decision Theory &amp; Bounded Rationality (Satisficing)</div>
+          <p class="sci-summary">Advanced the Decision Theory of Management and proposed Bounded Rationality, showing that incomplete information, cognitive limits, and time pressure compel managers to <em>satisfice</em> ("good enough") rather than maximize.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./05-decision-making.html#p5-bounded-prospect">Phase 5 Notes →</a>
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-luther-gulick" data-school="modern" data-phases="3,6">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Luther Gulick</h3>
+            <div class="sci-badges"><span class="phase-badge">Modern / Structure</span></div>
+          </div>
+          <div class="sci-contribution">Decision Theory &amp; Organizing Definition</div>
+          <p class="sci-summary">Contributed alongside Simon and Urwick to Decision Theory, and defined Organizing as defining and grouping enterprise activities while establishing authority relationships among them.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 →</a>
+            <a class="sci-phase-link" href="./06-organizing-and-structure.html#16-organizing-concept-process-and-importance">Phase 6 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-lyndall-urwick" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Lyndall Urwick</h3>
+            <div class="sci-badges"><span class="phase-badge">Decision Theory</span></div>
+          </div>
+          <div class="sci-contribution">Decision Theory of Management</div>
+          <p class="sci-summary">Recognized alongside Herbert Simon and Luther Gulick for developing the Decision Theory school, emphasizing rational problem-framing and selection amid uncertainty as central to management.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-bertalanffy" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Ludwig von Bertalanffy</h3>
+            <div class="sci-badges"><span class="phase-badge">Systems Science</span></div>
+          </div>
+          <div class="sci-contribution">General Systems Theory</div>
+          <p class="sci-summary">Developed General Systems Theory, shifting management thought from treating firms as isolated machines to understanding them as interconnected, holistic open systems seeking synergy.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-kast-rosenzweig" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Kast &amp; Rosenzweig</h3>
+            <div class="sci-badges"><span class="phase-badge">Systems / Contingency</span></div>
+          </div>
+          <div class="sci-contribution">Systems Boundaries &amp; Contingency Theory</div>
+          <p class="sci-summary">Defined a system as an organized unitary whole of interdependent subsystems delineated from its environmental suprasystem, and translated systems thinking into situational Contingency Theory.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-katz-kahn" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Katz &amp; Kahn</h3>
+            <div class="sci-badges"><span class="phase-badge">Open Systems</span></div>
+          </div>
+          <div class="sci-contribution">Open-Systems Energy Input–Throughput–Output Cycle</div>
+          <p class="sci-summary">Explained how open organizations import inputs/energy, transform them (throughput), export outputs, retain a share for internal survival/growth, and self-correct via performance feedback.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-carzo-yanouzas" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Carzo &amp; Yanouzas</h3>
+            <div class="sci-badges"><span class="phase-badge">Systems</span></div>
+          </div>
+          <div class="sci-contribution">Technical, Social &amp; Power Subsystems</div>
+          <p class="sci-summary">Modeled organizations as three interacting subsystems—Technical (formal structure/tech), Social (informal groups), and Power (influence/politics)—whose interplay forms a dynamic emergent system.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-tosi-hammer" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Tosi &amp; Hammer</h3>
+            <div class="sci-badges"><span class="phase-badge">Contingency</span></div>
+          </div>
+          <div class="sci-contribution">Contingent Subsystem Adaptation</div>
+          <p class="sci-summary">Explained in Contingency Theory that subsystem behavior adapts conditionally to environmental units holding control over desired outcomes—rejecting any one universal "best way."</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-michael-hammer" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Michael Hammer</h3>
+            <div class="sci-badges"><span class="phase-badge">Modern</span></div>
+          </div>
+          <div class="sci-contribution">Business Process Re-engineering (BPR)</div>
+          <p class="sci-summary">Coined Re-engineering—fundamental rethinking and clean-slate radical redesign of business processes to achieve dramatic gains in cost, quality, service, and speed via a 5-step approach.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-fred-luthans" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Fred Luthans</h3>
+            <div class="sci-badges"><span class="phase-badge">Modern</span></div>
+          </div>
+          <div class="sci-contribution">Benchmarking &amp; Operational Empowerment</div>
+          <p class="sci-summary">Defined Benchmarking as comparing internal work and service outcomes against industry best practices to drive improvement, and noted empowerment requires granting both decision authority and resources.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-thomas-velthouse" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Thomas &amp; Velthouse</h3>
+            <div class="sci-badges"><span class="phase-badge">Empowerment</span></div>
+          </div>
+          <div class="sci-contribution">Four Cognitive Pillars of Empowerment</div>
+          <p class="sci-summary">Showed that psychological Empowerment boosts intrinsic work motivation across four perceptions: Impact, Competence, Meaningfulness, and Choice.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-wa-randolph" data-school="modern" data-phases="3">
+          <div class="sci-card-top">
+            <h3 class="sci-name">W.A. Randolph</h3>
+            <div class="sci-badges"><span class="phase-badge">Empowerment</span></div>
+          </div>
+          <div class="sci-contribution">Releasing Latent Employee Power</div>
+          <p class="sci-summary">Defined Empowerment as recognizing and releasing into the organization the latent power employees already possess through their knowledge and internal motivation.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-modern-breakdown">Phase 3 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-tversky-kahneman" data-school="modern" data-phases="5">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Amos Tversky &amp; Daniel Kahneman</h3>
+            <div class="sci-badges"><span class="phase-badge">Behavioral Science</span></div>
+          </div>
+          <div class="sci-contribution">Prospect Theory &amp; Loss Aversion</div>
+          <p class="sci-summary">Proved empirically that human decision-making violates pure expected utility because of <em>loss aversion</em>—people fear losses far more intensely than they value equivalent gains, overweighting negative risks.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./05-decision-making.html#p5-bounded-prospect">Phase 5 Notes →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Group 5: Motivation Scientists & Theorists -->
+    <section class="sci-group-section" id="grp-motivation" data-school="motivation">
+      <h2 class="sci-group-heading">
+        <span>5. Motivation Scientists &amp; Theorists</span>
+        <span class="module-tag">12 Entries</span>
+      </h2>
+      <div class="sci-grid">
+        <article class="sci-card" id="sci-kurt-goldstein" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Kurt Goldstein</h3>
+            <div class="sci-badges"><span class="phase-badge">Psychology</span></div>
+          </div>
+          <div class="sci-contribution">Coined "Self-Realization" / Self-Actualization</div>
+          <p class="sci-summary">Coined the concept of "self-realization" (self-actualization) representing the pinnacle of fulfilling human potential—later adopted and popularized by Abraham Maslow.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-four-content-theories">Phase 9 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-abraham-maslow" data-school="motivation" data-phases="3,9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Abraham Maslow</h3>
+            <div class="sci-badges"><span class="phase-badge">Content Theory</span></div>
+          </div>
+          <div class="sci-contribution">Hierarchy of Needs (5 Ascending Tiers)</div>
+          <p class="sci-summary">Proposed five ascending human need tiers—Physiological, Safety, Social/Belongingness, Esteem, and Self-Actualization—arguing substantially satisfied lower needs lose force and higher tiers activate.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-four-content-theories">Phase 9 Notes →</a>
+            <a class="sci-phase-link" href="./03-evolution-of-management-thought.html#p3-carnegie-maslow-mcgregor-barnard">Phase 3 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-frederick-herzberg" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Frederick Herzberg</h3>
+            <div class="sci-badges"><span class="phase-badge">Content Theory</span></div>
+          </div>
+          <div class="sci-contribution">Two-Factor (Motivation–Hygiene) Theory</div>
+          <p class="sci-summary">From critical-incident interviews with 200 accountants and engineers, separated extrinsic Hygiene Factors (pay, policy, conditions—prevent dissatisfaction) from intrinsic Motivators (achievement, recognition, growth—create true drive).</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-four-content-theories">Phase 9 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-clayton-alderfer" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Clayton Alderfer</h3>
+            <div class="sci-badges"><span class="phase-badge">Content Theory</span></div>
+          </div>
+          <div class="sci-contribution">ERG Theory (Existence, Relatedness, Growth)</div>
+          <p class="sci-summary">Condensed Maslow's five tiers into three concurrent clusters—Existence, Relatedness, and Growth—and introduced the <em>frustration-regression hypothesis</em> when higher growth opportunities are blocked.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-four-content-theories">Phase 9 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-david-mcclelland" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">David McClelland</h3>
+            <div class="sci-badges"><span class="phase-badge">Content Theory</span></div>
+          </div>
+          <div class="sci-contribution">Learned Needs Theory (nAch, nAff, nPow — Early 1960s)</div>
+          <p class="sci-summary">Showed work motives are socially acquired across Need for Achievement (nAch), Affiliation (nAff), and Power (nPow), finding effective managers often combine socialized nPow with lower nAff.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-four-content-theories">Phase 9 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-bf-skinner" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">B.F. Skinner</h3>
+            <div class="sci-badges"><span class="phase-badge">Psychologist</span></div>
+          </div>
+          <div class="sci-contribution">Reinforcement Theory (Operant Conditioning)</div>
+          <p class="sci-summary">Demonstrated that workplace behavior is controlled by its immediate environmental consequences via four mechanisms: Positive Reinforcement, Negative Reinforcement, Extinction, and Punishment.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-five-process-theories">Phase 9 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-victor-vroom" data-school="motivation" data-phases="9,10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Victor Vroom</h3>
+            <div class="sci-badges"><span class="phase-badge">Process Theory</span></div>
+          </div>
+          <div class="sci-contribution">Expectancy Theory (1964) &amp; Normative Decision Model</div>
+          <p class="sci-summary">Modeled motivation multiplicatively as <code>MF = Expectancy × Instrumentality × Valence</code> (any zero factor collapses effort); also co-developed the Vroom-Yetton-Jago leadership participation model.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-five-process-theories">Phase 9 Notes →</a>
+            <a class="sci-phase-link" href="./10-leadership.html#p10-contingency-models">Phase 10 →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-porter-lawler" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Lyman Porter &amp; Edward Lawler</h3>
+            <div class="sci-badges"><span class="phase-badge">Process Theory</span></div>
+          </div>
+          <div class="sci-contribution">Porter–Lawler Extended Expectancy Model</div>
+          <p class="sci-summary">Extended Vroom by proving Effort produces Performance only via Abilities/Traits and Role Perceptions, with Satisfaction determined by comparing Intrinsic and Extrinsic Rewards against Perceived Equitable Rewards.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-five-process-theories">Phase 9 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-stacy-adams" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">J. Stacy Adams</h3>
+            <div class="sci-badges"><span class="phase-badge">Process Theory</span></div>
+          </div>
+          <div class="sci-contribution">Equity Theory (1965, Social Exchange)</div>
+          <p class="sci-summary">Argued employees evaluate fairness by comparing their personal <code>Outcomes / Inputs</code> ratio against a referent peer, taking one of six actions (altering effort, pay demands, perceptions, or quitting) when inequity strikes.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-five-process-theories">Phase 9 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-edwin-locke" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Edwin Locke</h3>
+            <div class="sci-badges"><span class="phase-badge">Process Theory</span></div>
+          </div>
+          <div class="sci-contribution">Goal-Setting Theory (1990)</div>
+          <p class="sci-summary">Established that specific, challenging-yet-attainable goals dramatically outperform vague "do your best" prompts—provided goal commitment, self-efficacy, task clarity, and feedback hold.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-five-process-theories">Phase 9 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-peter-drucker" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Peter F. Drucker</h3>
+            <div class="sci-badges"><span class="phase-badge">Management</span></div>
+          </div>
+          <div class="sci-contribution">Management by Objectives (MBO, 1954) &amp; Positive Motivators</div>
+          <p class="sci-summary">Popularized MBO in <em>The Practice of Management</em> (1954), replacing top-down domination with jointly negotiated measurable goals; noted positive motivators require strong placement, standards, self-control data, and participation.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-seven-applications">Phase 9 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-keith-davis" data-school="motivation" data-phases="9">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Keith Davis</h3>
+            <div class="sci-badges"><span class="phase-badge">Org. Behavior</span></div>
+          </div>
+          <div class="sci-contribution">Employee Participation Continuum</div>
+          <p class="sci-summary">Mapped Industrial Democracy along a five-stage continuum of worker involvement: Management Supremacy → Workplace Consultation → Joint Consultation → Joint Management → Workers' Control.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./09-motivation.html#p9-seven-applications">Phase 9 Notes →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Group 6: Leadership Scientists & Theorists -->
+    <section class="sci-group-section" id="grp-leadership" data-school="leadership">
+      <h2 class="sci-group-heading">
+        <span>6. Leadership Scientists &amp; Theorists</span>
+        <span class="module-tag">11 Entries</span>
+      </h2>
+      <div class="sci-grid">
+        <article class="sci-card" id="sci-hollander" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Hollander</h3>
+            <div class="sci-badges"><span class="phase-badge">Leadership</span></div>
+          </div>
+          <div class="sci-contribution">Mutual Leader–Follower Influence</div>
+          <p class="sci-summary">Defined leadership concisely as "a process of influence between leader and followers," emphasizing two-way relational persuasion rather than one-way command.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#27-leadership-concept-styles-and-vs-management">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-thomas-carlyle" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Thomas Carlyle</h3>
+            <div class="sci-badges"><span class="phase-badge">Trait Era (1840s)</span></div>
+          </div>
+          <div class="sci-contribution">Great Man Theory ("Leaders Are Born")</div>
+          <p class="sci-summary">Proposed in the 1840s that heroic leaders are born with innate destiny-shaping traits that surface naturally in crises—later critiqued as male-centric, unempirical, and ignoring trainable skills.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-great-man-trait">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-ralph-stogdill" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Ralph M. Stogdill</h3>
+            <div class="sci-badges"><span class="phase-badge">Trait Theory</span></div>
+          </div>
+          <div class="sci-contribution">Ten Core Leadership Trait Clusters (Late 1940s)</div>
+          <p class="sci-summary">Identified 10 trait clusters distinguishing leaders: intelligence, physical stamina, inner drive, maturity, vision, responsibility, adaptability, self-confidence, human relations attitude, and fairness.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-great-man-trait">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-edwin-ghiselli" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Edwin Ghiselli</h3>
+            <div class="sci-badges"><span class="phase-badge">Trait Theory</span></div>
+          </div>
+          <div class="sci-contribution">Six Personal Leadership Predictors</div>
+          <p class="sci-summary">Highlighted six traits predicting leadership success: supervisory ability, need for occupational achievement, intelligence, decisiveness, self-assurance, and initiative.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-great-man-trait">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-blake-mouton" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Robert R. Blake &amp; Jane S. Mouton</h3>
+            <div class="sci-badges"><span class="phase-badge">Behavioral</span></div>
+          </div>
+          <div class="sci-contribution">Managerial Grid (9×9, 81 Positions)</div>
+          <p class="sci-summary">Plotted Concern for Production against Concern for People from 1–9, defining five landmark styles: (1,1) Impoverished, (1,9) Country Club, (9,1) Task/Autocratic, (5,5) Middle-of-the-Road, and peak (9,9) Team Management.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-behavioral-models">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-rensis-likert" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Rensis Likert</h3>
+            <div class="sci-badges"><span class="phase-badge">Behavioral</span></div>
+          </div>
+          <div class="sci-contribution">Four Management Systems &amp; Michigan Studies</div>
+          <p class="sci-summary">Defined Four Systems of Management (System 1 Exploitative Authoritative to System 4 Participative) and led University of Michigan studies proving Employee-Centred leadership outperforms Production-Centred control.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-behavioral-models">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-fred-fiedler" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Fred Fiedler</h3>
+            <div class="sci-badges"><span class="phase-badge">Contingency</span></div>
+          </div>
+          <div class="sci-contribution">Contingency Model (LPC Scale &amp; 8 Octants)</div>
+          <p class="sci-summary">Used the Least Preferred Co-worker (LPC) scale and 8 situational octants (Leader-Member Relations, Task Structure, Position Power), finding Low-LPC (task) excels at extremes (1–2, 7–8) and High-LPC (relationship) in moderate contexts (3–6).</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-contingency-models">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-hersey-blanchard" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Paul Hersey &amp; Kenneth Blanchard</h3>
+            <div class="sci-badges"><span class="phase-badge">Contingency</span></div>
+          </div>
+          <div class="sci-contribution">Situational Leadership Theory (SLT / Life-Cycle)</div>
+          <p class="sci-summary">Showed leaders flex Task and Relationship behaviors across four styles (S1 Telling, S2 Selling, S3 Participating, S4 Delegating) to match follower Maturity/Readiness levels M1–M4.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-contingency-models">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-house-evans" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Robert J. House &amp; Martin Evans</h3>
+            <div class="sci-badges"><span class="phase-badge">Contingency</span></div>
+          </div>
+          <div class="sci-contribution">Path–Goal Theory of Leadership (1970s)</div>
+          <p class="sci-summary">Applied Vroom's expectancy logic to show leaders clear paths to valued rewards via four adaptable behaviors—Directive, Supportive, Participative, and Achievement-Oriented—moderated by environment and follower traits.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-contingency-models">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-vroom-yetton-jago" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Vroom–Yetton–Jago (incl. Philip Yetton)</h3>
+            <div class="sci-badges"><span class="phase-badge">Decision Leadership</span></div>
+          </div>
+          <div class="sci-contribution">Normative Decision-Making Participation Model</div>
+          <p class="sci-summary">Prescribed how much subordinate participation a leader should invite—from solo autocratic call to group consensus—based on decision quality importance, acceptance need, and time pressure.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-contingency-models">Phase 10 Notes →</a>
+          </div>
+        </article>
+
+        <article class="sci-card" id="sci-peter-senge" data-school="leadership" data-phases="10">
+          <div class="sci-card-top">
+            <h3 class="sci-name">Peter Senge</h3>
+            <div class="sci-badges"><span class="phase-badge">Learning Orgs</span></div>
+          </div>
+          <div class="sci-contribution">The Learning Organization &amp; Creative Tension</div>
+          <p class="sci-summary">Grounded leadership in balancing <em>creative tension</em> (vision vs. reality) across three non-heroic roles—Architect, Teacher, and Steward—to foster continuous experimentation and systems thinking.</p>
+          <div class="sci-links">
+            <a class="sci-phase-link" href="./10-leadership.html#p10-development-senge">Phase 10 Notes →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="./search-index.js"></script>
+  <script src="./practice-data.js"></script>
+  <script src="./app.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      document.addEventListener("DOMContentLoaded", function () {
+        const schoolSel = document.getElementById("sci-filter-school");
+        const phaseSel = document.getElementById("sci-filter-phase");
+        const searchInp = document.getElementById("sci-filter-search");
+        const resetBtn = document.getElementById("sci-reset-btn");
+        const countChip = document.getElementById("sci-count-chip");
+        const emptyMsg = document.getElementById("sci-empty-msg");
+        const sections = Array.from(document.querySelectorAll(".sci-group-section"));
+        const cards = Array.from(document.querySelectorAll(".sci-card"));
+        const total = cards.length;
+
+        function applyFilters() {
+          const schoolVal = schoolSel.value;
+          const phaseVal = phaseSel.value;
+          const q = (searchInp.value || "").trim().toLowerCase();
+          let visibleCount = 0;
+
+          sections.forEach(function (sec) {
+            const secSchool = sec.getAttribute("data-school");
+            const secCards = Array.from(sec.querySelectorAll(".sci-card"));
+            let secVisible = 0;
+
+            secCards.forEach(function (card) {
+              const phases = (card.getAttribute("data-phases") || "").split(",");
+              const schoolMatch = schoolVal === "all" || secSchool === schoolVal;
+              const phaseMatch = phaseVal === "all" || phases.indexOf(phaseVal) !== -1;
+              const textMatch = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+              const show = schoolMatch && phaseMatch && textMatch;
+              card.style.display = show ? "" : "none";
+              if (show) {
+                secVisible++;
+                visibleCount++;
+              }
+            });
+
+            sec.style.display = secVisible > 0 ? "" : "none";
+          });
+
+          countChip.textContent = "Showing: " + visibleCount + " / " + total + " Scientists & Theorists";
+          emptyMsg.style.display = visibleCount === 0 ? "block" : "none";
+        }
+
+        schoolSel.addEventListener("change", applyFilters);
+        phaseSel.addEventListener("change", applyFilters);
+        searchInp.addEventListener("input", applyFilters);
+
+        resetBtn.addEventListener("click", function () {
+          schoolSel.value = "all";
+          phaseSel.value = "all";
+          searchInp.value = "";
+          applyFilters();
+        });
+
+        // Support optional ?phase=X or ?school=Y query params
+        const params = new URLSearchParams(window.location.search);
+        if (params.get("school") && Array.from(schoolSel.options).some(function (o) { return o.value === params.get("school"); })) {
+          schoolSel.value = params.get("school");
+        }
+        if (params.get("phase") && Array.from(phaseSel.options).some(function (o) { return o.value === params.get("phase"); })) {
+          phaseSel.value = params.get("phase");
+        }
+        applyFilters();
+      });
+    })();
+  </script>
+</body>
+</html>

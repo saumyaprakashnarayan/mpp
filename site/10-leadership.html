@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phase 10: Leadership Dynamics &amp; Development | Management Principles &amp; Practices Mastery</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="read-progress"></div>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" id="mobile-menu-btn" class="ctrl-btn mobile-menu-btn" aria-label="Toggle chapter menu">☰ Chapters</button>
+    <a class="brand" href="../index.html">
+      <span class="brand-badge">M</span>
+      <span>MPP Mastery</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-pill" href="../index.html">Dashboard</a>
+      <a class="nav-pill active" href="./01-management-fundamentals.html">Chapters</a>
+      <a class="nav-pill" href="./practice.html">Practice Bank</a>
+      <a class="nav-pill" href="./diagrams.html">Diagrams</a>
+      <a class="nav-pill" href="./scientists.html">Scientists</a>
+    </nav>
+  </div>
+  <div class="topbar-controls">
+    <button type="button" id="search-open-btn" class="ctrl-btn" title="Quick Search (Ctrl+K or /)">
+      <span>Search</span>
+      <span class="kbd-hint">Ctrl+K</span>
+    </button>
+    <button type="button" id="font-dec" class="ctrl-btn" title="Decrease font size" aria-label="Decrease font size">A-</button>
+    <button type="button" id="font-inc" class="ctrl-btn" title="Increase font size" aria-label="Increase font size">A+</button>
+    <button type="button" id="focus-toggle" class="ctrl-btn" title="Focus reading mode (F)" aria-pressed="false">Focus <span class="kbd-hint">F</span></button>
+    <div class="theme-picker-wrap">
+      <button type="button" id="theme-toggle" class="ctrl-btn" aria-haspopup="true">
+        <span>Theme:</span>
+        <span class="theme-btn-label">Cool Slate</span>
+      </button>
+      <div id="theme-picker-menu" role="menu" aria-label="Color modes"></div>
+    </div>
+  </div>
+</header>
+<div id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Quick search">
+  <div class="search-modal">
+    <div class="search-modal-header">
+      <span>🔎</span>
+      <input type="search" id="search-modal-input" placeholder="Search topics, theories, theorists, diagrams, or MCQs..." autocomplete="off">
+      <span class="kbd-hint">Esc</span>
+    </div>
+    <div id="search-modal-results"></div>
+  </div>
+</div>
+  <div class="study-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Chapter navigation">
+  <div class="sidebar-title">Study Phases (1–12)</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./01-management-fundamentals.html"><span>01. Mgmt Fundamentals</span><span class="phase-dot" data-phase-dot="1" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./02-managerial-roles-and-skills.html"><span>02. Roles, Skills &amp; Levels</span><span class="phase-dot" data-phase-dot="2" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./03-evolution-of-management-thought.html"><span>03. Evolution of Thought</span><span class="phase-dot" data-phase-dot="3" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./04-management-planning.html"><span>04. Management Planning</span><span class="phase-dot" data-phase-dot="4" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./05-decision-making.html"><span>05. Decision Making</span><span class="phase-dot" data-phase-dot="5" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./06-organizing-and-structure.html"><span>06. Organizing &amp; Structure</span><span class="phase-dot" data-phase-dot="6" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./07-departmentation-and-delegation.html"><span>07. Departmentation &amp; Delegation</span><span class="phase-dot" data-phase-dot="7" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./08-directing.html"><span>08. Directing Function</span><span class="phase-dot" data-phase-dot="8" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./09-motivation.html"><span>09. Motivation Theories</span><span class="phase-dot" data-phase-dot="9" title="Completion status"></span></a></li><li><a class="sidebar-link active" href="./10-leadership.html"><span>10. Leadership Dynamics</span><span class="phase-dot" data-phase-dot="10" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./11-communication-and-coordination.html"><span>11. Communication &amp; Coord.</span><span class="phase-dot" data-phase-dot="11" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./12-controlling.html"><span>12. Controlling &amp; Techniques</span><span class="phase-dot" data-phase-dot="12" title="Completion status"></span></a></li>
+  </ul>
+  <hr style="margin:0.85rem 0;">
+  <div class="sidebar-title">Tools</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./practice.html?phase=10"><span>Practice Phase 10</span></a></li>
+    <li><a class="sidebar-link" href="./diagrams.html"><span>All 16 Diagrams</span></a></li>
+    <li><a class="sidebar-link" href="./scientists.html"><span>All 63 Scientists</span></a></li>
+    <li><a class="sidebar-link" href="../index.html"><span>Master Dashboard</span></a></li>
+  </ul>
+</aside>
+    <main class="doc-main">
+      <div class="doc-header-bar">
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="../index.html">← Dashboard</a>
+          <span class="module-tag">Module IV · CO-4</span>
+          <span class="priority-badge">Very High-Yield Leadership Models</span>
+        </div>
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="./practice.html?phase=10">Practice Phase 10 MCQs</a>
+          <button type="button" class="phase-toggle-btn" data-toggle-phase="10">Mark Complete</button>
+        </div>
+      </div>
+      <article class="doc-content">
+        <h1>Phase 10: Leadership Dynamics &amp; Development</h1>
+        <p class="t-sub" style="color:var(--text-muted); margin-top:-0.25rem;">
+          <strong>Source Material:</strong> Motivation and Leadership -09.pdf, Motivation and Leadership pdf.pdf, unit 4 pdf.pdf
+        </p>
+        
+<blockquote class="callout-tip">
+  <span class="callout-label">Module IV · CO-4 (Motivation &amp; Leadership -09, 51-Page Monograph &amp; Unit 4)</span>
+  Synthesizes Leadership concept, importance, 8 core qualities of good leaders, styles (incl. Autocratic subtypes), all 10 Table 4.1 distinctions vs. Management, Trait Theories (Carlyle, Stogdill, Ghiselli), Behavioral Frameworks (Managerial Grid, Likert, Ohio State, Michigan), Contingency Models (Fiedler, Hersey-Blanchard SLT, House Path-Goal, Vroom-Yetton-Jago, Charismatic), Leadership Development, and Senge's Learning Organization.
+</blockquote>
+
+<h2 id="27-leadership-concept-styles-and-vs-management" class="topic-banner">27. Leadership Concept, Styles &amp; Leadership vs. Management<a class="heading-anchor" href="#27-leadership-concept-styles-and-vs-management">#</a></h2>
+
+<p><strong>Leadership</strong> is the interpersonal capacity to influence, inspire, and channel individual or group behavior willingly toward shared enterprise objectives. Scholars emphasize mutual influence: <em>"a process of influence between leader and followers"</em> (Hollander), <em>"the activity of influencing people to strive willingly for mutual objectives"</em> (George R. Terry), and <em>"the ability of a superior to influence the behavior of subordinates and persuade them to follow a particular course of action"</em> (Chester Barnard).</p>
+
+<h3 id="p10-qualities-importance">Eight Qualities of a Good Leader &amp; Role Importance</h3>
+<p><em>Unit 4 (§5.8.2)</em> identifies eight essential personal attributes of effective leaders—paired with nine organizational roles highlighted in the 51-page Monograph (boosting confidence, securing cooperation, guiding highest authority, building cordial relations, sustaining a healthy work climate, guiding change, and upholding CSR/work-life values):</p>
+<ul class="def-list">
+  <li><strong>1. Vision and Foresight:</strong> Ability to anticipate industry trends ahead of rivals and chart clear long-term direction.</li>
+  <li><strong>2. Integrity and Honesty:</strong> Consistency between words and deeds, earning deep moral trust across teams.</li>
+  <li><strong>3. Communication Skills:</strong> Explaining purpose persuasively while listening actively to feedback across levels.</li>
+  <li><strong>4. Decision-Making Ability:</strong> Analyzing complex situations calmly and committing to sound, timely choices under pressure.</li>
+  <li><strong>5. Emotional Intelligence:</strong> Self-awareness and composure in stressful conflicts without reactive outbursts.</li>
+  <li><strong>6. Empathy and Fairness:</strong> Appreciating follower perspectives and allocating rewards/evaluations equitably.</li>
+  <li><strong>7. Confidence and Resilience:</strong> Projecting steady determination that stabilizes teams through setbacks.</li>
+  <li><strong>8. Ability to Inspire and Motivate:</strong> Mobilizing discretionary effort beyond minimum contractual compliance.</li>
+</ul>
+
+<h3 id="p10-three-classic-styles">Classic Leadership Styles (+ Transactional vs. Transformational)</h3>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Leadership Style</th><th>Decision Structure &amp; Variants</th><th>Advantages</th><th>Disadvantages</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. Autocratic (Authoritative)</strong></td>
+        <td>Centralized "one-man show" (<code>A → B, C, D</code>) dictating orders without group consultation. Includes three variants: <em>Strict Autocrat</em> (fear/penalties), <em>Benevolent Autocrat</em> (positive praise/rewards behind absolute control), and <em>Manipulative Autocrat</em> (faking consultation after pre-deciding).</td>
+        <td>Rapid crisis decision-making, tight discipline, clear single accountability, and supportive direction for inexperienced hires.</td>
+        <td>Crushes initiative and creativity, induces fear/insecurity/frustration, overloads the leader, and breeds dependency.</td>
+      </tr>
+      <tr>
+        <td><strong>2. Participative (Democratic)</strong></td>
+        <td>Decentralized two-way network where leader acts as guiding team member consulting subordinates openly prior to policy choices.</td>
+        <td>Higher buy-in and commitment, taps team expertise, boosts job satisfaction and retention, curbs internal politics.</td>
+        <td>Slow decision velocity during crises, diffused blame/accountability, and cynicism if "pseudo-participation" ignores input.</td>
+      </tr>
+      <tr>
+        <td><strong>3. Free-Rein (Laissez-Faire)</strong></td>
+        <td>Complete permissive decentralization; the group sets its own targets, solves workflows, and self-motivates while the leader mainly relays external contacts and information.</td>
+        <td>Zero rigid interference, slashes leader workload, unleashes initiative among seasoned self-directed experts/researchers.</td>
+        <td>Role insecurity, weak direction, poor cross-team coordination, and resentment if conscientious workers carry slackers.</td>
+      </tr>
+      <tr>
+        <td><strong>4. Transactional Leaders</strong></td>
+        <td>Focuses on formal structure, explicit task goals, contingent rewards for target hits, and corrective sanctions for deviations.</td>
+        <td>Reliable execution on routine operational metrics and clear reward-effort expectations.</td>
+        <td>Fails to spark breakthrough vision or deep intrinsic commitment during rapid disruption.</td>
+      </tr>
+      <tr>
+        <td><strong>5. Transformational Leaders</strong></td>
+        <td>Inspires and elevates followers via compelling vision, passion, intellectual challenge, and personal empowerment to surpass expected results.</td>
+        <td>Unlocks organizational renewal, adaptability, and high-trust innovation in turbulent industries.</td>
+        <td>Risk of burnout or strategic drift without matching transactional execution discipline.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h3 id="p10-leadership-vs-mgmt">Leadership vs. Management (Table 4.1 — All 10 Differences)</h3>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th># &amp; Basis of Difference</th><th>Leadership</th><th>Management</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>1. Scope</strong></td><td>Only one subset/component of management.</td><td>Broader umbrella covering all managerial functions.</td></tr>
+      <tr><td><strong>2. Meaning</strong></td><td>Art of persuading and inspiring people's behavior willingly.</td><td>Systematic process of managing people &amp; resources for defined objectives.</td></tr>
+      <tr><td><strong>3. Power Source</strong></td><td>Informal personal influence, trust, and expertise.</td><td>Formal institutional authority delegated down the hierarchy.</td></tr>
+      <tr><td><strong>4. Structure</strong></td><td>Exists in <em>both</em> formal organizations and informal social groups.</td><td>Exists strictly within formal organizational setups.</td></tr>
+      <tr><td><strong>5. Function</strong></td><td>Operates under Directing to align employee potential fully.</td><td>Executes all five core functions (Planning, Organizing, Staffing, Directing, Controlling).</td></tr>
+      <tr><td><strong>6. Focus</strong></td><td>Focuses on adaptive change, empowerment, and culture building.</td><td>Focuses on empowering stability, rules, and orderly resource execution.</td></tr>
+      <tr><td><strong>7. Relationship</strong></td><td>Anchored in personal credibility; serves as facilitator and guide.</td><td>Anchored in positional authority; acts as formal superior/boss.</td></tr>
+      <tr><td><strong>8. Alignment</strong></td><td>Dissolves organizational barriers to energize team motivation.</td><td>Maintains formal structural boundaries and compliance barriers.</td></tr>
+      <tr><td><strong>9. Result</strong></td><td>Delivers breakthrough innovation, commitment, and integrity.</td><td>Delivers operational consistency, efficiency, and stability.</td></tr>
+      <tr><td><strong>10. Key Qualities</strong></td><td>Demands progressive outlook, mental resilience, and deep listening.</td><td>Relies on analytical empathy, domain expertise, and procedural discipline.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<section class="topic-mcq-section" id="mcqs-topic-27" data-mcq-topic="27" data-mcq-title="27. Leadership Concept, Styles &amp; Leadership vs. Management"></section>
+<hr>
+
+<h2 id="28-trait-and-behavioural-theories-of-leadership" class="topic-banner">28. Trait &amp; Behavioural Theories of Leadership<a class="heading-anchor" href="#28-trait-and-behavioural-theories-of-leadership">#</a></h2>
+
+<h3 id="p10-great-man-trait">Great Man Theory &amp; Trait Theories ("Leaders are Born, Not Made")</h3>
+<ul class="def-list">
+  <li><strong>Great Man Theory (Thomas Carlyle, 1840s):</strong> Proposes heroic leaders are born with innate destiny-shaping qualities that naturally rise during crisis. <em>Criticized heavily</em> because it was historically male-centric, lacked empirical validation, ignored trainable leadership skills, and overlooked situational conditions.</li>
+  <li><strong>Ralph M. Stogdill's Trait Theory (Late 1940s):</strong> Identified <strong>10 core trait clusters</strong> differentiating leaders: (1) <em>Intelligence</em>, (2) <em>Physical features</em> (stamina/presence), (3) <em>Inner motivation drive</em>, (4) <em>Maturity</em>, (5) <em>Vision &amp; foresight</em>, (6) <em>Acceptance of responsibility</em>, (7) <em>Open-mindedness &amp; adaptability</em>, (8) <em>Self-confidence</em>, (9) <em>Human relations attitude</em>, and (10) <em>Fairness &amp; objectivity</em>.</li>
+  <li><strong>Edwin Ghiselli's Six Personal Traits:</strong> Highlighted six critical predictors—<em>Supervisory ability</em>, <em>Need for occupational achievement</em>, <em>Intelligence</em>, <em>Decisiveness</em>, <em>Self-assurance</em>, and <em>Initiative</em>. <em>Overall Trait Critiques:</em> Trait lists vary endlessly across studies, cannot quantify how much of a trait suffices, treat leadership as un-teachable, and fail to explain why many trait-rich individuals still fail in specific contexts.</li>
+</ul>
+
+<h3 id="p10-behavioral-models">Behavioural Theories (1950s: "Leadership Behavior Can Be Learned")</h3>
+<p>Disappointed with static trait checklists, 1950s researchers focused on <em>observable actions</em>—if effective behaviors can be observed, leaders can be trained rather than just born:</p>
+
+<figure class="visual-figure">
+  <img src="./assets/diagrams/14-leadership-grid-theories.svg" alt="Managerial Grid, Likert 4 Systems, and Ohio State Studies" loading="lazy">
+  <figcaption>Figure 10.1: Blake &amp; Mouton's 9×9 Managerial Grid, Likert's 4 Systems, and Ohio State's two-dimensional matrix.</figcaption>
+</figure>
+
+<ol class="step-list">
+  <li><strong>Blake &amp; Mouton's Managerial Grid (R.R. Blake &amp; Jane S. Mouton, USA):</strong> Plots two orthogonal behaviors from 1 to 9 (creating <strong>81 Grid positions</strong>): <em>Concern for Production</em> (horizontal axis: schedules, output, cost control) vs. <em>Concern for People</em> (vertical axis: trust, conditions, recognition). Five signature coordinates:
+    <strong>(1,1) Impoverished Management</strong> (minimum task/people effort—worst style yielding survival drift);
+    <strong>(1,9) Country Club Management</strong> (high human comfort, low task push—friendly atmosphere yet weak productivity);
+    <strong>(9,1) Task / Autocratic Management</strong> (high production pressure, minimal human regard—treats workers like cogs);
+    <strong>(5,5) Middle-of-the-Road Management</strong> (adequate compromise delivering average morale and mediocre results); and
+    <strong>(9,9) Team Management</strong> (maximum integration of production and people—mutual trust, shared stake, peak sustainable output).
+  </li>
+  <li><strong>Rensis Likert's Four Systems of Management:</strong> Contrasted autocratic vs. democratic practices across four escalating trust systems:<br>
+    <strong>System 1 — Exploitative Authoritative:</strong> Very strict, zero trust in staff, reliance on fear/threats, purely downward communication, all decisions centralized at top.<br>
+    <strong>System 2 — Benevolent Authoritative:</strong> Condescending master-servant confidence, limited rewards alongside punishments, cautious upward feedback filtered by subordinates.<br>
+    <strong>System 3 — Consultative:</strong> Substantial (though incomplete) trust, constructive use of team ideas, two-way communication, broad policy kept at top while operating choices move downward.<br>
+    <strong>System 4 — Participative (Most Effective):</strong> Complete trust and confidence, multi-directional free communication, collaborative group goal-setting, and shared responsibility across levels.
+  </li>
+  <li><strong>Ohio State University Studies (Late 1940s, LBDQ):</strong> Administered the <em>Leader Behaviour Description Questionnaire (LBDQ)</em> to isolate two <em>independent</em> dimensions: <strong>Consideration</strong> (mutual trust, warmth, friendliness, respecting staff ideas) and <strong>Initiating Structure</strong> (defining roles, schedules, tasks, and clear performance deadlines). Because the dimensions are independent, "High-High" leaders generally achieved superior satisfaction and output—though critics noted situational moderators were omitted.</li>
+  <li><strong>University of Michigan Studies (Rensis Likert):</strong> Contrasted <strong>Employee-Centred Behaviour</strong> (general supportive supervision focusing on group cohesion and personal welfare—correlated with higher long-run productivity) against <strong>Production-Centred Behaviour</strong> (close authoritarian control treating staff purely as task instruments), later extending into three effective characteristics: <em>Task-Oriented, Relationship-Oriented, and Participative</em> behaviors.</li>
+</ol>
+
+<section class="topic-mcq-section" id="mcqs-topic-28" data-mcq-topic="28" data-mcq-title="28. Trait &amp; Behavioural Theories of Leadership"></section>
+<hr>
+
+<h2 id="29-contingency-situational-decision-and-learning-org-leadership" class="topic-banner">29. Contingency, Situational, Decision &amp; Learning-Org Leadership<a class="heading-anchor" href="#29-contingency-situational-decision-and-learning-org-leadership">#</a></h2>
+
+<p>Recognizing by the late 1960s that neither fixed traits nor one static behavioral style excels in every setting, <strong>Contingency / Situational Theories</strong> unite leader attributes, adaptable behavior, and situational realities.</p>
+
+<figure class="visual-figure">
+  <img src="./assets/diagrams/15-contingency-leadership-models.svg" alt="Fiedler Model, Hersey-Blanchard SLT, and House Path-Goal Theory" loading="lazy">
+  <figcaption>Figure 10.2: Fiedler's 8-octant LPC effectiveness curve, Hersey-Blanchard's readiness matrix (M1–M4), and Path-Goal Theory.</figcaption>
+</figure>
+
+<h3 id="p10-contingency-models">Contingency, Decision &amp; Charismatic Leadership Models</h3>
+<ul class="def-list">
+  <li><strong>1. Fred Fiedler's Contingency Model (8 Octants):</strong> Assumes a manager's basic style is relatively fixed—measured via the 16-item <strong>Least Preferred Co-worker (LPC)</strong> questionnaire rating the coworker one worked least smoothly with (<em>Low LPC</em> = task-focused; <em>High LPC</em> = relationship-focused). Effectiveness depends on matching LPC orientation to three situational favorableness variables: (i) <strong>Leader-Member Relations</strong> (Good vs. Poor—most powerful factor), (ii) <strong>Task Structure</strong> (High vs. Low clarity), and (iii) <strong>Position Power</strong> (Strong vs. Weak formal authority), forming <strong>8 Octants (2×2×2)</strong>. Empirical curve: <strong>Task-oriented (Low LPC)</strong> leaders thrive at both extremes—<em>very favorable</em> (octants 1–2, smooth execution) and <em>very unfavorable</em> (octants 7–8, crisis control needed)—whereas <strong>Relationship-oriented (High LPC)</strong> leaders perform best in <em>moderately favorable</em> contexts (octants 3–6) requiring trust-building and consensus.</li>
+  <li><strong>2. Hersey &amp; Blanchard Situational Leadership Theory (SLT / Life-Cycle Theory):</strong> Unlike Fiedler, asserts effective leaders <em>flexibly adapt</em> Task Behavior (guidance) and Relationship Behavior (socio-emotional support) to match subordinates' <strong>Maturity / Readiness</strong> (job Ability + psychological Willingness):<br>
+    <strong>M1 (Unable &amp; Unwilling/Insecure) → S1 Telling / Directing</strong> (High Task, Low Rel.): give explicit instructions and close follow-up;<br>
+    <strong>M2 (Unable &amp; Willing/Confident) → S2 Selling / Coaching</strong> (High Task, High Rel.): direct workflows while explaining why and encouraging enthusiasm;<br>
+    <strong>M3 (Able &amp; Unwilling/Hesitant) → S3 Participating / Supporting</strong> (Low Task, High Rel.): reduce technical orders and collaborate/encourage confidence;<br>
+    <strong>M4 (Able &amp; Willing/Ready) → S4 Delegating</strong> (Low Task, Low Rel.): turn over full execution autonomy to seasoned staff.</li>
+  <li><strong>3. Robert House &amp; Martin Evans Path-Goal Theory (1970s):</strong> Applies Vroom's Expectancy framework—effective leaders clarify the path to valued rewards and clear roadblocks using four adaptable behaviors:<br>
+    <em>Directive</em> (structures ambiguous, disorganized tasks for newer staff),
+    <em>Supportive</em> (provides warmth/comfort during stressful, tedious, or hazardous tasks),
+    <em>Participative</em> (consults knowledgeable expert followers in choices), and
+    <em>Achievement-Oriented</em> (sets challenging stretch targets showing confidence in capable teams).<br>
+    Behavior-outcome strength is moderated by <strong>Environmental Contingency Factors</strong> (task structure, formal authority system, workgroup norms) and follower <strong>Personal Characteristics</strong> (locus of control, experience, perceived ability).</li>
+  <li><strong>4. Vroom-Yetton-Jago Decision-Making Model:</strong> Prescribes how much subordinate participation a leader should invite—ranging from solo autocratic decision to full group consensus—by diagnosing three criteria: <em>decision quality importance</em>, <em>subordinate acceptance need</em>, and <em>time pressure</em>.</li>
+  <li><strong>5. Charismatic Leadership Theory:</strong> Explains how leaders ignite extraordinary follower devotion across three behaviors (<em>ML-09</em> Slide 27): <strong>Envisioning / Foreseeing</strong> (creating an inspiring future), <strong>Energizing / Empowering</strong> (modeling confidence and drive), and <strong>Enabling / Guiding</strong> (supporting followers with empathy and coaching).</li>
+</ul>
+
+<h3 id="p10-development-senge">Leadership Development, 3-Layer Model &amp; Peter Senge's Learning Organization</h3>
+<p>Modern organizations treat leadership as a continuous strategic capability developed across two tracks—<strong>Group Leadership Development</strong> (aligning executive teams to act seamlessly around shared strengths/goals) and <strong>Individual Leadership Development</strong> (mentoring emerging leaders through gaps)—executed via two structured blueprints:</p>
+<ul class="def-list">
+  <li><strong>Seven-Step Leadership Development Process (Monograph Fig. 4.8):</strong> (1) Determine best leadership style for strategy → (2) Identify current &amp; potential leaders (using competency tools like <strong>SHL's Great Eight</strong>: creating/conceptualising, analysing/interpreting, leading/deciding, interacting/presenting, adapting/coping, supporting/cooperating, enterprising/performing, organising/executing) → (3) Diagnose leadership skill gaps → (4) Build succession plans for critical CEO/key roles → (5) Set career planning goals → (6) Deliver skills roadmaps (job rotation, stretch projects, mentoring, action learning) → (7) Run retention programmes for proven leaders.</li>
+  <li><strong>Three-Layer Leadership Development Model (Fig. 4.9):</strong> Concentric competency progression from inner to outer scope:
+    (1) <strong>Individual Core</strong> (self-awareness via assessments, personal accountability, and developing strengths);
+    (2) <strong>Relational Skills</strong> (fusing <em>Management Skills</em> for hard systems/processes and overcoming change hesitation with <em>Leadership Skills</em> for communication and vision); and
+    (3) <strong>Organisational Skills</strong> (aligning teamwork, strategy, and role-specific skills with enterprise outcomes).</li>
+  <li><strong>Peter Senge's Learning Organization:</strong> Built around uninterrupted learning, controlled experimentation, shared vision, and learning safely from mistakes rather than fear. Senge grounds leadership in balancing <strong>creative tension</strong> (honestly bridging current reality toward compelling future vision) across three non-heroic roles:
+    <strong>Leader as Architect</strong> (designing guiding mission, values, policies, and learning structures),
+    <strong>Leader as Teacher</strong> (surfacing hidden mental models and coaching systems thinking), and
+    <strong>Leader as Steward</strong> (serving both organizational employees and the broader long-term societal purpose).</li>
+</ul>
+
+<section class="topic-mcq-section" id="mcqs-topic-29" data-mcq-topic="29" data-mcq-title="29. Contingency, Situational, Decision &amp; Learning-Org Leadership"></section>
+<hr>
+
+<h2 id="qa-phase-10" class="qa-banner-h2">Exam &amp; Concept Check Q&amp;A<a class="heading-anchor" href="#qa-phase-10">#</a></h2>
+<details class="qa-card">
+  <summary id="qa-10-1">In Fiedler's Contingency Model, why does a Low-LPC (task-oriented) leader succeed in Octant 8?</summary>
+  <div class="qa-card-body">Octant 8 represents the most unfavorable situation (Poor leader-member relations, Low task structure, Weak position power). Under extreme chaos and hostility, relationship-building stalls; decisive, task-oriented structuring is required to impose order and deliver output.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-10-2">Match M1, M2, M3, and M4 follower maturity levels to Hersey-Blanchard's four styles.</summary>
+  <div class="qa-card-body"><strong>M1</strong> (unable &amp; unwilling) → <strong>Telling</strong> (High Task/Low Rel); <strong>M2</strong> (unable &amp; willing) → <strong>Selling</strong> (High Task/High Rel); <strong>M3</strong> (able &amp; unwilling/hesitant) → <strong>Participating</strong> (Low Task/High Rel); <strong>M4</strong> (able &amp; willing) → <strong>Delegating</strong> (Low Task/Low Rel).</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-10-3">What is the difference between Blake &amp; Mouton's (9,1) and (9,9) styles?</summary>
+  <div class="qa-card-body"><strong>(9,1) Task Management</strong> treats workers purely as instruments to force production output while neglecting human morale. <strong>(9,9) Team Management</strong>—the peak style—integrates maximum concern for both production and people through mutual trust and shared commitment.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-10-4">Name Peter Senge's three roles for leaders in a Learning Organization.</summary>
+  <div class="qa-card-body"><strong>(1) Architect</strong> (crafting mission, values, and systemic policies), <strong>(2) Teacher</strong> (surfacing hidden mental models and fostering systems thinking), and <strong>(3) Steward</strong> (stewardship for organizational members and the broader purpose).</div>
+</details>
+
+      </article>
+      <nav class="pager-nav" aria-label="Chapter pagination">
+        <a class="btn-secondary" href="./09-motivation.html">← Phase 9: Motivation Theories</a>
+        <a class="btn-primary" href="./11-communication-and-coordination.html">Phase 11: Communication &amp; Coord. →</a>
+      </nav>
+    </main>
+    <aside class="toc-rail" aria-label="Table of contents">
+      <div class="toc-title">On This Page</div>
+      <ul class="toc-list">
+        <li class="toc-h2"><a href="#27-leadership-concept-styles-and-vs-management">27. Leadership Concept, Styles &amp; Leadership vs. Management</a></li><li class="toc-h3"><a href="#p10-qualities-importance">Eight Qualities of a Good Leader &amp; Role Importance</a></li><li class="toc-h3"><a href="#p10-three-classic-styles">Classic Leadership Styles (+ Transactional vs. Transformational)</a></li><li class="toc-h3"><a href="#p10-leadership-vs-mgmt">Leadership vs. Management (Table 4.1 — All 10 Differences)</a></li><li class="toc-h3"><a href="#mcqs-topic-27">📝 Practice Topic 27: 20 MCQs</a></li><li class="toc-h2"><a href="#28-trait-and-behavioural-theories-of-leadership">28. Trait &amp; Behavioural Theories of Leadership</a></li><li class="toc-h3"><a href="#p10-great-man-trait">Great Man Theory &amp; Trait Theories (&quot;Leaders are Born, Not Made&quot;)</a></li><li class="toc-h3"><a href="#p10-behavioral-models">Behavioural Theories (1950s: &quot;Leadership Behavior Can Be Learned&quot;)</a></li><li class="toc-h3"><a href="#mcqs-topic-28">📝 Practice Topic 28: 20 MCQs</a></li><li class="toc-h2"><a href="#29-contingency-situational-decision-and-learning-org-leadership">29. Contingency, Situational, Decision &amp; Learning-Org Leadership</a></li><li class="toc-h3"><a href="#p10-contingency-models">Contingency, Decision &amp; Charismatic Leadership Models</a></li><li class="toc-h3"><a href="#p10-development-senge">Leadership Development, 3-Layer Model &amp; Peter Senge&#x27;s Learning Organization</a></li><li class="toc-h3"><a href="#mcqs-topic-29">📝 Practice Topic 29: 20 MCQs</a></li><li class="toc-h2"><a href="#qa-phase-10">Exam &amp; Concept Check Q&amp;A</a></li>
+      </ul>
+    </aside>
+  </div>
+  <script src="./search-index.js"></script>
+  <script src="./practice-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phase 7: Departmentation, Span of Control &amp; Delegation | Management Principles &amp; Practices Mastery</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="read-progress"></div>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" id="mobile-menu-btn" class="ctrl-btn mobile-menu-btn" aria-label="Toggle chapter menu">☰ Chapters</button>
+    <a class="brand" href="../index.html">
+      <span class="brand-badge">M</span>
+      <span>MPP Mastery</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-pill" href="../index.html">Dashboard</a>
+      <a class="nav-pill active" href="./01-management-fundamentals.html">Chapters</a>
+      <a class="nav-pill" href="./practice.html">Practice Bank</a>
+      <a class="nav-pill" href="./diagrams.html">Diagrams</a>
+      <a class="nav-pill" href="./scientists.html">Scientists</a>
+    </nav>
+  </div>
+  <div class="topbar-controls">
+    <button type="button" id="search-open-btn" class="ctrl-btn" title="Quick Search (Ctrl+K or /)">
+      <span>Search</span>
+      <span class="kbd-hint">Ctrl+K</span>
+    </button>
+    <button type="button" id="font-dec" class="ctrl-btn" title="Decrease font size" aria-label="Decrease font size">A-</button>
+    <button type="button" id="font-inc" class="ctrl-btn" title="Increase font size" aria-label="Increase font size">A+</button>
+    <button type="button" id="focus-toggle" class="ctrl-btn" title="Focus reading mode (F)" aria-pressed="false">Focus <span class="kbd-hint">F</span></button>
+    <div class="theme-picker-wrap">
+      <button type="button" id="theme-toggle" class="ctrl-btn" aria-haspopup="true">
+        <span>Theme:</span>
+        <span class="theme-btn-label">Cool Slate</span>
+      </button>
+      <div id="theme-picker-menu" role="menu" aria-label="Color modes"></div>
+    </div>
+  </div>
+</header>
+<div id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Quick search">
+  <div class="search-modal">
+    <div class="search-modal-header">
+      <span>🔎</span>
+      <input type="search" id="search-modal-input" placeholder="Search topics, theories, theorists, diagrams, or MCQs..." autocomplete="off">
+      <span class="kbd-hint">Esc</span>
+    </div>
+    <div id="search-modal-results"></div>
+  </div>
+</div>
+  <div class="study-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Chapter navigation">
+  <div class="sidebar-title">Study Phases (1–12)</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./01-management-fundamentals.html"><span>01. Mgmt Fundamentals</span><span class="phase-dot" data-phase-dot="1" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./02-managerial-roles-and-skills.html"><span>02. Roles, Skills &amp; Levels</span><span class="phase-dot" data-phase-dot="2" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./03-evolution-of-management-thought.html"><span>03. Evolution of Thought</span><span class="phase-dot" data-phase-dot="3" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./04-management-planning.html"><span>04. Management Planning</span><span class="phase-dot" data-phase-dot="4" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./05-decision-making.html"><span>05. Decision Making</span><span class="phase-dot" data-phase-dot="5" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./06-organizing-and-structure.html"><span>06. Organizing &amp; Structure</span><span class="phase-dot" data-phase-dot="6" title="Completion status"></span></a></li><li><a class="sidebar-link active" href="./07-departmentation-and-delegation.html"><span>07. Departmentation &amp; Delegation</span><span class="phase-dot" data-phase-dot="7" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./08-directing.html"><span>08. Directing Function</span><span class="phase-dot" data-phase-dot="8" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./09-motivation.html"><span>09. Motivation Theories</span><span class="phase-dot" data-phase-dot="9" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./10-leadership.html"><span>10. Leadership Dynamics</span><span class="phase-dot" data-phase-dot="10" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./11-communication-and-coordination.html"><span>11. Communication &amp; Coord.</span><span class="phase-dot" data-phase-dot="11" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./12-controlling.html"><span>12. Controlling &amp; Techniques</span><span class="phase-dot" data-phase-dot="12" title="Completion status"></span></a></li>
+  </ul>
+  <hr style="margin:0.85rem 0;">
+  <div class="sidebar-title">Tools</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./practice.html?phase=7"><span>Practice Phase 7</span></a></li>
+    <li><a class="sidebar-link" href="./diagrams.html"><span>All 16 Diagrams</span></a></li>
+    <li><a class="sidebar-link" href="./scientists.html"><span>All 63 Scientists</span></a></li>
+    <li><a class="sidebar-link" href="../index.html"><span>Master Dashboard</span></a></li>
+  </ul>
+</aside>
+    <main class="doc-main">
+      <div class="doc-header-bar">
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="../index.html">← Dashboard</a>
+          <span class="module-tag">Module III · CO-3</span>
+          <span class="priority-badge">High-Yield Structural Mechanics</span>
+        </div>
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="./practice.html?phase=7">Practice Phase 7 MCQs</a>
+          <button type="button" class="phase-toggle-btn" data-toggle-phase="7">Mark Complete</button>
+        </div>
+      </div>
+      <article class="doc-content">
+        <h1>Phase 7: Departmentation, Span of Control &amp; Delegation</h1>
+        <p class="t-sub" style="color:var(--text-muted); margin-top:-0.25rem;">
+          <strong>Source Material:</strong> Departmentation-07.pdf, unit 3 pdf.pdf
+        </p>
+        
+<blockquote class="callout-tip">
+  <span class="callout-label">Module III · CO-3 (Departmentation-07.pdf &amp; unit 3 pdf.pdf)</span>
+  Covers why and how enterprises group tasks into specialized departments (Meaning, Need, Importance, Process, and 6 Methods with Indian/global examples), Wide vs. Narrow Span of Management and all 10 influencing factors, plus Authority/Responsibility, Delegation, and Centralization vs. Decentralization.
+</blockquote>
+
+<h2 id="19-departmentation-meaning-need-importance-and-methods" class="topic-banner">19. Departmentation: Meaning, Need, Importance &amp; Methods<a class="heading-anchor" href="#19-departmentation-meaning-need-importance-and-methods">#</a></h2>
+
+<p><strong>Departmentation</strong> (derived from "department," denoting an organization's distinct operational unit) is the structural process of grouping related activities or functions into smaller, manageable, specialized units so managers oversee focused scopes and workers deepen expertise.</p>
+
+<h3 id="p7-need-importance-process">Need, Importance &amp; Process of Departmentation</h3>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Six Needs for Departmentation</th><th>Six Importance Benefits Delivered</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <ul>
+            <li><strong>1. Specialization:</strong> Lets staff build narrow deep proficiency instead of juggling unrelated chores.</li>
+            <li><strong>2. Coordination:</strong> Aligns closely connected tasks under one departmental manager.</li>
+            <li><strong>3. Control:</strong> Creates manageable units whose KPIs and budgets can be monitored reliably.</li>
+            <li><strong>4. Accountability:</strong> Assigns clear ownership of unit outcomes and errors.</li>
+            <li><strong>5. Growth &amp; Expansion:</strong> Allows smooth scaling without overwhelming one central boss.</li>
+            <li><strong>6. Resource Utilization:</strong> Pools equipment and skilled experts where needed most.</li>
+          </ul>
+        </td>
+        <td>
+          <ul>
+            <li><strong>1. Optimal Resource Utilization:</strong> Cuts wasteful overlap across teams and equipment.</li>
+            <li><strong>2. Streamlined Decision Making:</strong> Unit heads resolve specialized issues swiftly near the action.</li>
+            <li><strong>3. Improved Communication:</strong> Tightly related teams share vocabulary and daily visibility.</li>
+            <li><strong>4. Increased Employee Motivation:</strong> Clear career ladders and unit identity energize staff.</li>
+            <li><strong>5. Adaptability &amp; Flexibility:</strong> Individual divisions adjust cleanly to product/market changes.</li>
+            <li><strong>6. Efficient Control &amp; Oversight:</strong> Top executives audit unit profitability and performance easily.</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h4>Process Involved in Departmentation</h4>
+<ol class="step-list">
+  <li><strong>Step 1 — Identify Activities:</strong> List every operational, administrative, and support activity required to realize enterprise plans.</li>
+  <li><strong>Step 2 — Group Similar Activities:</strong> Cluster related tasks logically (by function, product, territory, customer, or process) into cohesive departments.</li>
+  <li><strong>Step 3 — Assign Departmental Heads:</strong> Appoint capable managers and assign qualified staff to each newly formed department.</li>
+  <li><strong>Step 4 — Define Authority &amp; Inter-Unit Links:</strong> Clarify each head's decision authority, budget scope, and horizontal coordination channels across sister departments.</li>
+</ol>
+
+<figure class="visual-figure">
+  <img src="./assets/diagrams/10-departmentation-methods.svg" alt="Six Methods of Departmentation Charts" loading="lazy">
+  <figcaption>Figure 7.1: Six methods/bases of departmentation with corporate examples from Departmentation-07 and Unit 3.</figcaption>
+</figure>
+
+<h3 id="p7-six-methods">Six Methods of Departmentation: Examples, Pros &amp; Cons</h3>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Method / Basis</th><th>Unit 3 Example</th><th>Key Advantages</th><th>Key Disadvantages</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>A. By Functions</strong></td>
+        <td>Production, Marketing, Finance, HR</td>
+        <td>Most logical/natural form; guarantees all vital business functions receive focus; achieves occupational specialization and eliminates duplication; simplifies manager training in a narrow domain; strengthens top control.</td>
+        <td>Triggers inter-departmental turf conflicts; narrow functional heads gain little training for general CEO roles; blurs profit responsibility for single products; creates horizontal coordination bottlenecks and inflexibility.</td>
+      </tr>
+      <tr>
+        <td><strong>B. By Products</strong></td>
+        <td>ITC Ltd. (Foods, Personal Care, Tobacco); Two/Three/Four-Wheeler Depts</td>
+        <td>Sharp focus on each product line facilitating expansion/diversification; exploits specialized plant facilities; fixes clear product-line profit accountability; provides ideal general-manager training ground; adapts swiftly to product demand shifts.</td>
+        <td>High operating cost from duplicating specialists and facilities across every product division; sacrifices centralized finance/accounting economies; division heads may over-assert autonomy; plant under-utilization when one product lags.</td>
+      </tr>
+      <tr>
+        <td><strong>C. By Territory / Geography</strong></td>
+        <td>Amazon India (North, South, East, West Zones)</td>
+        <td>Adapts products and sales to local customs, preferences, and styles; captures intimate market intelligence; cuts freight, rent, and labor expenses while saving transit time; strengthens local coordination and gives regional heads broad autonomy.</td>
+        <td>Head-office control and communication become sluggish across distant branches; shortage of scarce multi-skilled regional general managers; duplicated regional accounting/HR teams raise costs; sparks regional branch rivalries.</td>
+      </tr>
+      <tr>
+        <td><strong>D. By Customers</strong></td>
+        <td>SBI (Retail, Corporate, NRI Banking; Personal/Housing/Car Loans)</td>
+        <td>Tailors dedicated attention to distinct buyer preferences; raises customer goodwill and retention; builds deep staff expertise on specific client segments.</td>
+        <td>Applicable largely within marketing/sales rather than full production; triggers under-utilization during off-peak seasons for certain segments; duplicates administrative overheads; unit heads press for special discounts/perks.</td>
+      </tr>
+      <tr>
+        <td><strong>E. By Process / Equipment</strong></td>
+        <td>Textile Mill (Spinning, Weaving, Dyeing, Finishing)</td>
+        <td>Groups machines and workers around sequential technical steps for high economic efficiency, specialized operator skill, and dedicated plant/equipment maintenance.</td>
+        <td>Because every downstream step depends tightly on upstream output, stalling or defects at one stage halt the line and spark inter-manager blame; inapplicable where work lacks distinct sequential steps.</td>
+      </tr>
+      <tr>
+        <td><strong>F. Matrix (Hybrid)</strong></td>
+        <td>TCS (IT Consulting: Project Mgr + Functional Mgr)</td>
+        <td>Merges deep functional technical mastery with agile client-project delivery on complex cross-disciplinary contracts.</td>
+        <td>Dual reporting creates boss-vs-boss priority conflicts, complex coordination, and elevated administrative overhead.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<section class="topic-mcq-section" id="mcqs-topic-19" data-mcq-topic="19" data-mcq-title="19. Departmentation: Meaning, Need, Importance &amp; Methods"></section>
+<hr>
+
+<h2 id="20-span-of-management-control" class="topic-banner">20. Span of Management (Control)<a class="heading-anchor" href="#20-span-of-management-control">#</a></h2>
+
+<p><strong>Span of Management (Span of Control)</strong> defines the optimal number of subordinates a single manager can supervise effectively. Selecting wide vs. narrow spans directly determines the overall height and communication speed of the organization chart:</p>
+<ul class="def-list">
+  <li><strong>Wide Span → Flat Structure:</strong> Each manager supervises many direct reports (e.g., 20–30 agents). Requires fewer vertical management layers—accelerating upward/downward communication, cutting managerial salary overhead, and encouraging subordinate autonomy, though offering less intensive coaching per person.</li>
+  <li><strong>Narrow Span → Tall Structure:</strong> Each manager oversees only a small cluster (e.g., 4–6 reports). Creates many hierarchical tiers—delivering close supervision, tight quality control, and personal mentoring for complex tasks, yet increasing administrative expenses and delaying vertical decisions.</li>
+</ul>
+
+<figure class="visual-figure">
+  <img src="./assets/diagrams/11-span-centralization.svg" alt="Narrow vs Wide Span of Control and Centralization vs Decentralization" loading="lazy">
+  <figcaption>Figure 7.2: Tall narrow-span vs. flat wide-span hierarchies alongside centralized vs. decentralized authority.</figcaption>
+</figure>
+
+<h3 id="p7-ten-span-factors">Ten Factors Affecting Span of Control (Unit 3 §3.7.2)</h3>
+<ol class="step-list">
+  <li><strong>Capacity of the Manager:</strong> Seasoned managers with strong delegation, clarity, and leadership skills safely manage wider spans (e.g., 20 reports) than inexperienced supervisors (e.g., 5).</li>
+  <li><strong>Capacity of Subordinates:</strong> Skilled, well-trained professionals require minimal handholding (wider span) compared to entry-level trainees needing continuous checks.</li>
+  <li><strong>Nature of Work:</strong> Standardized, repetitive call-center duties allow a wide span (~30 agents), whereas complex surgical or critical R&amp;D work requires a tight narrow span.</li>
+  <li><strong>Degree of Decentralization:</strong> Empowering teams with local decision authority cuts upward referral traffic, allowing managers to oversee wider groups.</li>
+  <li><strong>Use of Technology:</strong> Real-time MIS dashboards, email, CRM, and project software expand a manager's oversight capacity beyond face-to-face limits.</li>
+  <li><strong>Physical Location of Subordinates:</strong> Teams co-located under one roof support wider spans than widely dispersed field units across multiple cities.</li>
+  <li><strong>Level of Management:</strong> Top executives handling unpredictable strategic trade-offs keep narrower spans than first-line operational supervisors managing routine tasks.</li>
+  <li><strong>Clarity of Plans &amp; Procedures:</strong> Clear SOPs, measurable targets, and explicit job descriptions eliminate daily confusion and enable wider spans.</li>
+  <li><strong>Time Available for Supervision:</strong> Managers heavily burdened by strategy meetings or external client travel must maintain narrower spans.</li>
+  <li><strong>Interpersonal Relationships:</strong> Strong mutual trust, openness, and rapport between manager and subordinates reduce defensive micromanagement, safely widening span.</li>
+</ol>
+
+<section class="topic-mcq-section" id="mcqs-topic-20" data-mcq-topic="20" data-mcq-title="20. Span of Management (Control)"></section>
+<hr>
+
+<h2 id="21-authority-responsibility-delegation-and-decentralization" class="topic-banner">21. Authority, Responsibility, Delegation &amp; Decentralization<a class="heading-anchor" href="#21-authority-responsibility-delegation-and-decentralization">#</a></h2>
+
+<h3 id="p7-authority-delegation">Authority, Responsibility, Line vs. Staff &amp; Delegation</h3>
+<ul class="def-list">
+  <li><strong>Authority vs. Responsibility:</strong> <em>Authority</em> is the legitimate institutional right vested in a position to make decisions, deploy resources, and command compliance. <em>Responsibility</em> is the corresponding obligation/duty to execute assigned tasks properly. Both must go hand-in-hand (<em>parity</em>): authority without accountability breeds recklessness, while responsibility without authority paralyzes execution.</li>
+  <li><strong>Line vs. Staff Relations (Unit 3 §3.13):</strong> <em>Line authority</em> flows down the direct operational chain of command, whereas <em>Staff authority</em> provides specialized advisory expertise (HR, Legal, Finance, QC) without direct line command. <em>Benefits:</em> unites specialist knowledge with line accountability and promotes expertise. <em>Risk:</em> overlapping jurisdictions can trigger line-vs-staff friction unless advisory vs. command roles are kept crystal clear.</li>
+  <li><strong>Delegation &amp; Its Three Advantages (Unit 3 §§3.10–3.11):</strong> Delegation is the systematic downward assignment of task responsibility paired with commensurate decision-making authority from a superior to a subordinate (while the superior retains ultimate accountability). It yields three critical gains: (1) <strong>Develops Subordinates</strong> through hands-on decision ownership, (2) <strong>Improves Organizational Efficiency</strong> by placing choices closer to action, and (3) <strong>Frees Manager's Time</strong> to focus on high-leverage planning and strategy rather than routine chores.</li>
+</ul>
+
+<h3 id="p7-central-vs-decentral">Centralization vs. Decentralization Comparison</h3>
+<p><strong>Centralization</strong> retains planning, policy, and operational decision-making exclusively at the top apex level. <strong>Decentralization</strong> systematically disperses decision-making philosophy across middle and operational managers throughout the enterprise so teams can act on local issues without waiting for senior-executive approval.</p>
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Dimension</th><th>Centralized Structure</th><th>Decentralized Structure</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Decision-Making Authority</strong></td><td>Concentrated firmly at top apex level; ensures uniform enterprise-wide standards.</td><td>Systematically spread across middle and lower management tiers near customer/field action.</td></tr>
+      <tr><td><strong>Control &amp; Autonomy</strong></td><td>Tight vertical control; taller hierarchies and strict approval gates.</td><td>Greater local autonomy, empowerment, and flatter structures with fewer layers.</td></tr>
+      <tr><td><strong>Communication &amp; Morale</strong></td><td>Predominantly vertical top-down chains; slower response to local exceptions.</td><td>Open horizontal dialogue encouraging employee initiative, motivation, and manager grooming.</td></tr>
+      <tr><td><strong>Flexibility &amp; Fit</strong></td><td>Less flexible; suited to military command, tight compliance, or homogeneous small firms.</td><td>Highly adaptable to regional/local shifts; ideal for multinational corporations (MNCs) and dynamic tech firms.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<section class="topic-mcq-section" id="mcqs-topic-21" data-mcq-topic="21" data-mcq-title="21. Authority, Responsibility, Delegation &amp; Decentralization"></section>
+<hr>
+
+<h2 id="qa-phase-7" class="qa-banner-h2">Exam &amp; Concept Check Q&amp;A<a class="heading-anchor" href="#qa-phase-7">#</a></h2>
+<details class="qa-card">
+  <summary id="qa-7-1">Which departmentation method best prepares functional managers for CEO/top-management succession, and why?</summary>
+  <div class="qa-card-body"><strong>Product (or Territorial) Departmentation</strong> acts as an exceptional training ground for future general managers because each semi-autonomous product division integrates production, finance, HR, and marketing—unlike narrow <strong>Functional Departmentation</strong>, where specialists rarely gain cross-functional general management exposure.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-7-2">How does Delegation differ from Decentralization?</summary>
+  <div class="qa-card-body"><strong>Delegation</strong> is an individual manager-to-subordinate operational act of assigning tasks and authority (compulsory in any growing firm). <strong>Decentralization</strong> is an organization-wide strategic policy systematically dispersing decision-making authority across all lower tiers.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-7-3">Why does a call-center supervisor have a wider span of control than a chief surgical administrator?</summary>
+  <div class="qa-card-body">Call-center tasks are standardized and repetitive with clear SOPs and automated CRM dashboards, allowing a wide span (30+ agents). Complex, high-stakes, variable surgical/medical judgments require intensive coordination and narrow spans.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-7-4">What is the primary drawback of Process/Equipment Departmentation?</summary>
+  <div class="qa-card-body">Because downstream departments (e.g., Dyeing and Finishing in textiles) depend strictly on output from preceding stages (Spinning and Weaving), delays or defects in any single process stall the entire chain and ignite inter-departmental conflict.</div>
+</details>
+
+      </article>
+      <nav class="pager-nav" aria-label="Chapter pagination">
+        <a class="btn-secondary" href="./06-organizing-and-structure.html">← Phase 6: Organizing &amp; Structure</a>
+        <a class="btn-primary" href="./08-directing.html">Phase 8: Directing Function →</a>
+      </nav>
+    </main>
+    <aside class="toc-rail" aria-label="Table of contents">
+      <div class="toc-title">On This Page</div>
+      <ul class="toc-list">
+        <li class="toc-h2"><a href="#19-departmentation-meaning-need-importance-and-methods">19. Departmentation: Meaning, Need, Importance &amp; Methods</a></li><li class="toc-h3"><a href="#p7-need-importance-process">Need, Importance &amp; Process of Departmentation</a></li><li class="toc-h3"><a href="#p7-six-methods">Six Methods of Departmentation: Examples, Pros &amp; Cons</a></li><li class="toc-h3"><a href="#mcqs-topic-19">📝 Practice Topic 19: 20 MCQs</a></li><li class="toc-h2"><a href="#20-span-of-management-control">20. Span of Management (Control)</a></li><li class="toc-h3"><a href="#p7-ten-span-factors">Ten Factors Affecting Span of Control (Unit 3 §3.7.2)</a></li><li class="toc-h3"><a href="#mcqs-topic-20">📝 Practice Topic 20: 20 MCQs</a></li><li class="toc-h2"><a href="#21-authority-responsibility-delegation-and-decentralization">21. Authority, Responsibility, Delegation &amp; Decentralization</a></li><li class="toc-h3"><a href="#p7-authority-delegation">Authority, Responsibility, Line vs. Staff &amp; Delegation</a></li><li class="toc-h3"><a href="#p7-central-vs-decentral">Centralization vs. Decentralization Comparison</a></li><li class="toc-h3"><a href="#mcqs-topic-21">📝 Practice Topic 21: 20 MCQs</a></li><li class="toc-h2"><a href="#qa-phase-7">Exam &amp; Concept Check Q&amp;A</a></li>
+      </ul>
+    </aside>
+  </div>
+  <script src="./search-index.js"></script>
+  <script src="./practice-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

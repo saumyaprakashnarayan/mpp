@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" role="img" aria-label="Fayol&#x27;s Scalar Chain, Gangplank &amp; Industrial Activities">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="456" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Fayol&#x27;s Scalar Chain, Gangplank &amp; Industrial Activities</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">Scalar Chain Line of Authority, Lateral Gangplank Shortcut &amp; Six Industrial Activities</text>
+<rect x="30" y="82" width="430" height="355" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="245" y="110" text-anchor="middle" class="t-h" style="fill:#1e40af">Fayol&#x27;s Scalar Chain &amp; Gangplank (Bridge)</text>
+<line x1="245" y1="145" x2="195" y2="210" stroke="#1d4ed8" stroke-width="2.5"/>
+<line x1="245" y1="145" x2="295" y2="210" stroke="#1d4ed8" stroke-width="2.5"/>
+<line x1="195" y1="210" x2="145" y2="275" stroke="#1d4ed8" stroke-width="2.5"/>
+<line x1="295" y1="210" x2="345" y2="275" stroke="#1d4ed8" stroke-width="2.5"/>
+<line x1="145" y1="275" x2="95" y2="340" stroke="#1d4ed8" stroke-width="2.5"/>
+<line x1="345" y1="275" x2="395" y2="340" stroke="#1d4ed8" stroke-width="2.5"/>
+<line x1="165" y1="275" x2="325" y2="275" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arr)" stroke-dasharray="6,4"/>
+<text x="245" y="265" text-anchor="middle" class="t-h" style="fill:#b91c1c">Gangplank (Direct Link)</text>
+<line x1="215" y1="210" x2="275" y2="210" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5,4"/>
+<circle cx="245" cy="145" r="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="245" y="150" text-anchor="middle" class="t-h" style="fill:#1e40af">A</text>
+<circle cx="195" cy="210" r="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="195" y="215" text-anchor="middle" class="t-h" style="fill:#1e40af">B</text>
+<circle cx="145" cy="275" r="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="145" y="280" text-anchor="middle" class="t-h" style="fill:#1e40af">C</text>
+<circle cx="95" cy="340" r="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="95" y="345" text-anchor="middle" class="t-h" style="fill:#1e40af">D</text>
+<circle cx="295" cy="210" r="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="295" y="215" text-anchor="middle" class="t-h" style="fill:#1e40af">E</text>
+<circle cx="345" cy="275" r="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="345" y="280" text-anchor="middle" class="t-h" style="fill:#1e40af">F</text>
+<circle cx="395" cy="340" r="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="395" y="345" text-anchor="middle" class="t-h" style="fill:#1e40af">G</text>
+<text x="245" y="395" text-anchor="middle" class="t-b">Routine path climbs via A; urgent peer coordination uses C ↔ F</text>
+<text x="245" y="415" text-anchor="middle" class="t-b">with superiors&#x27; consent (balances hierarchy &amp; agility).</text>
+<rect x="480" y="82" width="410" height="355" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="685" y="110" text-anchor="middle" class="t-h" style="fill:#15803d">Fayol&#x27;s 6 Industrial Activities &amp; 5 Functions</text>
+<rect x="500" y="128" width="370" height="38" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="515" y="152" text-anchor="start" class="t-h" style="fill:#64748b">1. Technical:</text>
+<text x="620" y="152" text-anchor="start" class="t-b">Production, manufacturing &amp; maintenance</text>
+<rect x="500" y="176" width="370" height="38" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="515" y="200" text-anchor="start" class="t-h" style="fill:#64748b">2. Commercial:</text>
+<text x="620" y="200" text-anchor="start" class="t-b">Buying, selling &amp; market exchange</text>
+<rect x="500" y="224" width="370" height="38" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="515" y="248" text-anchor="start" class="t-h" style="fill:#64748b">3. Financial:</text>
+<text x="620" y="248" text-anchor="start" class="t-b">Capital search &amp; optimum utilization</text>
+<rect x="500" y="272" width="370" height="38" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="515" y="296" text-anchor="start" class="t-h" style="fill:#64748b">4. Security:</text>
+<text x="620" y="296" text-anchor="start" class="t-b">Protection of property &amp; personnel</text>
+<rect x="500" y="320" width="370" height="38" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="515" y="344" text-anchor="start" class="t-h" style="fill:#64748b">5. Accounting:</text>
+<text x="620" y="344" text-anchor="start" class="t-b">Stocktaking, balance sheets &amp; statistics</text>
+<rect x="500" y="368" width="370" height="38" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="515" y="392" text-anchor="start" class="t-h" style="fill:#15803d">6. Managerial:</text>
+<text x="620" y="392" text-anchor="start" class="t-b">Plan · Organize · Command · Coord. · Control</text>
+</svg>

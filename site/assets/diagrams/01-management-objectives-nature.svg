@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-label="Management Objectives &amp; Nature">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="466" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Management Objectives &amp; Nature</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">Core Perspectives, Three Objective Pillars &amp; Seven Characteristics (Unit 1)</text>
+<rect x="30" y="80" width="405" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="232" y="108" text-anchor="middle" class="t-h" style="fill:#1e40af">Three Pillars of Management Objectives</text>
+<rect x="50" y="128" width="365" height="72" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="232" y="156" text-anchor="middle" class="t-h" style="fill:#1d4ed8">1. Organizational Objectives</text>
+<text x="232" y="178" text-anchor="middle" class="t-b">Survival, Profitability, Growth &amp; Proper Resource Use</text>
+<rect x="50" y="218" width="365" height="72" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="232" y="246" text-anchor="middle" class="t-h" style="fill:#15803d">2. Social Objectives</text>
+<text x="232" y="268" text-anchor="middle" class="t-b">Quality goods, fair prices, employment &amp; eco-responsibility</text>
+<rect x="50" y="308" width="365" height="72" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="232" y="336" text-anchor="middle" class="t-h" style="fill:#b45309">3. Personnel Objectives</text>
+<text x="232" y="358" text-anchor="middle" class="t-b">Fair remuneration, growth, recognition &amp; safe work life</text>
+<text x="232" y="412" text-anchor="middle" class="t-b" style="fill:#334155">4 Broad Goals: Resources · Performance · Best Talent · Future Plans</text>
+<rect x="455" y="80" width="435" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="672" y="108" text-anchor="middle" class="t-h" style="fill:#0f766e">Seven Key Characteristics of Management</text>
+<rect x="475" y="126" width="395" height="36" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="488" y="148" text-anchor="start" class="t-h" style="fill:#1d4ed8">1. Goal-Oriented:</text>
+<text x="640" y="148" text-anchor="start" class="t-b">Purposeful means to organizational targets</text>
+<rect x="475" y="170" width="395" height="36" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+<text x="488" y="192" text-anchor="start" class="t-h" style="fill:#0f766e">2. Universal:</text>
+<text x="640" y="192" text-anchor="start" class="t-b">Needed in business, clubs, army &amp; govt</text>
+<rect x="475" y="214" width="395" height="36" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="488" y="236" text-anchor="start" class="t-h" style="fill:#7c3aed">3. Integrative Force:</text>
+<text x="640" y="236" text-anchor="start" class="t-b">Unifies human, physical &amp; money resources</text>
+<rect x="475" y="258" width="395" height="36" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+<text x="488" y="280" text-anchor="start" class="t-h" style="fill:#b45309">4. Social Process:</text>
+<text x="640" y="280" text-anchor="start" class="t-b">Done by, through, and for people</text>
+<rect x="475" y="302" width="395" height="36" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.8"/>
+<text x="488" y="324" text-anchor="start" class="t-h" style="fill:#be123c">5. Multidisciplinary:</text>
+<text x="640" y="324" text-anchor="start" class="t-b">Draws from Psych, Econ &amp; Engineering</text>
+<rect x="475" y="346" width="395" height="36" rx="8" fill="#ffffff" stroke="#0369a1" stroke-width="1.8"/>
+<text x="488" y="368" text-anchor="start" class="t-h" style="fill:#0369a1">6. Continuous:</text>
+<text x="640" y="368" text-anchor="start" class="t-b">Ongoing cyclic POSDC management flow</text>
+<rect x="475" y="390" width="395" height="36" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.8"/>
+<text x="488" y="412" text-anchor="start" class="t-h" style="fill:#15803d">7. Intangible Force:</text>
+<text x="640" y="412" text-anchor="start" class="t-b">Unseen force felt visibly through results</text>
+</svg>

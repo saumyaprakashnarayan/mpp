@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-label="Decision-Making Process &amp; Styles">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="466" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Decision-Making Process &amp; Styles</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">7-Step Decision Process, 2×2 Decision-Making Styles &amp; Cognitive Models</text>
+<rect x="25" y="82" width="415" height="368" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="232" y="108" text-anchor="middle" class="t-h" style="fill:#1e40af">7 Steps to Effective Decision Making</text>
+<rect x="45" y="124" width="255" height="32" rx="7" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="57" y="145" text-anchor="start" class="t-h" style="fill:#1e40af">1. Identify the Decision</text>
+<line x1="172" y1="156" x2="190" y2="168" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="63" y="169" width="255" height="32" rx="7" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="75" y="190" text-anchor="start" class="t-h" style="fill:#1e40af">2. Gather Relevant Information</text>
+<line x1="190" y1="201" x2="208" y2="213" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="81" y="214" width="255" height="32" rx="7" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="93" y="235" text-anchor="start" class="t-h" style="fill:#1e40af">3. Identify Alternatives</text>
+<line x1="208" y1="246" x2="226" y2="258" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="99" y="259" width="255" height="32" rx="7" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="111" y="280" text-anchor="start" class="t-h" style="fill:#1e40af">4. Weigh the Evidence</text>
+<line x1="226" y1="291" x2="244" y2="303" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="117" y="304" width="255" height="32" rx="7" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="129" y="325" text-anchor="start" class="t-h" style="fill:#1e40af">5. Choose Among Alternatives</text>
+<line x1="244" y1="336" x2="262" y2="348" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="135" y="349" width="255" height="32" rx="7" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="147" y="370" text-anchor="start" class="t-h" style="fill:#1e40af">6. Take Action</text>
+<line x1="262" y1="381" x2="280" y2="393" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="153" y="394" width="255" height="32" rx="7" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="165" y="415" text-anchor="start" class="t-h" style="fill:#1e40af">7. Review Your Decision</text>
+<rect x="460" y="82" width="435" height="368" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="677" y="108" text-anchor="middle" class="t-h" style="fill:#9a3412">Decision-Making Styles Matrix</text>
+<line x1="520" y1="330" x2="520" y2="132" stroke="#0f172a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="488" y="230" transform="rotate(-90 488 230)" text-anchor="middle" class="t-h">Tolerance for Ambiguity</text>
+<text x="508" y="145" text-anchor="end" class="t-b">High</text>
+<text x="508" y="328" text-anchor="end" class="t-b">Low</text>
+<line x1="525" y1="338" x2="865" y2="338" stroke="#0f172a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="565" y="358" text-anchor="middle" class="t-h">Rational</text>
+<text x="825" y="358" text-anchor="middle" class="t-h">Intuitive</text>
+<text x="695" y="358" text-anchor="middle" class="t-sub">Way of Thinking →</text>
+<rect x="532" y="134" width="168" height="94" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="616" y="168" text-anchor="middle" class="t-h" style="fill:#15803d">ANALYTIC</text>
+<text x="616" y="190" text-anchor="middle" class="t-b">Careful, data-rich,</text>
+<text x="616" y="207" text-anchor="middle" class="t-b">tolerates ambiguity</text>
+<rect x="706" y="134" width="168" height="94" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="790" y="168" text-anchor="middle" class="t-h" style="fill:#b45309">CONCEPTUAL</text>
+<text x="790" y="190" text-anchor="middle" class="t-b">Broad vision, creative,</text>
+<text x="790" y="207" text-anchor="middle" class="t-b">long-range focus</text>
+<rect x="532" y="234" width="168" height="94" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+<text x="616" y="268" text-anchor="middle" class="t-h" style="fill:#92400e">DIRECTIVE</text>
+<text x="616" y="290" text-anchor="middle" class="t-b">Fast, efficient, logical,</text>
+<text x="616" y="307" text-anchor="middle" class="t-b">low ambiguity</text>
+<rect x="706" y="234" width="168" height="94" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="790" y="268" text-anchor="middle" class="t-h" style="fill:#6d28d9">BEHAVIOURAL</text>
+<text x="790" y="290" text-anchor="middle" class="t-b">People-oriented,</text>
+<text x="790" y="307" text-anchor="middle" class="t-b">collaborative</text>
+<rect x="480" y="380" width="395" height="54" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="677" y="402" text-anchor="middle" class="t-h" style="fill:#b91c1c">Alternatives to Classical Rationality:</text>
+<text x="677" y="422" text-anchor="middle" class="t-b">Bounded Rationality (Simon) · Prospect Theory (Kahneman)</text>
+</svg>

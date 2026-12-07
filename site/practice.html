@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Bank (700 MCQs &amp; 60 Exam Q&amp;As) | Management Principles &amp; Practices Mastery</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="read-progress"></div>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" id="mobile-menu-btn" class="ctrl-btn mobile-menu-btn" aria-label="Toggle chapter menu">☰ Chapters</button>
+    <a class="brand" href="../index.html">
+      <span class="brand-badge">M</span>
+      <span>MPP Mastery</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-pill" href="../index.html">Dashboard</a>
+      <a class="nav-pill" href="./01-management-fundamentals.html">Chapters</a>
+      <a class="nav-pill active" href="./practice.html">Practice Bank</a>
+      <a class="nav-pill" href="./diagrams.html">Diagrams</a>
+      <a class="nav-pill" href="./scientists.html">Scientists</a>
+    </nav>
+  </div>
+  <div class="topbar-controls">
+    <button type="button" id="search-open-btn" class="ctrl-btn" title="Quick Search (Ctrl+K or /)">
+      <span>Search</span>
+      <span class="kbd-hint">Ctrl+K</span>
+    </button>
+    <button type="button" id="font-dec" class="ctrl-btn" title="Decrease font size" aria-label="Decrease font size">A-</button>
+    <button type="button" id="font-inc" class="ctrl-btn" title="Increase font size" aria-label="Increase font size">A+</button>
+    <button type="button" id="focus-toggle" class="ctrl-btn" title="Focus reading mode (F)" aria-pressed="false">Focus <span class="kbd-hint">F</span></button>
+    <div class="theme-picker-wrap">
+      <button type="button" id="theme-toggle" class="ctrl-btn" aria-haspopup="true">
+        <span>Theme:</span>
+        <span class="theme-btn-label">Cool Slate</span>
+      </button>
+      <div id="theme-picker-menu" role="menu" aria-label="Color modes"></div>
+    </div>
+  </div>
+</header>
+<div id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Quick search">
+  <div class="search-modal">
+    <div class="search-modal-header">
+      <span>🔎</span>
+      <input type="search" id="search-modal-input" placeholder="Search topics, theories, theorists, diagrams, or MCQs..." autocomplete="off">
+      <span class="kbd-hint">Esc</span>
+    </div>
+    <div id="search-modal-results"></div>
+  </div>
+</div>
+  <main class="practice-main">
+    <section class="practice-header-card">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem;">
+        <div>
+          <span class="hero-kicker">Active Recall Practice Engine</span>
+          <h1 style="margin:0.25rem 0 0.35rem; font-size:1.7rem;">Unified Practice Bank</h1>
+          <p style="margin:0; color:var(--text-muted);">
+            Synced live with all 12 study chapters via <code>localStorage</code>. Clicking a wrong MCQ option highlights only your pick without spoiling the answer until you click <strong>Reveal Answer &amp; Explanation</strong>.
+          </p>
+        </div>
+        <a class="btn-secondary" href="../index.html">← Dashboard</a>
+      </div>
+    </section>
+
+    <div class="practice-tabs" role="tablist">
+      <button type="button" id="tab-mcq" class="tab-btn active" role="tab">MCQs (700 Questions)</button>
+      <button type="button" id="tab-iq" class="tab-btn" role="tab">Exam &amp; Viva Q&amp;As (60 Questions)</button>
+    </div>
+
+    <section class="filter-bar" aria-label="Practice filters">
+      <div class="filter-group">
+        <label for="filter-phase">Phase / Chapter</label>
+        <select id="filter-phase">
+          <option value="all">All Phases (1–12)</option><option value="1">Phase 1: Management Fundamentals, Nature &amp; Objectives</option><option value="2">Phase 2: Managerial Roles, Skills, Levels &amp; Functional Areas</option><option value="3">Phase 3: Evolution of Management Thought &amp; Principles</option><option value="4">Phase 4: Management Planning</option><option value="5">Phase 5: Managerial Decision Making</option><option value="6">Phase 6: Organizing &amp; Organizational Structure</option><option value="7">Phase 7: Departmentation, Span of Control &amp; Delegation</option><option value="8">Phase 8: Directing Function</option><option value="9">Phase 9: Motivation Theories &amp; Applications</option><option value="10">Phase 10: Leadership Dynamics &amp; Development</option><option value="11">Phase 11: Communication &amp; Coordination</option><option value="12">Phase 12: Controlling &amp; Control Techniques</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-topic">Topic</label>
+        <select id="filter-topic">
+          <option value="all">All Topics (35)</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-difficulty">Difficulty</label>
+        <select id="filter-difficulty">
+          <option value="all">All Difficulties</option>
+          <option value="Easy">Easy</option>
+          <option value="Medium">Medium</option>
+          <option value="Hard">Hard</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-status">Status</label>
+        <select id="filter-status">
+          <option value="all">All Items</option>
+          <option value="unanswered">Unanswered / Unmastered</option>
+          <option value="answered">Answered / Mastered</option>
+          <option value="wrong">Needs Review (Wrong Pick)</option>
+          <option value="bookmarked">Bookmarked ★</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-search">Search Stem / Keyword</label>
+        <input type="search" id="filter-search" placeholder="e.g., Fayol, Herzberg, LPC, BEP...">
+      </div>
+    </section>
+
+    <div class="practice-toolbar">
+      <div id="practice-stats-strip" class="practice-stats-strip"></div>
+      <div style="display:flex; gap:0.5rem;">
+        <button type="button" id="shuffle-btn" class="ctrl-btn">🔀 Shuffle Questions</button>
+        <button type="button" id="reset-progress-btn" class="ctrl-btn">↺ Reset Saved Progress</button>
+      </div>
+    </div>
+
+    <section id="practice-results" aria-live="polite"></section>
+  </main>
+
+  <script src="./search-index.js"></script>
+  <script src="./practice-data.js"></script>
+  <script src="./app.js"></script>
+  <script src="./practice.js"></script>
+</body>
+</html>

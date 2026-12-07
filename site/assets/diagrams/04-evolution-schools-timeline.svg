@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 465" role="img" aria-label="Evolution of Management Thought Timeline">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="461" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Evolution of Management Thought Timeline</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">Chronological Progression Across Four Major Eras of Management Thought</text>
+<rect x="30" y="90" width="200" height="280" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
+<rect x="42" y="104" width="176" height="48" rx="8" fill="#475569" stroke="#475569" stroke-width="1.8"/>
+<text x="130" y="125" text-anchor="middle" class="t-w">1. Pre-Scientific Era</text>
+<text x="130" y="143" text-anchor="middle" class="t-w">(Before 1880s)</text>
+<text x="46" y="182" text-anchor="start" class="t-b">• Trial-and-error practices</text>
+<text x="46" y="216" text-anchor="start" class="t-b">• Adam Smith (1776): Division</text>
+<text x="46" y="250" text-anchor="start" class="t-b">  of labour &amp; specialization</text>
+<text x="46" y="284" text-anchor="start" class="t-b">• Industrial Revolution scale</text>
+<line x1="230" y1="230" x2="248" y2="230" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="250" y="90" width="200" height="280" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<rect x="262" y="104" width="176" height="48" rx="8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="350" y="125" text-anchor="middle" class="t-w">2. Classical Era</text>
+<text x="350" y="143" text-anchor="middle" class="t-w">(1880s – 1930s)</text>
+<text x="266" y="182" text-anchor="start" class="t-b">• Scientific Mgmt (F.W. Taylor)</text>
+<text x="266" y="216" text-anchor="start" class="t-b">• Administrative (Henri Fayol)</text>
+<text x="266" y="250" text-anchor="start" class="t-b">• Bureaucracy (Max Weber)</text>
+<text x="266" y="284" text-anchor="start" class="t-b">• Focus: Structure &amp; efficiency</text>
+<line x1="450" y1="230" x2="468" y2="230" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="470" y="90" width="200" height="280" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<rect x="482" y="104" width="176" height="48" rx="8" fill="#15803d" stroke="#15803d" stroke-width="1.8"/>
+<text x="570" y="125" text-anchor="middle" class="t-w">3. Neo-Classical</text>
+<text x="570" y="143" text-anchor="middle" class="t-w">(1930s – 1950s)</text>
+<text x="486" y="182" text-anchor="start" class="t-b">• Hawthorne Studies (Mayo)</text>
+<text x="486" y="216" text-anchor="start" class="t-b">• Needs Hierarchy (Maslow)</text>
+<text x="486" y="250" text-anchor="start" class="t-b">• Theory X &amp; Y (McGregor)</text>
+<text x="486" y="284" text-anchor="start" class="t-b">• Social System (Barnard)</text>
+<line x1="670" y1="230" x2="688" y2="230" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="690" y="90" width="200" height="280" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<rect x="702" y="104" width="176" height="48" rx="8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<text x="790" y="125" text-anchor="middle" class="t-w">4. Modern Era</text>
+<text x="790" y="143" text-anchor="middle" class="t-w">(1950s – Present)</text>
+<text x="706" y="182" text-anchor="start" class="t-b">• Systems (Bertalanffy)</text>
+<text x="706" y="216" text-anchor="start" class="t-b">• Contingency / Situational</text>
+<text x="706" y="250" text-anchor="start" class="t-b">• Mgmt Science / OR &amp; Decision</text>
+<text x="706" y="284" text-anchor="start" class="t-b">• TQM, BPR &amp; Empowerment</text>
+<rect x="30" y="392" width="860" height="52" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="460" y="415" text-anchor="middle" class="t-h" style="fill:#1e40af">Key Paradigm Shift:  &#x27;Rule of Thumb&#x27;  →  &#x27;Machine Efficiency&#x27;  →  &#x27;Social Man &amp; Motivation&#x27;  →  &#x27;Open Adaptive Systems&#x27;</text>
+<text x="460" y="434" text-anchor="middle" class="t-sub">Harold Koontz famously termed the proliferation of competing approaches the &#x27;Management Theory Jungle&#x27;.</text>
+</svg>

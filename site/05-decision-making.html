@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phase 5: Managerial Decision Making | Management Principles &amp; Practices Mastery</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="read-progress"></div>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" id="mobile-menu-btn" class="ctrl-btn mobile-menu-btn" aria-label="Toggle chapter menu">☰ Chapters</button>
+    <a class="brand" href="../index.html">
+      <span class="brand-badge">M</span>
+      <span>MPP Mastery</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-pill" href="../index.html">Dashboard</a>
+      <a class="nav-pill active" href="./01-management-fundamentals.html">Chapters</a>
+      <a class="nav-pill" href="./practice.html">Practice Bank</a>
+      <a class="nav-pill" href="./diagrams.html">Diagrams</a>
+      <a class="nav-pill" href="./scientists.html">Scientists</a>
+    </nav>
+  </div>
+  <div class="topbar-controls">
+    <button type="button" id="search-open-btn" class="ctrl-btn" title="Quick Search (Ctrl+K or /)">
+      <span>Search</span>
+      <span class="kbd-hint">Ctrl+K</span>
+    </button>
+    <button type="button" id="font-dec" class="ctrl-btn" title="Decrease font size" aria-label="Decrease font size">A-</button>
+    <button type="button" id="font-inc" class="ctrl-btn" title="Increase font size" aria-label="Increase font size">A+</button>
+    <button type="button" id="focus-toggle" class="ctrl-btn" title="Focus reading mode (F)" aria-pressed="false">Focus <span class="kbd-hint">F</span></button>
+    <div class="theme-picker-wrap">
+      <button type="button" id="theme-toggle" class="ctrl-btn" aria-haspopup="true">
+        <span>Theme:</span>
+        <span class="theme-btn-label">Cool Slate</span>
+      </button>
+      <div id="theme-picker-menu" role="menu" aria-label="Color modes"></div>
+    </div>
+  </div>
+</header>
+<div id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Quick search">
+  <div class="search-modal">
+    <div class="search-modal-header">
+      <span>🔎</span>
+      <input type="search" id="search-modal-input" placeholder="Search topics, theories, theorists, diagrams, or MCQs..." autocomplete="off">
+      <span class="kbd-hint">Esc</span>
+    </div>
+    <div id="search-modal-results"></div>
+  </div>
+</div>
+  <div class="study-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Chapter navigation">
+  <div class="sidebar-title">Study Phases (1–12)</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./01-management-fundamentals.html"><span>01. Mgmt Fundamentals</span><span class="phase-dot" data-phase-dot="1" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./02-managerial-roles-and-skills.html"><span>02. Roles, Skills &amp; Levels</span><span class="phase-dot" data-phase-dot="2" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./03-evolution-of-management-thought.html"><span>03. Evolution of Thought</span><span class="phase-dot" data-phase-dot="3" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./04-management-planning.html"><span>04. Management Planning</span><span class="phase-dot" data-phase-dot="4" title="Completion status"></span></a></li><li><a class="sidebar-link active" href="./05-decision-making.html"><span>05. Decision Making</span><span class="phase-dot" data-phase-dot="5" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./06-organizing-and-structure.html"><span>06. Organizing &amp; Structure</span><span class="phase-dot" data-phase-dot="6" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./07-departmentation-and-delegation.html"><span>07. Departmentation &amp; Delegation</span><span class="phase-dot" data-phase-dot="7" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./08-directing.html"><span>08. Directing Function</span><span class="phase-dot" data-phase-dot="8" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./09-motivation.html"><span>09. Motivation Theories</span><span class="phase-dot" data-phase-dot="9" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./10-leadership.html"><span>10. Leadership Dynamics</span><span class="phase-dot" data-phase-dot="10" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./11-communication-and-coordination.html"><span>11. Communication &amp; Coord.</span><span class="phase-dot" data-phase-dot="11" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./12-controlling.html"><span>12. Controlling &amp; Techniques</span><span class="phase-dot" data-phase-dot="12" title="Completion status"></span></a></li>
+  </ul>
+  <hr style="margin:0.85rem 0;">
+  <div class="sidebar-title">Tools</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./practice.html?phase=5"><span>Practice Phase 5</span></a></li>
+    <li><a class="sidebar-link" href="./diagrams.html"><span>All 16 Diagrams</span></a></li>
+    <li><a class="sidebar-link" href="./scientists.html"><span>All 63 Scientists</span></a></li>
+    <li><a class="sidebar-link" href="../index.html"><span>Master Dashboard</span></a></li>
+  </ul>
+</aside>
+    <main class="doc-main">
+      <div class="doc-header-bar">
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="../index.html">← Dashboard</a>
+          <span class="module-tag">Module II · CO-2</span>
+          <span class="priority-badge">Analytical &amp; Behavioral Models</span>
+        </div>
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="./practice.html?phase=5">Practice Phase 5 MCQs</a>
+          <button type="button" class="phase-toggle-btn" data-toggle-phase="5">Mark Complete</button>
+        </div>
+      </div>
+      <article class="doc-content">
+        <h1>Phase 5: Managerial Decision Making</h1>
+        <p class="t-sub" style="color:var(--text-muted); margin-top:-0.25rem;">
+          <strong>Source Material:</strong> Management Decision Making-05.pdf
+        </p>
+        
+<blockquote class="callout-tip">
+  <span class="callout-label">Module II · CO-2 (Management Decision Making-05.pdf)</span>
+  Covers Terry's decision-making concept, 7 core characteristics, 5 pairs of decision types, 3 information conditions, the 7-step decision workflow, characteristics of effective decisions, the 2×2 Decision-Making Styles matrix, Classical Rationality vs. Bounded Rationality (Simon), Prospect Theory (Kahneman &amp; Tversky), and 12 cognitive errors/biases.
+</blockquote>
+
+<h2 id="13-decision-making-concept-characteristics-and-types" class="topic-banner">13. Decision-Making Concept, Characteristics &amp; Types<a class="heading-anchor" href="#13-decision-making-concept-characteristics-and-types">#</a></h2>
+
+<p><strong>George R. Terry</strong> defines decision-making as <em>"the selection based on some criteria from two or more possible alternatives."</em> Decision-making lies at the heart of every managerial function—whether committing capital, hiring a lead engineer, or resolving a plant bottleneck. Five foundational tenets anchor Terry's view: (1) it selects the best available path, (2) targets defined enterprise objectives, (3) demands structured study of competing options, (4) operates as a continuous thoughtful mental process, and (5) creates organizational commitment (short- or long-term).</p>
+
+<h3 id="p5-characteristics">Seven Core Characteristics of Decision Making</h3>
+<ul class="def-list">
+  <li><strong>1. Rational Thinking:</strong> Invariably rests on reasoned logical judgment, relying on the manager's cognitive ability to recall facts, weigh cause-and-effect, and connect interrelated factors.</li>
+  <li><strong>2. Continuous Process:</strong> Never a single isolated click—it flows systematically from recognizing an issue and generating choices through evaluation and post-action review.</li>
+  <li><strong>3. Selective Choice:</strong> Without at least two viable courses of action, no genuine decision exists; decision-making means selecting the strongest fit among alternatives.</li>
+  <li><strong>4. Purposive Orientation:</strong> Always tied to a clear goal—the selected alternative acts as a practical means toward achieving desired organizational ends.</li>
+  <li><strong>5. Positive (or Deliberately Negative):</strong> Usually commits the firm to a specific action, though at times the wisest managerial choice is <em>deliberately negative</em>—choosing not to act or to defer pending better data.</li>
+  <li><strong>6. Commitment:</strong> Binds management for two operational reasons: (i) consistent follow-through promotes enterprise stability, and (ii) every decision shapes ongoing expectations across employees, suppliers, and clients.</li>
+  <li><strong>7. Evaluation of Alternatives:</strong> Requires structured appraisal of costs, trade-offs, probabilities, and consequences before execution begins.</li>
+</ul>
+
+<h3 id="p5-types-conditions">Types of Decisions &amp; Decision-Making Conditions</h3>
+<p>Lecture decks classify organizational decisions across <strong>five contrasting pairs</strong> depending on scope, structure, authority, role capacity, and participation:</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Classification Pair</th><th>Category A (With Example)</th><th>Category B (With Example)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>1. Scope &amp; Impact</strong></td><td><strong>Strategic Decisions:</strong> Long-term, non-repetitive, high-investment choices set by top executives that reshape firm direction (e.g., entering an export market or acquiring a competitor).</td><td><strong>Routine Decisions:</strong> Repetitive, low-risk day-to-day operational choices handled smoothly under existing manuals (e.g., approving standard stationary restocks).</td></tr>
+      <tr><td><strong>2. Structure (Slide 12)</strong></td><td><strong>Programmed Decisions:</strong> Well-structured, recurring problems solved consistently using established rules, formulas, policies, or Standard Operating Procedures (e.g., reordering inventory at threshold stock).</td><td><strong>Non-Programmed Decisions:</strong> Novel, unstructured, ambiguous problems with no pre-written rulebook, demanding custom judgment and creative analysis (e.g., responding to a sudden regulatory shift).</td></tr>
+      <tr><td><strong>3. Authority Level</strong></td><td><strong>Policy Decisions:</strong> Overarching precedent-setting choices taken by senior leadership that define boundaries for the whole organization (e.g., flexible hybrid-work policy).</td><td><strong>Operating Decisions:</strong> Tactical and day-to-day choices taken by middle and supervisory managers to execute established policy on the shop floor or office.</td></tr>
+      <tr><td><strong>4. Capacity / Role</strong></td><td><strong>Organizational Decisions:</strong> Made in an official managerial role on behalf of the firm; <em>can be delegated</em> to competent subordinates down the chain.</td><td><strong>Personal Decisions:</strong> Made privately as an individual employee regarding one's own career or life (e.g., choosing to resign or pursue higher studies); <em>cannot be delegated</em>.</td></tr>
+      <tr><td><strong>5. Participation</strong></td><td><strong>Individual Decisions:</strong> Made rapidly by a single executive or supervisor—ideal for routine tasks, urgent emergencies, or clear single-owner problems.</td><td><strong>Group Decisions:</strong> Reached collectively by cross-functional teams or committees, pooling diverse expertise and boosting acceptance on complex strategic issues.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h4>Three Decision-Making Information Environments (Slide 12)</h4>
+<ul class="def-list">
+  <li><strong>1. Certainty:</strong> The ideal condition where the manager knows every alternative and its exact guaranteed outcome (e.g., comparing fixed treasury deposit rates).</li>
+  <li><strong>2. Risk:</strong> Far more common in business—exact outcomes are unknown in advance, yet historical data allows managers to estimate reasonable <em>probabilities</em> for each scenario (e.g., defective batch rates or demand forecasts).</li>
+  <li><strong>3. Uncertainty:</strong> Ambiguous, unprecedented situations where neither future outcomes nor reliable objective probabilities can be assigned—requiring judgment, scenario planning, and intuition.</li>
+</ul>
+
+<section class="topic-mcq-section" id="mcqs-topic-13" data-mcq-topic="13" data-mcq-title="13. Decision-Making Concept, Characteristics &amp; Types"></section>
+<hr>
+
+<h2 id="14-decision-making-process-and-managerial-styles" class="topic-banner">14. Decision-Making Process &amp; Managerial Styles<a class="heading-anchor" href="#14-decision-making-process-and-managerial-styles">#</a></h2>
+
+<figure class="visual-figure">
+  <img src="./assets/diagrams/08-decision-styles-biases.svg" alt="7 Steps to Effective Decision Making and 2x2 Decision-Making Styles Matrix" loading="lazy">
+  <figcaption>Figure 5.1: The 7-step decision workflow, 2×2 Decision-Making Styles matrix, and cognitive models.</figcaption>
+</figure>
+
+<h3 id="p5-seven-steps">Seven Steps to Effective Decision Making (Slide 6 — Explained)</h3>
+<p>Following a deliberate step-by-step sequence organizes relevant facts, surfaces blind spots, and increases the odds of choosing the strongest satisfying option:</p>
+<ol class="step-list">
+  <li><strong>Step 1 — Identify the Decision:</strong> Clearly pinpoint the core problem, performance gap, or strategic opportunity requiring choice—avoiding solving symptoms instead of root causes.</li>
+  <li><strong>Step 2 — Gather Relevant Information:</strong> Collect verified internal data (cost logs, staff reports, capacity limits) and external facts (market trends, supplier constraints) before debating solutions.</li>
+  <li><strong>Step 3 — Identify Alternatives:</strong> Generate multiple distinct paths forward through structured analysis or brainstorming rather than settling prematurely on the very first option seen.</li>
+  <li><strong>Step 4 — Weigh the Evidence:</strong> Test each candidate alternative against defined goals, feasibility, financial cost, implementation risk, and side-effects across departments.</li>
+  <li><strong>Step 5 — Choose Among Alternatives:</strong> Commit to the option—or blended combination—that best optimizes criteria (or satisfies acceptability thresholds under time limits).</li>
+  <li><strong>Step 6 — Take Action:</strong> Convert the chosen option into an explicit implementation plan with assigned owners, budgets, timelines, and clear downward communication.</li>
+  <li><strong>Step 7 — Review Your Decision:</strong> Audit actual post-implementation outcomes against original expectations; if gaps persist, gather fresh data and loop back to refine earlier steps.</li>
+</ol>
+
+<h3 id="p5-effective-decisions">Characteristics of Effective Decisions</h3>
+<p>Sound organizational decisions share five reinforcing traits: they are <strong>goal-aligned</strong> (advancing enterprise objectives cleanly), <strong>timely</strong> (neither rushed blindly nor delayed past opportunity windows), <strong>evidence-backed</strong> (grounded in weighed facts rather than impulse), <strong>practically feasible</strong> (matched to real budget, talent, and timeline capacity), and <strong>committed &amp; reviewable</strong> (backed by accountable follow-through and feedback checks).</p>
+
+<h3 id="p5-styles-matrix">Four Decision-Making Styles (Tolerance for Ambiguity × Way of Thinking)</h3>
+<p><em>Management Decision Making-05</em> (Slide 7) maps individual managers along two axes: vertical <strong>Tolerance for Ambiguity</strong> (Low vs. High need for structured clarity) and horizontal <strong>Way of Thinking</strong> (Rational logical analysis vs. Intuitive creative judgment):</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Style</th><th>Tolerance for Ambiguity</th><th>Way of Thinking</th><th>Detailed Profile, Strengths &amp; Watchouts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Directive</strong></td><td>Low</td><td>Rational</td><td>Efficient, logical, decisive, and focused on quick short-term execution. Uses minimal information and considers few alternatives—great for crisp operational bottlenecks, risky when complex nuance is overlooked.</td></tr>
+      <tr><td><strong>Analytic</strong></td><td>High</td><td>Rational</td><td>Careful, methodical, and deeply tolerant of ambiguous complexity. Demands extensive data, models many alternatives systematically, and handles technical problems well—though can cause "analysis paralysis" under tight deadlines.</td></tr>
+      <tr><td><strong>Conceptual</strong></td><td>High</td><td>Intuitive</td><td>Broad-scoped, long-horizon, and comfortable with ambiguity and creative leaps. Excels at envisioning unconventional strategies and new ventures, though sometimes overlooks granular operational details.</td></tr>
+      <tr><td><strong>Behavioural</strong></td><td>Low</td><td>Intuitive</td><td>People-focused, empathetic, and attentive to team acceptance, open dialogue, and workplace harmony. Receptive to suggestions and avoids conflict—though strong concern for popularity can delay tough unpopular calls.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<section class="topic-mcq-section" id="mcqs-topic-14" data-mcq-topic="14" data-mcq-title="14. Decision-Making Process &amp; Managerial Styles"></section>
+<hr>
+
+<h2 id="15-rationality-bounded-rationality-prospect-theory-and-biases" class="topic-banner">15. Rationality, Bounded Rationality, Prospect Theory &amp; Biases<a class="heading-anchor" href="#15-rationality-bounded-rationality-prospect-theory-and-biases">#</a></h2>
+
+<h3 id="p5-rational-vs-critiques">Classical Rational Model vs. Real-World Critiques</h3>
+<p>Classical economic theory models decision-makers as ideally rational optimizers, resting on three demanding assumptions: (1) the manager possesses <em>full and perfect information</em>, (2) objective measurable criteria exist for collecting and scoring data without ambiguity, and (3) the decision-maker holds <em>unlimited cognitive capacity, time, and resources</em> to compare every alternative against all others. In real managerial settings, three realities break this ideal: perfect information rarely exists, human working memory and analytical bandwidth are strictly limited, and executives routinely adopt a workable acceptable choice rather than hunting endlessly for the theoretical optimum.</p>
+
+<h3 id="p5-bounded-prospect">Alternative Behavioral Decision Models</h3>
+<ul class="def-list">
+  <li><strong>Bounded Rationality (Herbert A. Simon):</strong> Recognizes that human rationality operates inside real boundaries—incomplete facts, finite attention/memory, and ticking deadlines. Consequently, rather than <em>maximizing</em> across every conceivable choice, managers <strong>satisfice</strong>: establishing realistic "good enough" criteria and selecting the first viable option that clears them.</li>
+  <li><strong>Prospect Theory (Amos Tversky &amp; Daniel Kahneman):</strong> Demonstrates empirically that human choice systematically violates expected-value symmetry because people experience <em>loss aversion</em>—fearing a loss far more intensely than they value an equivalent gain, and consequently overweighting probabilities of negative consequences compared to their actual expected cost.</li>
+  <li><strong>Non-Rational / Intuitive Decision Making:</strong> Experienced leaders often rely on tacit intuition, pattern recognition, and holistic judgment alongside quantitative models when ambiguity or crisis velocity prohibits full modeling.</li>
+</ul>
+
+<h3 id="p5-twelve-biases">Twelve Common Decision-Making Errors &amp; Biases (Slide 11)</h3>
+<p>Even well-trained managers systematically drift from rational appraisal due to twelve common cognitive traps summarized in <em>Management Decision Making-05</em> (Slide 11):</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Bias / Error</th><th>How It Distorts Managerial Judgment</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>1. Overconfidence</strong></td><td>Overestimating one's personal forecasting accuracy, technical skill, or team odds while discounting serious downside risks.</td></tr>
+      <tr><td><strong>2. Immediate Gratification</strong></td><td>Choosing options that yield quick, visible short-term rewards while neglecting larger long-term payoffs or hidden future costs.</td></tr>
+      <tr><td><strong>3. Anchoring Effect</strong></td><td>Fixating heavily on an initial figure, quote, or impression ("anchor") and failing to adjust adequately when new evidence emerges.</td></tr>
+      <tr><td><strong>4. Selective Perception</strong></td><td>Filtering and interpreting events selectively through personal assumptions and expectations while overlooking inconvenient facts.</td></tr>
+      <tr><td><strong>5. Confirmation Bias</strong></td><td>Seeking out evidence that reinforces prior beliefs or past commitments while dismissing or downplaying contradictory reports.</td></tr>
+      <tr><td><strong>6. Framing Bias</strong></td><td>Evaluating mathematically identical outcomes differently depending on whether a choice is highlighted as a potential gain or a loss.</td></tr>
+      <tr><td><strong>7. Availability Bias</strong></td><td>Judging event probability by how vivid, dramatic, or recent memories feel rather than by true base-rate statistics.</td></tr>
+      <tr><td><strong>8. Representation Bias</strong></td><td>Assessing likelihood via superficial stereotypes or drawing sweeping conclusions from small, unrepresentative sample events.</td></tr>
+      <tr><td><strong>9. Randomness Error</strong></td><td>Attempting to extract deterministic rules, superstition, or causal explanations out of purely random fluctuations.</td></tr>
+      <tr><td><strong>10. Sunk Costs Fallacy</strong></td><td>Continuing to pour money or staff into a failing initiative simply because past non-recoverable expenditures feel painful to write off.</td></tr>
+      <tr><td><strong>11. Self-Serving Bias</strong></td><td>Taking personal credit for successes ("skill and foresight") while attributing failures to external bad luck, rivals, or staff errors.</td></tr>
+      <tr><td><strong>12. Hindsight Bias</strong></td><td>Believing falsely after an unpredictable event has unfolded that one "knew it would happen all along," distorting post-project audits.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<section class="topic-mcq-section" id="mcqs-topic-15" data-mcq-topic="15" data-mcq-title="15. Rationality, Bounded Rationality, Prospect Theory &amp; Biases"></section>
+<hr>
+
+<h2 id="qa-phase-5" class="qa-banner-h2">Exam &amp; Concept Check Q&amp;A<a class="heading-anchor" href="#qa-phase-5">#</a></h2>
+<details class="qa-card">
+  <summary id="qa-5-1">Distinguish Programmed vs. Non-Programmed decisions and Maximizing vs. Satisficing.</summary>
+  <div class="qa-card-body"><strong>Programmed decisions</strong> tackle routine, well-structured issues using SOPs and policies, whereas <strong>Non-Programmed decisions</strong> handle novel, unstructured problems requiring custom analysis. Under classical rationality managers attempt to <strong>maximize</strong> (find the mathematically optimal option), whereas under Simon's <strong>Bounded Rationality</strong> they <strong>satisfice</strong> (pick the first acceptable option meeting key criteria).</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-5-2">How does Kahneman &amp; Tversky's Prospect Theory contradict pure expected-utility choice?</summary>
+  <div class="qa-card-body">Prospect Theory reveals that people exhibit <strong>loss aversion</strong>: a financial or reputational loss hurts far more than an equivalent gain feels good, leading managers to overweight the probability of negative consequences instead of reacting symmetrically to gains and losses.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-5-3">Compare Directive and Conceptual decision-making styles.</summary>
+  <div class="qa-card-body">A <strong>Directive</strong> decision-maker combines <em>low tolerance for ambiguity</em> with <em>rational thinking</em> to decide rapidly using minimal data. A <strong>Conceptual</strong> decision-maker pairs <em>high tolerance for ambiguity</em> with <em>intuitive thinking</em> to pursue creative, broad-scoped, long-horizon solutions.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-5-4">Give a workplace example of Sunk Costs vs. Confirmation Bias.</summary>
+  <div class="qa-card-body"><strong>Sunk Costs:</strong> Continuing to fund a failing software product solely because ₹2 crore has already been spent. <strong>Confirmation Bias:</strong> Ignoring negative customer survey data because it contradicts the manager's initial launch thesis while highlighting two positive testimonials.</div>
+</details>
+
+      </article>
+      <nav class="pager-nav" aria-label="Chapter pagination">
+        <a class="btn-secondary" href="./04-management-planning.html">← Phase 4: Management Planning</a>
+        <a class="btn-primary" href="./06-organizing-and-structure.html">Phase 6: Organizing &amp; Structure →</a>
+      </nav>
+    </main>
+    <aside class="toc-rail" aria-label="Table of contents">
+      <div class="toc-title">On This Page</div>
+      <ul class="toc-list">
+        <li class="toc-h2"><a href="#13-decision-making-concept-characteristics-and-types">13. Decision-Making Concept, Characteristics &amp; Types</a></li><li class="toc-h3"><a href="#p5-characteristics">Seven Core Characteristics of Decision Making</a></li><li class="toc-h3"><a href="#p5-types-conditions">Types of Decisions &amp; Decision-Making Conditions</a></li><li class="toc-h3"><a href="#mcqs-topic-13">📝 Practice Topic 13: 20 MCQs</a></li><li class="toc-h2"><a href="#14-decision-making-process-and-managerial-styles">14. Decision-Making Process &amp; Managerial Styles</a></li><li class="toc-h3"><a href="#p5-seven-steps">Seven Steps to Effective Decision Making (Slide 6 — Explained)</a></li><li class="toc-h3"><a href="#p5-effective-decisions">Characteristics of Effective Decisions</a></li><li class="toc-h3"><a href="#p5-styles-matrix">Four Decision-Making Styles (Tolerance for Ambiguity × Way of Thinking)</a></li><li class="toc-h3"><a href="#mcqs-topic-14">📝 Practice Topic 14: 20 MCQs</a></li><li class="toc-h2"><a href="#15-rationality-bounded-rationality-prospect-theory-and-biases">15. Rationality, Bounded Rationality, Prospect Theory &amp; Biases</a></li><li class="toc-h3"><a href="#p5-rational-vs-critiques">Classical Rational Model vs. Real-World Critiques</a></li><li class="toc-h3"><a href="#p5-bounded-prospect">Alternative Behavioral Decision Models</a></li><li class="toc-h3"><a href="#p5-twelve-biases">Twelve Common Decision-Making Errors &amp; Biases (Slide 11)</a></li><li class="toc-h3"><a href="#mcqs-topic-15">📝 Practice Topic 15: 20 MCQs</a></li><li class="toc-h2"><a href="#qa-phase-5">Exam &amp; Concept Check Q&amp;A</a></li>
+      </ul>
+    </aside>
+  </div>
+  <script src="./search-index.js"></script>
+  <script src="./practice-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phase 12: Controlling &amp; Control Techniques | Management Principles &amp; Practices Mastery</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="read-progress"></div>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" id="mobile-menu-btn" class="ctrl-btn mobile-menu-btn" aria-label="Toggle chapter menu">☰ Chapters</button>
+    <a class="brand" href="../index.html">
+      <span class="brand-badge">M</span>
+      <span>MPP Mastery</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-pill" href="../index.html">Dashboard</a>
+      <a class="nav-pill active" href="./01-management-fundamentals.html">Chapters</a>
+      <a class="nav-pill" href="./practice.html">Practice Bank</a>
+      <a class="nav-pill" href="./diagrams.html">Diagrams</a>
+      <a class="nav-pill" href="./scientists.html">Scientists</a>
+    </nav>
+  </div>
+  <div class="topbar-controls">
+    <button type="button" id="search-open-btn" class="ctrl-btn" title="Quick Search (Ctrl+K or /)">
+      <span>Search</span>
+      <span class="kbd-hint">Ctrl+K</span>
+    </button>
+    <button type="button" id="font-dec" class="ctrl-btn" title="Decrease font size" aria-label="Decrease font size">A-</button>
+    <button type="button" id="font-inc" class="ctrl-btn" title="Increase font size" aria-label="Increase font size">A+</button>
+    <button type="button" id="focus-toggle" class="ctrl-btn" title="Focus reading mode (F)" aria-pressed="false">Focus <span class="kbd-hint">F</span></button>
+    <div class="theme-picker-wrap">
+      <button type="button" id="theme-toggle" class="ctrl-btn" aria-haspopup="true">
+        <span>Theme:</span>
+        <span class="theme-btn-label">Cool Slate</span>
+      </button>
+      <div id="theme-picker-menu" role="menu" aria-label="Color modes"></div>
+    </div>
+  </div>
+</header>
+<div id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Quick search">
+  <div class="search-modal">
+    <div class="search-modal-header">
+      <span>🔎</span>
+      <input type="search" id="search-modal-input" placeholder="Search topics, theories, theorists, diagrams, or MCQs..." autocomplete="off">
+      <span class="kbd-hint">Esc</span>
+    </div>
+    <div id="search-modal-results"></div>
+  </div>
+</div>
+  <div class="study-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Chapter navigation">
+  <div class="sidebar-title">Study Phases (1–12)</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./01-management-fundamentals.html"><span>01. Mgmt Fundamentals</span><span class="phase-dot" data-phase-dot="1" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./02-managerial-roles-and-skills.html"><span>02. Roles, Skills &amp; Levels</span><span class="phase-dot" data-phase-dot="2" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./03-evolution-of-management-thought.html"><span>03. Evolution of Thought</span><span class="phase-dot" data-phase-dot="3" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./04-management-planning.html"><span>04. Management Planning</span><span class="phase-dot" data-phase-dot="4" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./05-decision-making.html"><span>05. Decision Making</span><span class="phase-dot" data-phase-dot="5" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./06-organizing-and-structure.html"><span>06. Organizing &amp; Structure</span><span class="phase-dot" data-phase-dot="6" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./07-departmentation-and-delegation.html"><span>07. Departmentation &amp; Delegation</span><span class="phase-dot" data-phase-dot="7" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./08-directing.html"><span>08. Directing Function</span><span class="phase-dot" data-phase-dot="8" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./09-motivation.html"><span>09. Motivation Theories</span><span class="phase-dot" data-phase-dot="9" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./10-leadership.html"><span>10. Leadership Dynamics</span><span class="phase-dot" data-phase-dot="10" title="Completion status"></span></a></li><li><a class="sidebar-link" href="./11-communication-and-coordination.html"><span>11. Communication &amp; Coord.</span><span class="phase-dot" data-phase-dot="11" title="Completion status"></span></a></li><li><a class="sidebar-link active" href="./12-controlling.html"><span>12. Controlling &amp; Techniques</span><span class="phase-dot" data-phase-dot="12" title="Completion status"></span></a></li>
+  </ul>
+  <hr style="margin:0.85rem 0;">
+  <div class="sidebar-title">Tools</div>
+  <ul class="sidebar-nav">
+    <li><a class="sidebar-link" href="./practice.html?phase=12"><span>Practice Phase 12</span></a></li>
+    <li><a class="sidebar-link" href="./diagrams.html"><span>All 16 Diagrams</span></a></li>
+    <li><a class="sidebar-link" href="./scientists.html"><span>All 63 Scientists</span></a></li>
+    <li><a class="sidebar-link" href="../index.html"><span>Master Dashboard</span></a></li>
+  </ul>
+</aside>
+    <main class="doc-main">
+      <div class="doc-header-bar">
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="../index.html">← Dashboard</a>
+          <span class="module-tag">Module IV · CO-4</span>
+          <span class="priority-badge">Closing Control Loop</span>
+        </div>
+        <div class="header-pill-group">
+          <a class="btn-secondary" href="./practice.html?phase=12">Practice Phase 12 MCQs</a>
+          <button type="button" class="phase-toggle-btn" data-toggle-phase="12">Mark Complete</button>
+        </div>
+      </div>
+      <article class="doc-content">
+        <h1>Phase 12: Controlling &amp; Control Techniques</h1>
+        <p class="t-sub" style="color:var(--text-muted); margin-top:-0.25rem;">
+          <strong>Source Material:</strong> Controlling-11.pdf, unit 4 pdf.pdf
+        </p>
+        
+<blockquote class="callout-tip">
+  <span class="callout-label">Module IV · CO-4 (Controlling-11.pdf &amp; unit 4 pdf.pdf §§5.9–5.10)</span>
+  Closes the management loop: Koontz &amp; O'Donnell's definition, 5 characteristics, 5 importance pillars, 7 essentials (including Management by Exception), the 4/5-step control process, Feed-Forward/Concurrent/Feedback control types, and full explanations of Traditional &amp; Modern Control Techniques.
+</blockquote>
+
+<h2 id="33-controlling-concept-characteristics-importance-and-essentials" class="topic-banner">33. Controlling Concept, Characteristics, Importance &amp; Essentials<a class="heading-anchor" href="#33-controlling-concept-characteristics-importance-and-essentials">#</a></h2>
+
+<p><strong>Controlling</strong> is the cyclic managerial function of monitoring actual organizational performance, comparing results against predetermined standards, diagnosing variances, and implementing corrective action so plans succeed reliably. As <strong>Koontz &amp; O'Donnell</strong> state: <em>"Controlling is the measurement &amp; correction of performance activities of subordinates in order to make sure that the organizational objectives and plans desired to obtain them are being accomplished."</em></p>
+
+<h3 id="p12-characteristics-importance">Five Characteristics &amp; Five Importance Pillars</h3>
+<ul class="def-list">
+  <li><strong>1. End Function:</strong> While plans start the cycle, controlling operates once work executes to verify that actual performance conforms to established plans—identifying who is accountable for deviations so real actions improve outcomes.</li>
+  <li><strong>2. Pervasive Function:</strong> Practiced continuously by managers across all levels (CEO to front-line supervisor) and across manufacturing, service, government, and non-profit enterprises alike.</li>
+  <li><strong>3. Backward as well as Forward Looking:</strong> Control looks <em>backward</em> by auditing past actual output, expenses, and defect logs, specifically to drive <em>forward-looking</em> corrective follow-up and sharper future planning.</li>
+  <li><strong>4. Dynamic Process:</strong> Effective controlling never stands still; it requires ongoing adjustment of review methods, metrics, and corrective interventions as operating environments evolve.</li>
+  <li><strong>5. Inseparable from Planning:</strong> Planning and controlling are two inseparable functions of management—planning presupposes controlling (plans need verification rather than becoming mere unfulfilled wishes) and controlling succeeds planning (without preset standards, control has nothing to measure against).</li>
+</ul>
+
+<h4>Five Importance Pillars of Controlling (Unit 4 §5.9.1 — Explained)</h4>
+<ol class="step-list">
+  <li><strong>Ensures Achievement of Goals:</strong> Keeps departments on track against milestones and catches drift before annual targets slip out of reach.</li>
+  <li><strong>Improves Efficiency:</strong> Exposes waste, idle inventory, rework, and unnecessary overheads—tightening resource discipline.</li>
+  <li><strong>Detects Deviations and Errors:</strong> Alerts managers promptly when quality dips, costs overrun budgets, or project schedules slip.</li>
+  <li><strong>Facilitates Decision-Making:</strong> Supplies reliable variance data that tells leaders accurately where to intervene, retrain, or reallocate funds.</li>
+  <li><strong>Enhances Accountability and Discipline:</strong> Because outcomes are measured transparently and linked to responsible individuals, teams uphold consistent execution standards.</li>
+</ol>
+
+<h3 id="p12-essentials">Seven Essentials of an Effective Control System (Unit 4 §5.9.3)</h3>
+<ol class="step-list">
+  <li><strong>Suitable to Organizational Goals:</strong> Metrics must reflect each department's unique workflow—sales quotas differ fundamentally from R&amp;D milestones.</li>
+  <li><strong>Simple &amp; Understandable:</strong> Complex opaque formulas confuse staff; transparent controls are grasped easily by managers and operators alike.</li>
+  <li><strong>Flexible &amp; Adaptable:</strong> Controls must continue functioning sensibly when raw-material costs, demand, or technology assumptions shift.</li>
+  <li><strong>Economical &amp; Cost-Effective:</strong> The cost of installing and auditing controls must remain well below the losses saved—no spending ₹1 lakh monitoring ₹10,000 petty cash.</li>
+  <li><strong>Timely &amp; Prompt:</strong> Reporting defects or budget overruns six months late destroys value; actionable alerts must arrive swiftly while fixes matter.</li>
+  <li><strong>Forward-Looking &amp; Preventive:</strong> Strong controls spot early leading indicators of trouble ahead rather than solely writing post-mortems.</li>
+  <li><strong>Focused on Exceptions (Management by Exception):</strong> Routine minor tolerances should pass automatically so executive focus concentrates strictly on significant abnormal variances requiring intervention.</li>
+</ol>
+
+<section class="topic-mcq-section" id="mcqs-topic-33" data-mcq-topic="33" data-mcq-title="33. Controlling Concept, Characteristics, Importance &amp; Essentials"></section>
+<hr>
+
+<h2 id="34-control-process-and-types-of-controlling" class="topic-banner">34. Control Process &amp; Types of Controlling<a class="heading-anchor" href="#34-control-process-and-types-of-controlling">#</a></h2>
+
+<h3 id="p12-five-steps">Control Process: Five Steps (Unit 4) &amp; Four-Box Slide Flow</h3>
+<p><em>Controlling-11</em> Slide 6 summarizes the loop in four sequential blocks (<em>Establish Standards → Measure Performance → Compare Actual with Standard → Remedial Actions</em>), while <em>Unit 4 §5.9.2</em> expands comparison to include dedicated deviation analysis as five explicit steps:</p>
+<ol class="step-list">
+  <li><strong>Step 1 — Setting Performance Standards:</strong> Convert plans into clear measurable benchmarks—production output units, cost ceilings, quality defect limits, sales targets, or delivery turnaround times.</li>
+  <li><strong>Step 2 — Measuring Actual Performance:</strong> Track real ongoing output objectively through floor observation, statistical inspection records, financial statements, or automated software dashboards.</li>
+  <li><strong>Step 3 — Comparing Actual Performance with Standards:</strong> Match measured results side-by-side against planned standards to isolate positive surpluses or negative shortfalls.</li>
+  <li><strong>Step 4 — Analyzing Deviations:</strong> Investigate root causes behind shortfalls (machine wear, skill gap, unrealistic target?) and apply <em>Management by Exception</em> to prioritize critical failures over harmless statistical noise.</li>
+  <li><strong>Step 5 — Taking Corrective / Remedial Action:</strong> Execute targeted interventions—retraining operators, calibrating equipment, switching unreliable vendors, or revising flawed unrealistic standards—to restore plan alignment.</li>
+</ol>
+
+<h3 id="p12-three-types">Three Types of Controlling (Slide 7: Input → Process → Output)</h3>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Control Type</th><th>System Stage</th><th>Timing, Mechanism &amp; Advantage</th><th>Practical Example</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>1. Feed-Forward Control</strong></td><td><strong>Input</strong></td><td><em>Future-directed / Anticipatory:</em> Screens inputs and prevents problems <em>before</em> operations even start—most cost-effective prevention.</td><td>Inspecting supplier raw steel specs, testing candidate aptitude before hiring, or validating budget assumptions pre-launch.</td></tr>
+      <tr><td><strong>2. Concurrent Control</strong></td><td><strong>Process</strong></td><td><em>Real-time in-flight control:</em> Monitors ongoing work and fixes deviations <em>as they happen</em> so defective batches aren't completed.</td><td>Supervisor coaching assembly staff on the floor, real-time factory tolerance sensors, or live dispatch monitoring.</td></tr>
+      <tr><td><strong>3. Feedback Control</strong></td><td><strong>Output</strong></td><td><em>Post-action:</em> Evaluates completed results against standards to guide incentives and refine <em>future</em> cycles after output emerges.</td><td>Quarterly financial statements, customer complaint trends, final quality audits, and employee performance appraisals.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<section class="topic-mcq-section" id="mcqs-topic-34" data-mcq-topic="34" data-mcq-title="34. Control Process &amp; Types of Controlling"></section>
+<hr>
+
+<h2 id="35-traditional-and-modern-control-techniques" class="topic-banner">35. Traditional &amp; Modern Control Techniques<a class="heading-anchor" href="#35-traditional-and-modern-control-techniques">#</a></h2>
+
+<p>Managers combine six classic accounting and supervisory checks (<em>Controlling-11</em> Slide 8 &amp; <em>Unit 4 §5.10.1</em>) with nine modern quantitative, network, and strategic frameworks (Slide 9 &amp; <em>§5.10.2</em>):</p>
+
+<h3 id="p12-traditional-techniques">Traditional Control Techniques (Six Tools Explained)</h3>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Technique</th><th>How It Controls Performance &amp; Decision Value</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>1. Personal Observation</strong></td><td>Manager physically tours workspaces to witness methods, morale, safety habits, and subtle problems first-hand—creating instant psychological accountability though time-heavy at scale.</td></tr>
+      <tr><td><strong>2. Statistical Reports</strong></td><td>Presents averages, percentages, ratios, and correlation trend charts so managers spot seasonal patterns, defect drifts, or sales declines clearly across time.</td></tr>
+      <tr><td><strong>3. Break-Even Analysis</strong></td><td>Examines Cost-Volume-Profit relationships to pinpoint exact production/sales volume where Total Revenue matches Total Costs (no profit, no loss), clarifying margin safety and pricing floor decisions.</td></tr>
+      <tr><td><strong>4. Budgetary Control</strong></td><td>Translates organizational plans into quantitative rupee/unit budgets (sales, production, cash, capex) and monitors income vs. expenditure variances continuously to curb overspending.</td></tr>
+      <tr><td><strong>5. Standard Costing</strong></td><td>Establishes predetermined target unit costs for materials, labor, and overhead under normal conditions, then investigates cost variances to eliminate production waste.</td></tr>
+      <tr><td><strong>6. Financial Statement Analysis</strong></td><td>Interprets Balance Sheets and Income Statements across periods to evaluate overall solvency, profitability, working capital, and asset efficiency.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3 id="p12-modern-techniques">Modern Control Techniques (Nine Tools Explained)</h3>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Technique</th><th>How It Controls Performance &amp; Strategic Value</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>1. Return on Investment (ROI)</strong></td><td>Evaluates division and enterprise profitability relative to capital invested (<code>Net Profit / Capital Employed</code>), letting executives compare capital productivity cleanly across diverse units.</td></tr>
+      <tr><td><strong>2. Ratio Analysis</strong></td><td>Normalizes raw balance-sheet and income-statement rupee figures into proportional financial ratios (liquidity, solvency/leverage, profitability, turnover) to diagnose enterprise financial health across time and peers.</td></tr>
+      <tr><td><strong>3. Responsibility Accounting</strong></td><td>Structures divisions into explicit <em>Cost, Revenue, Profit, or Investment Centers</em> so each unit manager is held strictly accountable for the financial variables under their control.</td></tr>
+      <tr><td><strong>4. Management Audit</strong></td><td>Systematic, independent examination of overall management quality—reviewing organizational structure, decision clarity, policy effectiveness, and coordination rather than merely auditing accounting books.</td></tr>
+      <tr><td><strong>5. Network Techniques (PERT &amp; CPM)</strong></td><td><strong>PERT</strong> (<em>Program Evaluation and Review Technique</em>—ideal for uncertain R&amp;D/one-off projects using probabilistic time estimates) and <strong>CPM</strong> (<em>Critical Path Method</em>—ideal for deterministic engineering/construction schedules) map interdependent tasks, identify the zero-slack <em>Critical Path</em>, and control complex timelines and costs.</td></tr>
+      <tr><td><strong>6. Management Information System (MIS)</strong></td><td>Computerized data architecture aggregating accurate internal and external operational metrics into real-time executive reports for timely control decisions.</td></tr>
+      <tr><td><strong>7. Balanced Scorecard (Unit 4 §5.10.2)</strong></td><td>Prevents short-term financial myopia by evaluating performance symmetrically across four linked perspectives: <em>(1) Financial</em>, <em>(2) Customer</em>, <em>(3) Internal Business Processes</em>, and <em>(4) Learning &amp; Growth</em>.</td></tr>
+      <tr><td><strong>8. Total Quality Management (TQM)</strong></td><td>Organization-wide commitment integrating every employee and department into continuous quality improvement, defect prevention, and customer satisfaction.</td></tr>
+      <tr><td><strong>9. Benchmarking</strong></td><td>Continuously measures internal workflows, cycle times, and service standards against top industry best practices to expose performance gaps and set competitive stretch goals.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="worked-card">
+  <h4>Illustrative Numerical Example: Break-Even Analysis Check</h4>
+  <p><em>(Illustrative problem to demonstrate the Cost-Volume-Profit concept from Unit 4 §5.10.1:)</em> Suppose a manufacturing unit incurs Fixed Costs of <code>₹2,00,000</code> per month, sells each unit at <code>₹500</code>, and spends <code>₹300</code> in Variable Cost per unit.</p>
+  <div class="math-block">Contribution Margin per Unit = Price − Variable Cost = ₹500 − ₹300 = ₹200
+Break-Even Point (Units) = Fixed Costs / Contribution Margin = ₹2,00,000 / ₹200 = 1,000 units
+Break-Even Revenue = 1,000 × ₹500 = ₹5,00,000</div>
+  <p>Managers use this break-even benchmark as an operational control trigger: monthly sales volume dipping below 1,000 units immediately signals corrective intervention on pricing, marketing reach, or fixed-cost structure.</p>
+</div>
+
+<section class="topic-mcq-section" id="mcqs-topic-35" data-mcq-topic="35" data-mcq-title="35. Traditional &amp; Modern Control Techniques"></section>
+<hr>
+
+<h2 id="qa-phase-12" class="qa-banner-h2">Exam &amp; Concept Check Q&amp;A<a class="heading-anchor" href="#qa-phase-12">#</a></h2>
+<details class="qa-card">
+  <summary id="qa-12-1">Why are Planning and Controlling called "backward as well as forward looking" and inseparable?</summary>
+  <div class="qa-card-body">Planning sets the target standards that Controlling measures against—without planning, control is blind; without controlling, plans remain unchecked. Controlling looks <strong>backward</strong> to measure historical actual performance, and <strong>forward</strong> to prescribe corrective adjustments and improve future plans.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-12-2">Give a concrete workplace example differentiating Feed-Forward, Concurrent, and Feedback control.</summary>
+  <div class="qa-card-body">In a car plant: <strong>Feed-Forward</strong> tests steel sheets from suppliers before assembly starts; <strong>Concurrent</strong> uses laser sensors and line supervisors to halt/fix alignment errors during welding; <strong>Feedback</strong> analyzes warranty defect reports after finished cars reach customers.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-12-3">What is "Management by Exception" in Controlling?</summary>
+  <div class="qa-card-body">Management by Exception ensures managers do not waste attention investigating minor trivial fluctuations within normal tolerance—instead, control systems highlight and escalate only significant deviations needing executive intervention.</div>
+</details>
+<details class="qa-card">
+  <summary id="qa-12-4">What four perspectives does the Balanced Scorecard evaluate?</summary>
+  <div class="qa-card-body">(1) <strong>Financial</strong>, (2) <strong>Customer</strong>, (3) <strong>Internal Business Processes</strong>, and (4) <strong>Learning &amp; Growth</strong>—preventing short-term financial myopia by tracking drivers of long-term capability.</div>
+</details>
+
+      </article>
+      <nav class="pager-nav" aria-label="Chapter pagination">
+        <a class="btn-secondary" href="./11-communication-and-coordination.html">← Phase 11: Communication &amp; Coord.</a>
+        <a class="btn-primary" href="./practice.html">Open Full Practice Bank →</a>
+      </nav>
+    </main>
+    <aside class="toc-rail" aria-label="Table of contents">
+      <div class="toc-title">On This Page</div>
+      <ul class="toc-list">
+        <li class="toc-h2"><a href="#33-controlling-concept-characteristics-importance-and-essentials">33. Controlling Concept, Characteristics, Importance &amp; Essentials</a></li><li class="toc-h3"><a href="#p12-characteristics-importance">Five Characteristics &amp; Five Importance Pillars</a></li><li class="toc-h3"><a href="#p12-essentials">Seven Essentials of an Effective Control System (Unit 4 §5.9.3)</a></li><li class="toc-h3"><a href="#mcqs-topic-33">📝 Practice Topic 33: 20 MCQs</a></li><li class="toc-h2"><a href="#34-control-process-and-types-of-controlling">34. Control Process &amp; Types of Controlling</a></li><li class="toc-h3"><a href="#p12-five-steps">Control Process: Five Steps (Unit 4) &amp; Four-Box Slide Flow</a></li><li class="toc-h3"><a href="#p12-three-types">Three Types of Controlling (Slide 7: Input → Process → Output)</a></li><li class="toc-h3"><a href="#mcqs-topic-34">📝 Practice Topic 34: 20 MCQs</a></li><li class="toc-h2"><a href="#35-traditional-and-modern-control-techniques">35. Traditional &amp; Modern Control Techniques</a></li><li class="toc-h3"><a href="#p12-traditional-techniques">Traditional Control Techniques (Six Tools Explained)</a></li><li class="toc-h3"><a href="#p12-modern-techniques">Modern Control Techniques (Nine Tools Explained)</a></li><li class="toc-h3"><a href="#mcqs-topic-35">📝 Practice Topic 35: 20 MCQs</a></li><li class="toc-h2"><a href="#qa-phase-12">Exam &amp; Concept Check Q&amp;A</a></li>
+      </ul>
+    </aside>
+  </div>
+  <script src="./search-index.js"></script>
+  <script src="./practice-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

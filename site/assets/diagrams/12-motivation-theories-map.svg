@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 482" role="img" aria-label="Motivation Process Cycle &amp; Content Theories">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="478" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Motivation Process Cycle &amp; Content Theories</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">6-Stage Motivation Cycle &amp; Alignment of Content Theories (Maslow · ERG · Herzberg · McClelland)</text>
+<rect x="25" y="76" width="870" height="96" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="460" y="98" text-anchor="middle" class="t-h" style="fill:#1d4ed8">Motivation Process Cycle (Continuous Loop)</text>
+<rect x="40" y="112" width="126" height="36" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="103" y="134" text-anchor="middle" class="t-b">1. Unsatisfied Need</text>
+<line x1="166" y1="130" x2="182" y2="130" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="184" y="112" width="126" height="36" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="247" y="134" text-anchor="middle" class="t-b">2. Tension</text>
+<line x1="310" y1="130" x2="326" y2="130" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="328" y="112" width="126" height="36" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="391" y="134" text-anchor="middle" class="t-b">3. Drive</text>
+<line x1="454" y1="130" x2="470" y2="130" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="472" y="112" width="126" height="36" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="535" y="134" text-anchor="middle" class="t-b">4. Search Behavior</text>
+<line x1="598" y1="130" x2="614" y2="130" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="616" y="112" width="126" height="36" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="679" y="134" text-anchor="middle" class="t-b">5. Satisfied Need</text>
+<line x1="742" y1="130" x2="758" y2="130" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="760" y="112" width="126" height="36" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="823" y="134" text-anchor="middle" class="t-b">6. Tension Reduced</text>
+<rect x="25" y="188" width="870" height="275" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="460" y="214" text-anchor="middle" class="t-h" style="fill:#15803d">Alignment Across Major Content Theories</text>
+<rect x="45" y="228" width="220" height="218" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<rect x="53" y="236" width="204" height="28" rx="6" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="155" y="255" text-anchor="middle" class="t-w">Maslow&#x27;s Hierarchy</text>
+<rect x="57" y="272" width="196" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="155" y="290" text-anchor="middle" class="t-b">Self-Actualization</text>
+<rect x="57" y="305" width="196" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="155" y="323" text-anchor="middle" class="t-b">Esteem Needs</text>
+<rect x="57" y="338" width="196" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="155" y="356" text-anchor="middle" class="t-b">Social / Belonging</text>
+<rect x="57" y="371" width="196" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="155" y="389" text-anchor="middle" class="t-b">Safety &amp; Security</text>
+<rect x="57" y="404" width="196" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="155" y="422" text-anchor="middle" class="t-b">Physiological</text>
+<rect x="285" y="228" width="185" height="218" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+<rect x="293" y="236" width="169" height="28" rx="6" fill="#0f766e" stroke="#0f766e" stroke-width="1.8"/>
+<text x="377" y="255" text-anchor="middle" class="t-w">Alderfer&#x27;s ERG</text>
+<rect x="297" y="272" width="161" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="377" y="290" text-anchor="middle" class="t-b">Growth</text>
+<rect x="297" y="305" width="161" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="377" y="323" text-anchor="middle" class="t-b">(Esteem + Self-Act.)</text>
+<rect x="297" y="338" width="161" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="377" y="356" text-anchor="middle" class="t-b">Relatedness</text>
+<rect x="297" y="371" width="161" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="377" y="389" text-anchor="middle" class="t-b">Existence</text>
+<rect x="297" y="404" width="161" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="377" y="422" text-anchor="middle" class="t-b">(Physio + Safety)</text>
+<rect x="490" y="228" width="195" height="218" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+<rect x="498" y="236" width="179" height="28" rx="6" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<text x="587" y="255" text-anchor="middle" class="t-w">Herzberg Two-Factor</text>
+<rect x="502" y="272" width="171" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="587" y="290" text-anchor="middle" class="t-b">MOTIVATORS (Satisfiers):</text>
+<rect x="502" y="305" width="171" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="587" y="323" text-anchor="middle" class="t-b">Achievement, Growth,</text>
+<rect x="502" y="338" width="171" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="587" y="356" text-anchor="middle" class="t-b">Recognition, Work itself</text>
+<rect x="502" y="371" width="171" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="587" y="389" text-anchor="middle" class="t-b">HYGIENE (Maintenance):</text>
+<rect x="502" y="404" width="171" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="587" y="422" text-anchor="middle" class="t-b">Pay, Policy, Working Cond.</text>
+<rect x="705" y="228" width="175" height="218" rx="10" fill="#ffffff" stroke="#6d28d9" stroke-width="1.8"/>
+<rect x="713" y="236" width="159" height="28" rx="6" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="792" y="255" text-anchor="middle" class="t-w">McClelland Needs</text>
+<rect x="717" y="272" width="151" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="792" y="290" text-anchor="middle" class="t-b">nAch (Achievement):</text>
+<rect x="717" y="305" width="151" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="792" y="323" text-anchor="middle" class="t-b">Mastery &amp; standards</text>
+<rect x="717" y="338" width="151" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="792" y="356" text-anchor="middle" class="t-b">nAff (Affiliation):</text>
+<rect x="717" y="371" width="151" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="792" y="389" text-anchor="middle" class="t-b">Warm group ties</text>
+<rect x="717" y="404" width="151" height="27" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="792" y="422" text-anchor="middle" class="t-b">nPow (Power): Influence</text>
+</svg>

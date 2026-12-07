@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 490" role="img" aria-label="Mintzberg&#x27;s Ten Managerial Roles">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="936" height="486" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="470" y="34" text-anchor="middle" class="t-title">Mintzberg&#x27;s Ten Managerial Roles</text>
+  <text x="470" y="56" text-anchor="middle" class="t-sub">Henry Mintzberg (1990) — Three Categories &amp; Ten Interlocking Managerial Roles</text>
+<rect x="170" y="88" width="540" height="104" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<rect x="185" y="102" width="185" height="76" rx="8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="277" y="138" text-anchor="middle" class="t-w">INTERPERSONAL</text>
+<text x="277" y="156" text-anchor="middle" class="t-w">ROLES</text>
+<text x="388" y="116" text-anchor="start" class="t-b">1. Figurehead — Ceremonial, social &amp; legal duties</text>
+<text x="388" y="140" text-anchor="start" class="t-b">2. Leader — Directing, motivating &amp; staffing teams</text>
+<text x="388" y="164" text-anchor="start" class="t-b">3. Liaison — Internal &amp; external networking</text>
+<text x="742" y="144" text-anchor="start" class="t-h" style="fill:#1d4ed8">Provide Information</text>
+<rect x="170" y="216" width="540" height="104" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<rect x="185" y="230" width="185" height="76" rx="8" fill="#15803d" stroke="#15803d" stroke-width="1.8"/>
+<text x="277" y="266" text-anchor="middle" class="t-w">INFORMATIONAL</text>
+<text x="277" y="284" text-anchor="middle" class="t-w">ROLES</text>
+<text x="388" y="244" text-anchor="start" class="t-b">4. Monitor — Scanning environment &amp; team output</text>
+<text x="388" y="268" text-anchor="start" class="t-b">5. Disseminator — Sharing info across colleagues</text>
+<text x="388" y="292" text-anchor="start" class="t-b">6. Spokesperson — Speaking for org to outsiders</text>
+<text x="742" y="272" text-anchor="start" class="t-h" style="fill:#15803d">Process Information</text>
+<rect x="170" y="344" width="540" height="124" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<rect x="185" y="358" width="185" height="96" rx="8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<text x="277" y="404" text-anchor="middle" class="t-w">DECISIONAL</text>
+<text x="277" y="422" text-anchor="middle" class="t-w">ROLES</text>
+<text x="388" y="372" text-anchor="start" class="t-b">7. Entrepreneur — Driving innovation &amp; change</text>
+<text x="388" y="396" text-anchor="start" class="t-b">8. Disturbance Handler — Resolving crises &amp; disputes</text>
+<text x="388" y="420" text-anchor="start" class="t-b">9. Resource Allocator — Allocating budget &amp; staff</text>
+<text x="388" y="444" text-anchor="start" class="t-b">10. Negotiator — Representing unit in key deals</text>
+<text x="742" y="410" text-anchor="start" class="t-h" style="fill:#b45309">Use Information</text>
+<line x1="170" y1="405" x2="95" y2="405" stroke="#334155" stroke-width="2"/>
+<line x1="170" y1="268" x2="95" y2="268" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="405" x2="95" y2="140" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="140" x2="168" y2="140" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="72" y="275" transform="rotate(-90 72 275)" text-anchor="middle" class="t-h">Continuous Feedback Loop</text>
+<line x1="710" y1="140" x2="725" y2="140" stroke="#1d4ed8" stroke-width="2"/>
+<line x1="725" y1="140" x2="725" y2="405" stroke="#334155" stroke-width="2"/>
+<line x1="725" y1="268" x2="712" y2="268" stroke="#15803d" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="725" y1="405" x2="712" y2="405" stroke="#b45309" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

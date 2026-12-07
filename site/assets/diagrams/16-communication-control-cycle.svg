@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-label="Communication Process &amp; Control Types">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="466" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Communication Process &amp; Control Types</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">7-Step Communication Process with Noise/Feedback &amp; Three Control Types</text>
+<rect x="25" y="82" width="435" height="368" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="242" y="108" text-anchor="middle" class="t-h" style="fill:#1d4ed8">Communication Process &amp; Noise/Feedback</text>
+<rect x="135" y="124" width="180" height="32" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="225" y="145" text-anchor="middle" class="t-h" style="fill:#b91c1c">1. Sender</text>
+<line x1="225" y1="156" x2="225" y2="170" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="135" y="172" width="180" height="32" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="225" y="193" text-anchor="middle" class="t-h" style="fill:#15803d">2. Encoding</text>
+<line x1="225" y1="204" x2="225" y2="218" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="135" y="220" width="180" height="32" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="225" y="241" text-anchor="middle" class="t-h" style="fill:#6d28d9">3. Message</text>
+<line x1="225" y1="252" x2="225" y2="266" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="135" y="268" width="180" height="32" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+<text x="225" y="289" text-anchor="middle" class="t-h" style="fill:#0369a1">4. Channel</text>
+<line x1="225" y1="300" x2="225" y2="314" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="135" y="316" width="180" height="32" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="225" y="337" text-anchor="middle" class="t-h" style="fill:#b45309">5. Receiver</text>
+<line x1="225" y1="348" x2="225" y2="362" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="135" y="364" width="180" height="32" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="225" y="385" text-anchor="middle" class="t-h" style="fill:#b91c1c">6. Decoding</text>
+<rect x="350" y="260" width="90" height="44" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="395" y="287" text-anchor="middle" class="t-h" style="fill:#b91c1c">NOISE</text>
+<line x1="350" y1="282" x2="317" y2="282" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="135" y1="380" x2="75" y2="380" stroke="#15803d" stroke-width="2"/>
+<line x1="75" y1="380" x2="75" y2="140" stroke="#15803d" stroke-width="2"/>
+<line x1="75" y1="140" x2="133" y2="140" stroke="#15803d" stroke-width="2" marker-end="url(#arr)"/>
+<text x="58" y="265" transform="rotate(-90 58 265)" text-anchor="middle" class="t-h" style="fill:#15803d">7. Feedback Loop</text>
+<text x="242" y="422" text-anchor="middle" class="t-sub">7 Cs: Clear · Concise · Concrete · Correct</text>
+<text x="242" y="437" text-anchor="middle" class="t-sub">Coherent · Complete · Courteous</text>
+<rect x="480" y="82" width="415" height="368" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="687" y="108" text-anchor="middle" class="t-h" style="fill:#0f766e">Control Process &amp; Three Types of Control</text>
+<rect x="500" y="126" width="375" height="86" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="687" y="146" text-anchor="middle" class="t-h" style="fill:#1e40af">Cyclic Control Process (Planning ↔ Controlling)</text>
+<rect x="508" y="160" width="68" height="36" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="542" y="180" text-anchor="middle" class="t-h" style="fill:#1d4ed8">1.</text>
+<text x="542" y="192" text-anchor="middle" class="t-sub">Set Standa</text>
+<rect x="581" y="160" width="68" height="36" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="615" y="180" text-anchor="middle" class="t-h" style="fill:#1d4ed8">2.</text>
+<text x="615" y="192" text-anchor="middle" class="t-sub">Measure Pe</text>
+<rect x="654" y="160" width="68" height="36" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="688" y="180" text-anchor="middle" class="t-h" style="fill:#1d4ed8">3.</text>
+<text x="688" y="192" text-anchor="middle" class="t-sub">Compare</text>
+<rect x="727" y="160" width="68" height="36" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="761" y="180" text-anchor="middle" class="t-h" style="fill:#1d4ed8">4.</text>
+<text x="761" y="192" text-anchor="middle" class="t-sub">Deviations</text>
+<rect x="800" y="160" width="68" height="36" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="834" y="180" text-anchor="middle" class="t-h" style="fill:#1d4ed8">5.</text>
+<text x="834" y="192" text-anchor="middle" class="t-sub">Correct</text>
+<rect x="500" y="232" width="116" height="36" rx="7" fill="#15803d" stroke="#15803d" stroke-width="1.8"/>
+<text x="558" y="255" text-anchor="middle" class="t-w">INPUT</text>
+<line x1="616" y1="250" x2="626" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="558" y1="294" x2="558" y2="270" stroke="#15803d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="500" y="296" width="116" height="100" rx="9" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+<text x="558" y="322" text-anchor="middle" class="t-h" style="fill:#15803d">Feed-Forward</text>
+<text x="558" y="339" text-anchor="middle" class="t-h" style="fill:#15803d">Control</text>
+<text x="558" y="364" text-anchor="middle" class="t-b">Anticipates</text>
+<text x="558" y="380" text-anchor="middle" class="t-b">problems early</text>
+<rect x="628" y="232" width="116" height="36" rx="7" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<text x="686" y="255" text-anchor="middle" class="t-w">PROCESS</text>
+<line x1="744" y1="250" x2="754" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="686" y1="294" x2="686" y2="270" stroke="#b45309" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="628" y="296" width="116" height="100" rx="9" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+<text x="686" y="322" text-anchor="middle" class="t-h" style="fill:#b45309">Concurrent</text>
+<text x="686" y="339" text-anchor="middle" class="t-h" style="fill:#b45309">Control</text>
+<text x="686" y="364" text-anchor="middle" class="t-b">Corrects as</text>
+<text x="686" y="380" text-anchor="middle" class="t-b">work happens</text>
+<rect x="756" y="232" width="116" height="36" rx="7" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="814" y="255" text-anchor="middle" class="t-w">OUTPUT</text>
+<line x1="814" y1="294" x2="814" y2="270" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="756" y="296" width="116" height="100" rx="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="814" y="322" text-anchor="middle" class="t-h" style="fill:#1d4ed8">Feedback</text>
+<text x="814" y="339" text-anchor="middle" class="t-h" style="fill:#1d4ed8">Control</text>
+<text x="814" y="364" text-anchor="middle" class="t-b">Corrects after</text>
+<text x="814" y="380" text-anchor="middle" class="t-b">results occur</text>
+<text x="687" y="428" text-anchor="middle" class="t-sub">Tools: Budgets, Break-Even, ROI, PERT/CPM, MIS, TQM, BSC</text>
+</svg>

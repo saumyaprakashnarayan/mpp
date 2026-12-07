@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 462" role="img" aria-label="Methods of Departmentation">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #0f172a; }
+      .t-title { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .t-sub { font-size: 13px; font-weight: 600; fill: #475569; }
+      .t-h { font-size: 14px; font-weight: 800; }
+      .t-b { font-size: 12px; font-weight: 500; fill: #1e293b; }
+      .t-w { font-size: 13px; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="916" height="458" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" class="t-title">Methods of Departmentation</text>
+  <text x="460" y="56" text-anchor="middle" class="t-sub">Basis of Grouping Activities into Units (Slides 07 &amp; Unit 3 Examples)</text>
+<rect x="25" y="80" width="280" height="170" rx="12" fill="#f8fafc" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="165" y="106" text-anchor="middle" class="t-h" style="fill:#1d4ed8">A. By Functions</text>
+<rect x="100" y="118" width="130" height="26" rx="6" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="165" y="136" text-anchor="middle" class="t-w">CEO</text>
+<line x1="165" y1="144" x2="165" y2="158" stroke="#1d4ed8" stroke-width="1.8"/>
+<line x1="75" y1="158" x2="255" y2="158" stroke="#1d4ed8" stroke-width="1.8"/>
+<line x1="75" y1="158" x2="75" y2="172" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="37" y="174" width="76" height="30" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="75" y="194" text-anchor="middle" class="t-b">Sales/Mktg</text>
+<line x1="165" y1="158" x2="165" y2="172" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="127" y="174" width="76" height="30" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="165" y="194" text-anchor="middle" class="t-b">Finance</text>
+<line x1="255" y1="158" x2="255" y2="172" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="217" y="174" width="76" height="30" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="255" y="194" text-anchor="middle" class="t-b">Mfg</text>
+<text x="165" y="230" text-anchor="middle" class="t-sub">Best: Stable orgs, specialization</text>
+<rect x="320" y="80" width="280" height="170" rx="12" fill="#f8fafc" stroke="#15803d" stroke-width="1.8"/>
+<text x="460" y="106" text-anchor="middle" class="t-h" style="fill:#15803d">B. By Products</text>
+<rect x="395" y="118" width="130" height="26" rx="6" fill="#15803d" stroke="#15803d" stroke-width="1.8"/>
+<text x="460" y="136" text-anchor="middle" class="t-w">General Manager</text>
+<line x1="460" y1="144" x2="460" y2="158" stroke="#15803d" stroke-width="1.8"/>
+<line x1="370" y1="158" x2="550" y2="158" stroke="#15803d" stroke-width="1.8"/>
+<line x1="370" y1="158" x2="370" y2="172" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="332" y="174" width="76" height="30" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="1.8"/>
+<text x="370" y="194" text-anchor="middle" class="t-b">2-Wheeler</text>
+<line x1="460" y1="158" x2="460" y2="172" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="422" y="174" width="76" height="30" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="1.8"/>
+<text x="460" y="194" text-anchor="middle" class="t-b">3-Wheeler</text>
+<line x1="550" y1="158" x2="550" y2="172" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="512" y="174" width="76" height="30" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="1.8"/>
+<text x="550" y="194" text-anchor="middle" class="t-b">4-Wheeler</text>
+<text x="460" y="230" text-anchor="middle" class="t-sub">Example: ITC (Foods, Personal Care)</text>
+<rect x="615" y="80" width="280" height="170" rx="12" fill="#f8fafc" stroke="#b45309" stroke-width="1.8"/>
+<text x="755" y="106" text-anchor="middle" class="t-h" style="fill:#b45309">C. By Territory / Region</text>
+<rect x="690" y="118" width="130" height="26" rx="6" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<text x="755" y="136" text-anchor="middle" class="t-w">General Manager</text>
+<line x1="755" y1="144" x2="755" y2="158" stroke="#b45309" stroke-width="1.8"/>
+<line x1="665" y1="158" x2="845" y2="158" stroke="#b45309" stroke-width="1.8"/>
+<line x1="665" y1="158" x2="665" y2="172" stroke="#b45309" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="627" y="174" width="76" height="30" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+<text x="665" y="194" text-anchor="middle" class="t-b">North</text>
+<line x1="755" y1="158" x2="755" y2="172" stroke="#b45309" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="717" y="174" width="76" height="30" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+<text x="755" y="194" text-anchor="middle" class="t-b">South</text>
+<line x1="845" y1="158" x2="845" y2="172" stroke="#b45309" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="807" y="174" width="76" height="30" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+<text x="845" y="194" text-anchor="middle" class="t-b">East/West</text>
+<text x="755" y="230" text-anchor="middle" class="t-sub">Example: Amazon India Zones</text>
+<rect x="25" y="268" width="280" height="170" rx="12" fill="#f8fafc" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="165" y="294" text-anchor="middle" class="t-h" style="fill:#6d28d9">D. By Customers</text>
+<rect x="100" y="306" width="130" height="26" rx="6" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="165" y="324" text-anchor="middle" class="t-w">General Manager</text>
+<line x1="165" y1="332" x2="165" y2="346" stroke="#6d28d9" stroke-width="1.8"/>
+<line x1="75" y1="346" x2="255" y2="346" stroke="#6d28d9" stroke-width="1.8"/>
+<line x1="75" y1="346" x2="75" y2="360" stroke="#6d28d9" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="37" y="362" width="76" height="30" rx="6" fill="#ffffff" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="75" y="382" text-anchor="middle" class="t-b">Retail Loan</text>
+<line x1="165" y1="346" x2="165" y2="360" stroke="#6d28d9" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="127" y="362" width="76" height="30" rx="6" fill="#ffffff" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="165" y="382" text-anchor="middle" class="t-b">Housing</text>
+<line x1="255" y1="346" x2="255" y2="360" stroke="#6d28d9" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="217" y="362" width="76" height="30" rx="6" fill="#ffffff" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="255" y="382" text-anchor="middle" class="t-b">Corporate</text>
+<text x="165" y="418" text-anchor="middle" class="t-sub">Example: SBI Banking Divisions</text>
+<rect x="320" y="268" width="280" height="170" rx="12" fill="#f8fafc" stroke="#0f766e" stroke-width="1.8"/>
+<text x="460" y="294" text-anchor="middle" class="t-h" style="fill:#0f766e">E. By Process / Equipment</text>
+<rect x="395" y="306" width="130" height="26" rx="6" fill="#0f766e" stroke="#0f766e" stroke-width="1.8"/>
+<text x="460" y="324" text-anchor="middle" class="t-w">Plant Manager</text>
+<line x1="460" y1="332" x2="460" y2="346" stroke="#0f766e" stroke-width="1.8"/>
+<line x1="370" y1="346" x2="550" y2="346" stroke="#0f766e" stroke-width="1.8"/>
+<line x1="370" y1="346" x2="370" y2="360" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="332" y="362" width="76" height="30" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+<text x="370" y="382" text-anchor="middle" class="t-b">Spinning</text>
+<line x1="460" y1="346" x2="460" y2="360" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="422" y="362" width="76" height="30" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+<text x="460" y="382" text-anchor="middle" class="t-b">Weaving</text>
+<line x1="550" y1="346" x2="550" y2="360" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="512" y="362" width="76" height="30" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+<text x="550" y="382" text-anchor="middle" class="t-b">Dyeing</text>
+<text x="460" y="418" text-anchor="middle" class="t-sub">Example: Textile Mill Stages</text>
+<rect x="615" y="268" width="280" height="170" rx="12" fill="#f8fafc" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="755" y="294" text-anchor="middle" class="t-h" style="fill:#b91c1c">F. Matrix (Hybrid)</text>
+<rect x="690" y="306" width="130" height="26" rx="6" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="755" y="324" text-anchor="middle" class="t-w">Delivery Head</text>
+<line x1="755" y1="332" x2="755" y2="346" stroke="#b91c1c" stroke-width="1.8"/>
+<line x1="665" y1="346" x2="845" y2="346" stroke="#b91c1c" stroke-width="1.8"/>
+<line x1="665" y1="346" x2="665" y2="360" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="627" y="362" width="76" height="30" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="665" y="382" text-anchor="middle" class="t-b">Func. Lead</text>
+<line x1="755" y1="346" x2="755" y2="360" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="717" y="362" width="76" height="30" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="755" y="382" text-anchor="middle" class="t-b">×</text>
+<line x1="845" y1="346" x2="845" y2="360" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="807" y="362" width="76" height="30" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="845" y="382" text-anchor="middle" class="t-b">Proj. Mgr</text>
+<text x="755" y="418" text-anchor="middle" class="t-sub">Example: TCS IT Consulting Teams</text>
+</svg>
