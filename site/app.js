@@ -243,19 +243,142 @@
     }
   }
 
-  /* ---------- Mobile Sidebar Drawer ---------- */
+  /* ---------- Mobile Navigation Drawer & Sidebar ---------- */
   function initMobileSidebar() {
     const btn = document.getElementById("mobile-menu-btn");
+    if (!btn) return;
     const sidebar = document.getElementById("sidebar");
-    if (!btn || !sidebar) return;
-    btn.addEventListener("click", function () {
-      sidebar.classList.toggle("mobile-open");
-    });
-    sidebar.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
+    const navLinks = Array.from(document.querySelectorAll(".topbar .nav-links a"));
+    const isRoot = document.body && document.body.dataset.isRoot === "true";
+    const sitePrefix = isRoot ? "./site/" : "./";
+
+    function buildPrimaryLinksHtml() {
+      return navLinks
+        .map(function (a) {
+          const href = escapeHtml(a.getAttribute("href") || "#");
+          const cls = a.classList.contains("active") ? "nav-pill active" : "nav-pill";
+          return '<a class="' + cls + '" href="' + href + '">' + escapeHtml(a.textContent.trim()) + "</a>";
+        })
+        .join("");
+    }
+
+    if (sidebar) {
+      if (navLinks.length && !sidebar.querySelector(".mobile-primary-nav")) {
+        const navWrap = document.createElement("div");
+        navWrap.className = "mobile-primary-nav";
+        navWrap.innerHTML =
+          '<div class="sidebar-title">Pages</div>' +
+          '<div class="mobile-drawer-links">' + buildPrimaryLinksHtml() + "</div>";
+        sidebar.insertBefore(navWrap, sidebar.firstChild);
+      }
+
+      btn.setAttribute("aria-expanded", "false");
+      const closeSidebar = function () {
         sidebar.classList.remove("mobile-open");
+        btn.setAttribute("aria-expanded", "false");
+      };
+
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        const open = sidebar.classList.toggle("mobile-open");
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+
+      sidebar.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeSidebar);
+      });
+
+      document.addEventListener("click", function (e) {
+        if (sidebar.classList.contains("mobile-open") && !sidebar.contains(e.target) && e.target !== btn) {
+          closeSidebar();
+        }
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && sidebar.classList.contains("mobile-open")) {
+          closeSidebar();
+        }
+      });
+      return;
+    }
+
+    // Non-chapter pages (index, practice, diagrams, scientists): create universal mobile drawer
+    btn.textContent = "☰ Menu";
+    btn.setAttribute("aria-label", "Toggle navigation menu");
+    btn.setAttribute("aria-expanded", "false");
+
+    const topbar = document.querySelector(".topbar");
+    if (!topbar) return;
+
+    const drawer = document.createElement("nav");
+    drawer.id = "mobile-nav-drawer";
+    drawer.className = "mobile-nav-drawer";
+    drawer.setAttribute("aria-label", "Mobile navigation");
+
+    const phaseLinksHtml = Object.keys(PHASE_SLUGS)
+      .map(function (num) {
+        const slug = PHASE_SLUGS[num];
+        const label = slug.replace(/^(\d+)-/, "$1. ").replace(/-/g, " ");
+        const title = label.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+        return '<a class="sidebar-link" href="' + escapeHtml(sitePrefix + slug + ".html") + '"><span>' + escapeHtml(title) + "</span></a>";
+      })
+      .join("");
+
+    drawer.innerHTML =
+      '<div class="sidebar-title">Pages</div>' +
+      '<div class="mobile-drawer-links">' + buildPrimaryLinksHtml() + "</div>" +
+      '<div class="sidebar-title">Study Chapters (1–12)</div>' +
+      '<div class="mobile-drawer-phases">' + phaseLinksHtml + "</div>";
+
+    topbar.insertAdjacentElement("afterend", drawer);
+
+    const closeDrawer = function () {
+      drawer.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    };
+
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      const open = drawer.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+
+    drawer.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", closeDrawer);
+    });
+
+    document.addEventListener("click", function (e) {
+      if (drawer.classList.contains("open") && !drawer.contains(e.target) && e.target !== btn) {
+        closeDrawer();
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && drawer.classList.contains("open")) {
+        closeDrawer();
+      }
+    });
+  }
+
+  /* ---------- Tablet/Mobile Collapsible Page TOC ---------- */
+  function initMobileToc() {
+    const headerBar = document.querySelector(".doc-main .doc-header-bar");
+    const desktopList = document.querySelector(".toc-rail .toc-list");
+    if (!headerBar || !desktopList || document.querySelector(".mobile-toc-box")) return;
+
+    const details = document.createElement("details");
+    details.className = "mobile-toc-box";
+    details.innerHTML = '<summary>On This Page</summary><div class="mobile-toc-body"></div>';
+    const clonedList = desktopList.cloneNode(true);
+    details.querySelector(".mobile-toc-body").appendChild(clonedList);
+
+    clonedList.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        details.open = false;
       });
     });
+
+    headerBar.insertAdjacentElement("afterend", details);
   }
 
   /* ---------- Reading Progress & TOC Scroll Spy ---------- */
@@ -783,6 +906,7 @@
     initFontControls();
     initFocusToggle();
     initMobileSidebar();
+    initMobileToc();
     initReadProgressAndToc();
     initCopyButtons();
     initPhaseCompletion();
